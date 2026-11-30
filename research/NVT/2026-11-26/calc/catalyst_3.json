@@ -1,0 +1,12 @@
+{
+  "calc": "Catalyst quality",
+  "result": {
+    "total_of_20": 13,
+    "grade": "LOW",
+    "research_to_raise": [
+      "material",
+      "not_appreciated",
+      "forecastable"
+    ]
+  }
+}

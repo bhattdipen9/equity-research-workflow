@@ -1,0 +1,76 @@
+{
+ "calc": "review of Financial Modeling Workflow nVent model",
+ "result": {
+  "fy26_anchor": {
+   "model_adj_eps": 5.419,
+   "guide_adj": "5.36-5.39",
+   "model_gaap_eps": 4.513,
+   "guide_gaap": "4.54-4.57",
+   "model_net_interest": 84.9,
+   "our_adj_net_interest": 88.9,
+   "ieepa_gaap_benefit_9m": 22.2,
+   "company_fy26_adjustments_to_oi": 164.0,
+   "model_amort_plus_other": 190
+  },
+  "maverick_in_sp": {
+   "sp_growth_fy27_model": 0.27,
+   "maverick_incremental_pts_of_sp": 0.1592,
+   "implied_sp_organic_fy27": 0.1164,
+   "model_note_claims_organic": 0.15,
+   "model_note_claims_maverick_pts": 0.12,
+   "sp_growth_needed_for_15pct_organic": 0.302,
+   "implied_total_legacy_growth_fy27_model": 0.109,
+   "our_base_legacy_growth": 0.1756,
+   "consensus_implied_legacy_growth": 0.207,
+   "stale_input": "basis note uses Maverick ~$527M LTM (Jun-26); Q3 deck slide 12 shows ~$700M FY2026E; Q4 run-rate ~$811M"
+  },
+  "sp_margin_mix": {
+   "model_sp_margin_fy27": 0.23,
+   "blended_if_legacy_at_model_margin_and_maverick_16pct": 0.2186,
+   "legacy_sp_margin_needed_for_model_blend": 0.2436
+  },
+  "debt": {
+   "model_fy26_ending_debt": 2787.8,
+   "model_fy26_revolver": 0,
+   "pf_debt_principal_oct1_incl_250_revolver": 3047.0,
+   "revolver_draw_omitted": 250.0,
+   "q4_guide_net_interest_annualised": 156.0,
+   "q4_implied_rate_on_pf_debt": 0.0512,
+   "notes_coupon_weighted": 0.0516,
+   "model_cost_of_debt_fy27": 0.049,
+   "model_fy27_net_interest": 130.9,
+   "our_fy27_net_interest": 141.0
+  },
+  "valuation": {
+   "dcf_equity_value": 15660.0,
+   "shares_used": 161.6,
+   "diluted_shares": 164.0,
+   "dcf_per_share_model": 96.91,
+   "dcf_per_share_at_diluted": 95.49,
+   "earnout_max_pv_at_re": 426.1,
+   "earnout_max_per_share": 2.6,
+   "dcf_per_share_diluted_less_max_earnout": 92.89,
+   "comps_subject_net_debt_model": 1059.6,
+   "pf_net_debt": 2825.2,
+   "pf_net_debt_increase_per_share": 10.77,
+   "maverick_2026e_ebitda_deal_implied": 152.2
+  },
+  "fy27_eps": {
+   "model_adj": 6.622,
+   "consensus": 7.03176,
+   "ours_base": 6.8139,
+   "model_vs_consensus": -0.0583,
+   "model_revenue": 7062.1,
+   "consensus_revenue": 7619.9,
+   "our_revenue": 7444.6
+  },
+  "capex_fy26": {
+   "model": 135,
+   "guide": 140.0
+  },
+  "corporate_fy26": {
+   "model": 150.3,
+   "guide": 145.0
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+  "calc": "Materiality (Magic Number)",
+  "result": {
+    "inputs": {
+      "eps": 7.03176,
+      "shares": 164.0,
+      "threshold": 0.1,
+      "tax_rate": 0.22,
+      "revenue": 7619.9,
+      "operating_margin": 0.214,
+      "incremental_margin": 0.25
+    },
+    "delta_eps": 0.703176,
+    "delta_net_income": 115.320864,
+    "magic_number_pretax": 147.84726153846154,
+    "expense_test": 147.84726153846154,
+    "volume_test_revenue": 591.3890461538462,
+    "volume_margin_used": "incremental",
+    "price_test_pct_of_revenue": 0.019402782390643126,
+    "volume_test_pct_of_revenue": 0.0776111295625725,
+    "caveats": [
+      "Price test assumes no associated cost and no volume response.",
+      "Expense test assumes a one-off change; cost cuts are not a sustainable growth driver.",
+      "EPS sensitivity is not stock-return sensitivity."
+    ],
+    "classified": [
+      {
+        "name": "F1 legacy organic growth -5 pts on FY26 ex-Maverick sales at 25% incremental",
+        "pretax": -69.9,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F1 legacy organic growth -10 pts at 25% incremental",
+        "pretax": -139.7,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F1 legacy organic growth -10 pts at 35% decremental (under-absorbed new capacity)",
+        "pretax": -195.6,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F3 adjusted operating margin -1 pt on FY27 consensus revenue",
+        "pretax": -76.2,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F3 adjusted operating margin -2 pts on FY27 consensus revenue",
+        "pretax": -152.4,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F1+F3 combined: legacy growth -8 pts at 25% plus margin -1 pt",
+        "pretax": -188.0,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F2 Maverick FY27 revenue -$150m at 15% margin",
+        "pretax": -22.5,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F2 Maverick margin -3 pts on $875m",
+        "pretax": -26.2,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Net interest +$20m",
+        "pretax": -20.0,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Tax rate +1 pt on ~$1,480m adjusted pretax",
+        "pretax": -14.8,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Largest customer (11% of 2025 sales of $3,893.1m) volume -50% at 30% decremental",
+        "pretax": -64.2,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Largest customer at 11% of FY2027 consensus revenue, volume -50% at 30% decremental",
+        "pretax": -125.7,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Unrecovered tariff cost +$50m",
+        "pretax": -50.0,
+        "verdict": "NOT MATERIAL"
+      }
+    ]
+  }
+}

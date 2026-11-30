@@ -1,0 +1,27 @@
+{
+  "calc": "Materiality (Magic Number)",
+  "result": {
+    "inputs": {
+      "eps": 7.03176,
+      "shares": 164.0,
+      "threshold": 0.1,
+      "tax_rate": 0.22,
+      "revenue": 7619.9,
+      "operating_margin": 0.214,
+      "incremental_margin": 0.25
+    },
+    "delta_eps": 0.703176,
+    "delta_net_income": 115.320864,
+    "magic_number_pretax": 147.84726153846154,
+    "expense_test": 147.84726153846154,
+    "volume_test_revenue": 591.3890461538462,
+    "volume_margin_used": "incremental",
+    "price_test_pct_of_revenue": 0.019402782390643126,
+    "volume_test_pct_of_revenue": 0.0776111295625725,
+    "caveats": [
+      "Price test assumes no associated cost and no volume response.",
+      "Expense test assumes a one-off change; cost cuts are not a sustainable growth driver.",
+      "EPS sensitivity is not stock-return sensitivity."
+    ]
+  }
+}

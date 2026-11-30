@@ -1,0 +1,110 @@
+{
+  "calc": "trailing P/E history (proxy)",
+  "result": {
+    "since_2019": {
+      "mean": 47.07,
+      "median": 24.15,
+      "min": 13.08,
+      "max": 332.59,
+      "n": 65,
+      "current_percentile": 0.585,
+      "current": 28.73,
+      "current_month": "2026-11-01"
+    },
+    "annual_means": {
+      "2019": 18.57,
+      "2020": 17.78,
+      "2021": NaN,
+      "2022": NaN,
+      "2023": 171.27,
+      "2024": 23.75,
+      "2025": 49.59,
+      "2026": 51.1
+    },
+    "annual_ranges": {
+      "2019": [
+        15.47,
+        21.84
+      ],
+      "2020": [
+        13.08,
+        26.14
+      ],
+      "2021": [
+        NaN,
+        NaN
+      ],
+      "2022": [
+        NaN,
+        NaN
+      ],
+      "2023": [
+        27.61,
+        332.59
+      ],
+      "2024": [
+        20.47,
+        31.46
+      ],
+      "2025": [
+        19.85,
+        74.25
+      ],
+      "2026": [
+        28.73,
+        65.76
+      ]
+    },
+    "quarterly_eps_tail": {
+      "2023-12-31": [
+        1.51,
+        "total"
+      ],
+      "2024-03-31": [
+        0.51,
+        "continuing"
+      ],
+      "2024-06-30": [
+        0.55,
+        "continuing"
+      ],
+      "2024-09-30": [
+        0.47,
+        "continuing"
+      ],
+      "2024-12-31": [
+        -0.1,
+        "continuing"
+      ],
+      "2025-03-31": [
+        0.52,
+        "continuing"
+      ],
+      "2025-06-30": [
+        0.65,
+        "continuing"
+      ],
+      "2025-09-30": [
+        0.73,
+        "continuing"
+      ],
+      "2025-12-31": [
+        0.7,
+        "continuing"
+      ],
+      "2026-03-31": [
+        0.86,
+        "continuing"
+      ],
+      "2026-06-30": [
+        1.32,
+        "continuing"
+      ],
+      "2026-09-30": [
+        1.23,
+        "continuing"
+      ]
+    },
+    "caveat": "Trailing GAAP continuing-ops P/E; 2020 includes impairment-depressed EPS; pre-2024 periods include Thermal Management. Monthly closes from Yahoo (price-only)."
+  }
+}

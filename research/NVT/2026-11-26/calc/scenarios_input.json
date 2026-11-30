@@ -1,0 +1,23 @@
+{
+ "price": 103.71,
+ "cases": [
+  {
+   "name": "Downside",
+   "metric": 5.2247,
+   "multiple": 12.31,
+   "prob": 0.25
+  },
+  {
+   "name": "Base",
+   "metric": 6.8139,
+   "multiple": 14.748796887265776,
+   "prob": 0.5
+  },
+  {
+   "name": "Upside",
+   "metric": 7.975,
+   "multiple": 18.07,
+   "prob": 0.25
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "Downside": {"g_orders": -0.10, "btb27": 0.97, "incr": 0.35, "madj": -0.010,
+   "why": "Legacy orders -10% in 2027 against a +40% Q1'26 comparison (data-center digestion/pushouts per the capacity-at-risk view, share loss vs peers, largest-customer pause); backlog drawn down (book-to-bill 0.97) so legacy revenue declines; 35% decremental on lost volume (new capacity under-absorbed); price-cost -1.0pt (copper/steel, liquid-cooling component pricing)"},
+ "Base": {"g_orders": 0.11, "btb27": 1.00, "incr": 0.25, "madj": 0.0,
+   "why": "Legacy orders grow low double digits (+11%) in 2027, the rate of the two most recent quarters (both against the hardest comparisons; trailing-12-month growth is higher per the CFO); legacy backlog held flat (book-to-bill 1.00: management called legacy backlog 'around the right level' and is working down lead times, Q2'26 call); 'mid-20s' core incremental margin; price-cost neutral"},
+ "Upside": {"g_orders": 0.25, "btb27": 1.00, "incr": 0.25, "madj": 0.005,
+   "why": "Orders re-accelerate to +25% with the market (peers' DC orders +100%, hyperscaler 2027 capex up, 'very strong' October, Blaine 2/Arizona capacity mid-2027, modular liquid cooling); backlog flat; price ahead of cost +0.5pt"}
+}

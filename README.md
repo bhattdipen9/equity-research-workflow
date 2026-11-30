@@ -9,7 +9,7 @@ Give it a ticker. It runs a gated, professional equity-research process built on
 
 If there is no edge, it says so instead of forcing a rating.
 
-> **What's in this repository.** The workflow (skills, agents, tools, templates, tests) and two complete runs: [Sterling Infrastructure (STRL)](research/STRL/2026-11-27/) and [Advanced Micro Devices (AMD)](research/AMD/2026-11-28/). The licensed course materials (`Guidance/`), raw downloaded inputs (`01_data/`) and S&P Capital IQ exports are not included. Research output only; not investment advice.
+> **What's in this repository.** The workflow (skills, agents, tools, templates, tests) and three complete runs: [nVent Electric (NVT)](research/NVT/2026-11-26/), [Sterling Infrastructure (STRL)](research/STRL/2026-11-27/) and [Advanced Micro Devices (AMD)](research/AMD/2026-11-28/). The licensed course materials (`Guidance/`), raw downloaded inputs (`01_data/`) and S&P Capital IQ exports are not included. Research output only; not investment advice.
 
 ## Use
 

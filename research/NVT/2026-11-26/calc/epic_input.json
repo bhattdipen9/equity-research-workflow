@@ -1,0 +1,11 @@
+[
+ {"factor":"F1 2027 legacy organic revenue: order intake vs sales (book-to-bill), data-center/infrastructure order conversion","E":4,"P":4,"I":4,"C":4},
+ {"factor":"F3 2027 legacy margin: price-cost (copper, steel, tariffs), liquid-cooling pricing, new-capacity absorption","E":3,"P":3,"I":3,"C":3},
+ {"factor":"F2 Maverick Power 2027 revenue/margin net of financing","E":2,"P":4,"I":3,"C":3},
+ {"factor":"F4 Aggregate hyperscaler capex 2027 (macro)","E":5,"P":3,"I":2,"C":2},
+ {"factor":"F5 Largest-customer (11% of 2025 sales) cancellation or delay","E":4,"P":2,"I":2,"C":3},
+ {"factor":"F6 Leverage, earnout and further M&A","E":2,"P":3,"I":3,"C":2},
+ {"factor":"F7 Tax rate / Pillar II / Irish-UK domicile","E":1,"P":2,"I":3,"C":2},
+ {"factor":"F8 Tariff regime changes (IEEPA refunds excluded from adjusted; Section 232/301)","E":2,"P":3,"I":2,"C":2},
+ {"factor":"F9 Industrial and commercial/residential verticals (42% of sales)","E":2,"P":3,"I":3,"C":2}
+]

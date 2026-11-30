@@ -1,0 +1,205 @@
+{
+  "calc": "data foundation reconciliations",
+  "result": {
+    "drawdown_from_52w_high": -0.4383,
+    "high_52w": 184.64,
+    "low_52w": 93.22,
+    "price_target_mean_vs_price": 0.8604,
+    "price": 103.71,
+    "price_date": "2026-11-25",
+    "provider": "Yahoo Finance via yfinance (unofficial; verify decisive figures against filings)",
+    "retrieved_utc": "2026-11-26T20:13:20Z",
+    "shares": {
+      "diluted_q3_weighted_m": 164.0,
+      "provider_shares_outstanding_m": 161.6,
+      "gap_pct": 0.0149,
+      "note": "provider figure is basic outstanding; diluted 164.0m used (10-Q, deck guide ~164M)"
+    },
+    "market_cap": {
+      "price_x_diluted_m": 17008.4,
+      "provider_m": 16759.3,
+      "gap_pct": 0.0149
+    },
+    "balance_sheet_2026_09_30": {
+      "cash": 1121.8,
+      "debt_carrying": 2181.4,
+      "debt_principal": 2197.0,
+      "net_debt_principal": 1075.2,
+      "operating_leases": 164.5,
+      "pension_opeb": 133.3
+    },
+    "pro_forma_maverick_2026_10_01": {
+      "debt_principal": 3047.0,
+      "cash_before_adjustments": 221.8,
+      "net_debt": 2825.2,
+      "net_debt_incl_leases_pension": 3123.0,
+      "earnout_max_undiscounted": 550.0,
+      "ltm_adj_ebitda_ex_maverick": 1184.7,
+      "net_debt_to_ltm_adj_ebitda_ex_maverick": 2.38,
+      "note": "Maverick EBITDA not disclosed; leverage including Maverick is lower. Earnout fair value not yet disclosed (expected in FY26 10-K)."
+    },
+    "health": {
+      "revolver_undrawn_after_maverick_draw": 350.0,
+      "earnout_max_pct_of_upfront": 0.3143,
+      "gaap_to_adjusted_gap_fy26_mid": 0.82,
+      "gaap_to_adjusted_gap_pct_of_adjusted": 0.1526
+    },
+    "gross_note_interest_run_rate": {
+      "by_note": {
+        "2028 4.550%": 22.75,
+        "2031 2.750%": 8.25,
+        "2033 5.650%": 28.25,
+        "2036 6.150%": 49.2
+      },
+      "notes_total": 108.45
+    },
+    "backlog_m": {
+      "2024-12-31": 749.3,
+      "2025-12-31": 2349.9,
+      "2026-03-31": 2591.0,
+      "2026-06-30": 2500.0,
+      "2026-09-30": 2600.0
+    },
+    "backlog_note": "Definition changed 2025-12-31 (all orders, any duration). 2024-12-31 $749.3m is the 10-K business-section backlog figure; Q2/Q3 2026 rounded to $0.1bn.",
+    "implied_orders_m": {
+      "2026-Q1": 1483.1,
+      "2026-Q2": 1380.3,
+      "2026-Q3": 1614.9
+    },
+    "implied_orders_rounding_band_m": {
+      "2026-Q2": 50.0,
+      "2026-Q3": 100.0
+    },
+    "implied_quarterly_book_to_bill": {
+      "2026-Q1": 1.194,
+      "2026-Q2": 0.938,
+      "2026-Q3": 1.066
+    },
+    "nine_month_2026": {
+      "sales": 4228.2,
+      "implied_orders": 4478.3,
+      "book_to_bill": 1.059,
+      "implied_orders_annualised": 5971.1
+    },
+    "backlog_growth_ytd_pct": 0.1064,
+    "fy2026_guidance": {
+      "q4_sales_mid": 1562.7,
+      "fy_sales_mid": 5790.9,
+      "adj_eps_mid": 5.375,
+      "gaap_eps_mid": 4.555,
+      "q4_maverick_sales_approx": 202.7,
+      "fy_sales_ex_maverick_mid": 5588.2
+    },
+    "consensus_snapshot": {
+      "fy26_eps": 5.38343,
+      "fy27_eps": 7.03176,
+      "fy27_rev_m": 7619.9,
+      "fy27_rev_growth_vs_guide_mid": 0.3158,
+      "fy27_eps_growth_vs_guide_mid": 0.3082,
+      "fwd_pe_fy27": 14.75,
+      "pe_fy26_guide_mid": 19.29,
+      "fy27_over_fy26_ratio": 1.3062,
+      "mean_target": 192.94444,
+      "median_target": 195.0
+    },
+    "adjusted_eps_history": {
+      "2018": 1.74,
+      "2019": 1.78,
+      "2020": 1.5,
+      "2021": 1.96,
+      "2022": 2.4,
+      "2023": 3.06,
+      "2024": 2.49,
+      "2025": 3.35
+    },
+    "adjusted_eps_basis": {
+      "2018": "incl. Thermal Management",
+      "2019": "incl. Thermal Management",
+      "2020": "incl. Thermal Management",
+      "2021": "incl. Thermal Management",
+      "2022": "incl. Thermal Management",
+      "2023": "incl. Thermal Management",
+      "2024": "continuing ops (ex Thermal)",
+      "2025": "continuing ops (ex Thermal)"
+    },
+    "adj_eps_cagr_same_basis": {
+      "2018_2023_incl_thermal": 0.1195,
+      "2024_2026E_continuing": 0.4692
+    },
+    "adj_eps_growth": {
+      "2019": 0.023,
+      "2020": -0.1573,
+      "2021": 0.3067,
+      "2022": 0.2245,
+      "2023": 0.275,
+      "2024": -0.1863,
+      "2025": 0.3454
+    },
+    "actual_vs_initial_guidance": {
+      "2019": {
+        "initial_mid": 1.85,
+        "actual": 1.78,
+        "beat_pct": -0.037837837837837895
+      },
+      "2020": {
+        "initial_mid": 1.9,
+        "actual": 1.5,
+        "beat_pct": -0.21052631578947367
+      },
+      "2021": {
+        "initial_mid": 1.63,
+        "actual": 1.96,
+        "beat_pct": 0.2024539877300615
+      },
+      "2022": {
+        "initial_mid": 2.1500000000000004,
+        "actual": 2.4,
+        "beat_pct": 0.11627906976744162
+      },
+      "2023": {
+        "initial_mid": 2.5599999999999996,
+        "actual": 3.06,
+        "beat_pct": 0.19531250000000022
+      },
+      "2025": {
+        "initial_mid": 3.0300000000000002,
+        "actual": 3.35,
+        "beat_pct": 0.10561056105610556
+      },
+      "2026": {
+        "initial_mid": 4.075,
+        "actual": 5.375,
+        "beat_pct": 0.3190184049079754
+      }
+    },
+    "adj_pe_history": {
+      "definition": "monthly close / adjusted EPS of that calendar year as finally reported (perfect-foresight current-year P/E)",
+      "yearly_means_2019_2025": {
+        "2019": 13.85,
+        "2020": 13.38,
+        "2021": 16.05,
+        "2022": 14.54,
+        "2023": 16.02,
+        "2024": 28.94,
+        "2025": 23.95
+      },
+      "min_2019_2025": 11.25,
+      "max_2019_2025": 34.13,
+      "mean_2019_2025": 18.1,
+      "median_2019_2025": 15.71,
+      "current_on_fy26_guide_mid": 19.29,
+      "current_percentile_vs_2019_2025": 0.726,
+      "caveat": "FY2024+ adjusted EPS excludes Thermal Management (continuing ops); 2018-2023 includes it. Prices are price-only monthly closes."
+    },
+    "cash_conversion_9m26": {
+      "cfo_cont": 581.9,
+      "net_income_cont": 558.6,
+      "cfo_over_ni": 1.042,
+      "fcf": 489.0,
+      "capex": 94.6,
+      "depreciation": 52.1,
+      "sbc": 30.9,
+      "sbc_pct_sales": 0.0073
+    }
+  }
+}

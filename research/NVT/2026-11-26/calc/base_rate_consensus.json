@@ -1,0 +1,11 @@
+{
+  "calc": "Reference-class check",
+  "result": {
+    "forecast": 0.3082,
+    "hist_mean": 0.16955,
+    "hist_median": 0.24975000000000003,
+    "hist_min": -0.1573,
+    "hist_max": 0.3454,
+    "percentile_of_forecast": 0.8333333333333334
+  }
+}

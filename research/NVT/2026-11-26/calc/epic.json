@@ -1,0 +1,104 @@
+{
+  "calc": "EPIC ranking",
+  "result": [
+    {
+      "factor": "F1 2027 legacy organic revenue: order intake vs sales (book-to-bill), data-center/infrastructure order conversion",
+      "E": 4,
+      "P": 4,
+      "I": 4,
+      "C": 4,
+      "total": 16,
+      "weighted": 16.0,
+      "gate": "CRITICAL",
+      "failing": ""
+    },
+    {
+      "factor": "F3 2027 legacy margin: price-cost (copper, steel, tariffs), liquid-cooling pricing, new-capacity absorption",
+      "E": 3,
+      "P": 3,
+      "I": 3,
+      "C": 3,
+      "total": 12,
+      "weighted": 12.0,
+      "gate": "CRITICAL",
+      "failing": ""
+    },
+    {
+      "factor": "F4 Aggregate hyperscaler capex 2027 (macro)",
+      "E": 5,
+      "P": 3,
+      "I": 2,
+      "C": 2,
+      "total": 12,
+      "weighted": 12.0,
+      "gate": "DEPRIORITISE (fails I,C)",
+      "failing": "I,C"
+    },
+    {
+      "factor": "F2 Maverick Power 2027 revenue/margin net of financing",
+      "E": 2,
+      "P": 4,
+      "I": 3,
+      "C": 3,
+      "total": 12,
+      "weighted": 12.0,
+      "gate": "DEPRIORITISE (fails E)",
+      "failing": "E"
+    },
+    {
+      "factor": "F5 Largest-customer (11% of 2025 sales) cancellation or delay",
+      "E": 4,
+      "P": 2,
+      "I": 2,
+      "C": 3,
+      "total": 11,
+      "weighted": 11.0,
+      "gate": "WATCH (low P, high E)",
+      "failing": "P,I"
+    },
+    {
+      "factor": "F6 Leverage, earnout and further M&A",
+      "E": 2,
+      "P": 3,
+      "I": 3,
+      "C": 2,
+      "total": 10,
+      "weighted": 10.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F9 Industrial and commercial/residential verticals (42% of sales)",
+      "E": 2,
+      "P": 3,
+      "I": 3,
+      "C": 2,
+      "total": 10,
+      "weighted": 10.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F8 Tariff regime changes (IEEPA refunds excluded from adjusted; Section 232/301)",
+      "E": 2,
+      "P": 3,
+      "I": 2,
+      "C": 2,
+      "total": 9,
+      "weighted": 9.0,
+      "gate": "DEPRIORITISE (fails E,I,C)",
+      "failing": "E,I,C"
+    },
+    {
+      "factor": "F7 Tax rate / Pillar II / Irish-UK domicile",
+      "E": 1,
+      "P": 2,
+      "I": 3,
+      "C": 2,
+      "total": 8,
+      "weighted": 8.0,
+      "gate": "DEPRIORITISE (fails E,P,C)",
+      "failing": "E,P,C"
+    }
+  ]
+}

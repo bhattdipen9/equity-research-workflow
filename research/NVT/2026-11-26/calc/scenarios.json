@@ -1,0 +1,40 @@
+{
+  "calc": "Scenarios",
+  "result": {
+    "price": 103.71,
+    "cases": [
+      {
+        "name": "Downside",
+        "target": 64.316057,
+        "price_return": -0.3798471024973483,
+        "total_return": -0.3798471024973483,
+        "prob": 0.25,
+        "metric": 5.2247,
+        "multiple": 12.31
+      },
+      {
+        "name": "Base",
+        "target": 100.49682711014027,
+        "price_return": -0.03098228608484932,
+        "total_return": -0.03098228608484932,
+        "prob": 0.5,
+        "metric": 6.8139,
+        "multiple": 14.748796887265776
+      },
+      {
+        "name": "Upside",
+        "target": 144.10825,
+        "price_return": 0.38953090348086006,
+        "total_return": 0.38953090348086006,
+        "prob": 0.25,
+        "metric": 7.975,
+        "multiple": 18.07
+      }
+    ],
+    "upside_to_downside_ratio": 1.0254939445894007,
+    "note": "ratio = (upside target - price)/(price - downside target)",
+    "prob_weighted_target": 102.35449030507013,
+    "prob_weighted_return": -0.013070192796546753,
+    "prob_caveat": "Probabilities are explicit judgements, not measurements; a probability-weighted return is not a complete risk measure."
+  }
+}

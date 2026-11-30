@@ -1,0 +1,160 @@
+{
+  "calc": "valuation inputs and results",
+  "result": {
+    "basis": "FY2027 adjusted EPS (company definition) = NTM; no roll-forward",
+    "current_fwd_pe_on_consensus": 14.7488,
+    "history_realized_fwd_pe_annual_means": {
+      "2019": 16.43,
+      "2020": 10.24,
+      "2021": 13.1,
+      "2022": 11.4,
+      "2025": 14.93
+    },
+    "history_realized_fwd_pe_range_2019_2025_ex2023_2024": [
+      8.61,
+      21.27
+    ],
+    "history_realized_fwd_pe_median": 12.63,
+    "expected_basis_years_below_current": 5,
+    "expected_basis_years_total": 6,
+    "current_fwd_percentile_vs_history": 0.717,
+    "peers_only_fwd_pe": [
+      13.245702,
+      13.579692,
+      14.850216,
+      15.977047,
+      17.558464,
+      18.588167,
+      19.269865
+    ],
+    "peers_only_median": 15.98,
+    "dc_peers": [
+      "VRT",
+      "ETN",
+      "POWL",
+      "HUBB"
+    ],
+    "dc_peers_fwd_pe": [
+      15.977047,
+      17.558464,
+      18.588167,
+      19.269865
+    ],
+    "dc_peers_median": 18.07,
+    "history_expected_basis_fwd_pe_annual_means": {
+      "2018": 13.87,
+      "2019": 12.97,
+      "2020": 12.31,
+      "2021": 14.63,
+      "2022": 13.63,
+      "2025": 19.69
+    },
+    "peers": [
+      "ETN",
+      "VRT",
+      "HUBB",
+      "POWL",
+      "AYI",
+      "ATKR",
+      "MOD"
+    ],
+    "multiples": {
+      "base_current_held_flat": 14.7488,
+      "downside_industrial_era_low_expected_basis": 12.31,
+      "upside_dc_peers_median": 18.07,
+      "peers_only_median_all7": 15.98,
+      "realized_basis_industrial_low_superseded": 10.24,
+      "own_history_median_realized_fwd": 12.63,
+      "dc_era_mean_fwd": 14.93
+    },
+    "scenario_eps": {
+      "Downside": 5.2247,
+      "Base": 6.8139,
+      "Upside": 7.975
+    },
+    "sensitivities": {
+      "base_eps_x_own_history_median_realized_fwd": 86.06,
+      "base_eps_x_peers_median": 108.89,
+      "consensus_eps_x_own_history_median_realized_fwd": 88.81,
+      "base_eps_x_dc_era_mean_fwd": 101.73,
+      "implied_pe_on_base_eps_today": 15.22,
+      "worst_case_downside_eps_x_hist_trough": 44.98,
+      "upside_eps_x_dc_era_mean": 119.07,
+      "nvt_fwd_pe_vs_peer_median": -0.077,
+      "upside_multiple_vs_current": 0.2252,
+      "base_eps_x_dc_peers_median": 123.13
+    },
+    "advice_target": {
+      "A_price": 103.71,
+      "B_cons_NTM_EPS_Y1": 7.03176,
+      "C_current_multiple": 14.748796887265776,
+      "D_market_multiple": 14.748796887265776,
+      "E_premium_to_market": 0.0,
+      "F_cons_NTM_EPS_Y2": 7.03176,
+      "G_cons_growth_time_passage": 0.0,
+      "H_analyst_NTM_EPS_Y2": 6.8139,
+      "J_analyst_vs_cons_Y2": -0.03098228608484932,
+      "K_market_multiple_future": 14.748796887265776,
+      "L_future_premium": 0.0,
+      "M_target_multiple": 14.748796887265776,
+      "N_target_vs_current_multiple": 0.0,
+      "O_price_target": 100.49682711014027,
+      "P_return": -0.03098228608484932,
+      "check_product": -0.03098228608484932,
+      "verdict": "NOT DIFFERENTIATED: J and N below threshold \u2014 return is time passage; no stock call",
+      "threshold": 0.1
+    },
+    "waterfall": {
+      "price": 103.71,
+      "current_multiple": 14.748796887265776,
+      "time_passage_effect": 0.0,
+      "forecast_effect": -3.213172889859721,
+      "valuation_effect": 0.0,
+      "target": 100.49682711014027,
+      "upside": -0.03098228608484932,
+      "share_of_upside_from_time": -0.0
+    },
+    "invariance_check": {
+      "target_when_ours_equals_consensus": 103.71,
+      "price": 103.71,
+      "passes": true
+    },
+    "scenarios": {
+      "price": 103.71,
+      "cases": [
+        {
+          "name": "Downside",
+          "target": 64.316057,
+          "price_return": -0.3798471024973483,
+          "total_return": -0.3798471024973483,
+          "prob": 0.25,
+          "metric": 5.2247,
+          "multiple": 12.31
+        },
+        {
+          "name": "Base",
+          "target": 100.49682711014027,
+          "price_return": -0.03098228608484932,
+          "total_return": -0.03098228608484932,
+          "prob": 0.5,
+          "metric": 6.8139,
+          "multiple": 14.748796887265776
+        },
+        {
+          "name": "Upside",
+          "target": 144.10825,
+          "price_return": 0.38953090348086006,
+          "total_return": 0.38953090348086006,
+          "prob": 0.25,
+          "metric": 7.975,
+          "multiple": 18.07
+        }
+      ],
+      "upside_to_downside_ratio": 1.0254939445894007,
+      "note": "ratio = (upside target - price)/(price - downside target)",
+      "prob_weighted_target": 102.35449030507013,
+      "prob_weighted_return": -0.013070192796546753,
+      "prob_caveat": "Probabilities are explicit judgements, not measurements; a probability-weighted return is not a complete risk measure."
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "calc": "NVT driver model FY26E anchor -> FY27E",
+  "result": {
+    "anchor_fy26": {
+      "adj_oi": 1223.8,
+      "adj_ros": 0.2113,
+      "q4_adj_oi": 317.2,
+      "q4_adj_ros": 0.203,
+      "net_interest": 88.9,
+      "adj_ni": 881.3,
+      "adj_eps": 5.3735,
+      "guide_adj_eps": "5.36-5.39",
+      "guide_adj_ni": 882.0,
+      "revenue": 5790.9
+    },
+    "legacy_fy26": {
+      "revenue": 5588.2,
+      "adj_oi": 1193.4,
+      "adj_ros": 0.2136
+    },
+    "assumptions": {
+      "tax": 0.22,
+      "shares": 164.0,
+      "other_expense": 5.1,
+      "maverick_fy27_rev": 875.0,
+      "maverick_fy27_margin": 0.16,
+      "net_interest_fy27": 141.0,
+      "maverick_q4_26_margin": 0.15
+    },
+    "consensus_fy27": {
+      "adj_eps": 7.03176,
+      "revenue": 7619.9
+    },
+    "consensus_replication": {
+      "label": "consensus-implied",
+      "why": "consensus revenue less our Maverick; 25% incremental (mgmt core mid-20s)",
+      "legacy_organic_growth": 0.20698972835617901,
+      "incremental_margin": 0.25,
+      "legacy_margin_adj": 0.0,
+      "legacy_revenue": 6744.9,
+      "maverick_revenue": 875.0,
+      "revenue": 7619.9,
+      "adj_oi": 1622.6,
+      "adj_ros": 0.2129,
+      "net_interest": 141.0,
+      "adj_ni": 1151.7,
+      "adj_eps": 7.0223,
+      "adj_eps_vs_cons": -0.0013,
+      "adj_eps_growth_vs_fy26": 0.3068,
+      "revenue_vs_cons": 0.0
+    },
+    "order_bridge": {
+      "orders_9m26": 4478.3,
+      "q4_legacy_sales": 1360.0,
+      "q4_btb_assumed": 1.059,
+      "orders_2026e_legacy": 5918.5,
+      "btb_2026e": 1.059,
+      "consensus_implied_order_growth_at_btb_1.03": 0.1738,
+      "consensus_implied_order_growth_at_btb_1.00": 0.1396,
+      "caveat": "Implied orders use RPO rounded to $0.1bn at Q2/Q3 (+-$100m on Q3); organic orders definition may include EPG after its May-2026 anniversary",
+      "q3_rpo_rounding_100m_as_pct_of_2026e_orders": 0.0169,
+      "legacy_growth_if_orders_flat_btb_1.00": 0.0591
+    },
+    "scenarios": {
+      "Downside": {
+        "label": "Downside",
+        "why": "Legacy orders -10% in 2027 against a +40% Q1'26 comparison (data-center digestion/pushouts per the capacity-at-risk view, share loss vs peers, largest-customer pause); backlog drawn down (book-to-bill 0.97) so legacy revenue declines; 35% decremental on lost volume (new capacity under-absorbed); price-cost -1.0pt (copper/steel, liquid-cooling component pricing)",
+        "legacy_organic_growth": -0.017317049142947405,
+        "incremental_margin": 0.35,
+        "legacy_margin_adj": -0.01,
+        "legacy_revenue": 5491.4,
+        "maverick_revenue": 875.0,
+        "revenue": 6366.4,
+        "adj_oi": 1244.6,
+        "adj_ros": 0.1955,
+        "net_interest": 141.0,
+        "adj_ni": 856.9,
+        "adj_eps": 5.2247,
+        "adj_eps_vs_cons": -0.257,
+        "adj_eps_growth_vs_fy26": -0.0277,
+        "revenue_vs_cons": -0.1645,
+        "order_growth_2027": -0.1,
+        "btb_2027": 0.97,
+        "multiple": null
+      },
+      "Base": {
+        "label": "Base",
+        "why": "Legacy orders grow low double digits (+11%) in 2027, the rate of the two most recent quarters (both against the hardest comparisons; trailing-12-month growth is higher per the CFO); legacy backlog held flat (book-to-bill 1.00: management called legacy backlog 'around the right level' and is working down lead times, Q2'26 call); 'mid-20s' core incremental margin; price-cost neutral",
+        "legacy_organic_growth": 0.17561637020865417,
+        "incremental_margin": 0.25,
+        "legacy_margin_adj": 0.0,
+        "legacy_revenue": 6569.6,
+        "maverick_revenue": 875.0,
+        "revenue": 7444.6,
+        "adj_oi": 1578.8,
+        "adj_ros": 0.2121,
+        "net_interest": 141.0,
+        "adj_ni": 1117.5,
+        "adj_eps": 6.8139,
+        "adj_eps_vs_cons": -0.031,
+        "adj_eps_growth_vs_fy26": 0.268,
+        "revenue_vs_cons": -0.023,
+        "order_growth_2027": 0.11,
+        "btb_2027": 1.0,
+        "multiple": null
+      },
+      "Upside": {
+        "label": "Upside",
+        "why": "Orders re-accelerate to +25% with the market (peers' DC orders +100%, hyperscaler 2027 capex up, 'very strong' October, Blaine 2/Arizona capacity mid-2027, modular liquid cooling); backlog flat; price ahead of cost +0.5pt",
+        "legacy_organic_growth": 0.32389230879352926,
+        "incremental_margin": 0.25,
+        "legacy_margin_adj": 0.005,
+        "legacy_revenue": 7398.2,
+        "maverick_revenue": 875.0,
+        "revenue": 8273.2,
+        "adj_oi": 1822.9,
+        "adj_ros": 0.2203,
+        "net_interest": 141.0,
+        "adj_ni": 1307.9,
+        "adj_eps": 7.975,
+        "adj_eps_vs_cons": 0.1341,
+        "adj_eps_growth_vs_fy26": 0.4841,
+        "revenue_vs_cons": 0.0857,
+        "order_growth_2027": 0.25,
+        "btb_2027": 1.0,
+        "multiple": null
+      }
+    },
+    "sensitivities_unrounded": {
+      "eps_per_1pt_legacy_growth": 0.06639999999999979,
+      "eps_per_1pt_legacy_margin": 0.31239999999999934,
+      "eps_per_5pt_incremental_margin": 0.2333999999999996,
+      "eps_per_100m_maverick_rev_at_16pct": 0.07609756097560975
+    },
+    "gaps_vs_consensus": {
+      "Downside": {
+        "eps_gap_vs_cons": -1.8071,
+        "gap_over_magic_eps": -2.57,
+        "pretax_gap": -379.9
+      },
+      "Base": {
+        "eps_gap_vs_cons": -0.2179,
+        "gap_over_magic_eps": -0.31,
+        "pretax_gap": -45.8
+      },
+      "Upside": {
+        "eps_gap_vs_cons": 0.9432,
+        "gap_over_magic_eps": 1.341,
+        "pretax_gap": 198.3
+      }
+    },
+    "eps_grid_q4_btb_x_btb27_at_base_orders": {
+      "q4btb1.059_btb27_0.97": 7.056,
+      "q4btb1.059_btb27_1.0": 6.814,
+      "q4btb1.059_btb27_1.03": 6.586,
+      "q4btb1.15_btb27_0.97": 7.224,
+      "q4btb1.15_btb27_1.0": 6.977,
+      "q4btb1.15_btb27_1.03": 6.745,
+      "q4btb1.25_btb27_0.97": 7.409,
+      "q4btb1.25_btb27_1.0": 7.157,
+      "q4btb1.25_btb27_1.03": 6.919,
+      "q4btb1.35_btb27_0.97": 7.594,
+      "q4btb1.35_btb27_1.0": 7.336,
+      "q4btb1.35_btb27_1.03": 7.093
+    },
+    "legacy_growth_gap_base_vs_consensus_pts": -3.14,
+    "interest_coverage_ltm_adj_ebitda_over_fy27_interest": 8.4,
+    "cash_check_fy27_base": {
+      "adj_ni": 1117.5,
+      "fcf_at_95pct": 1061.6,
+      "dividends": 137.8,
+      "cash_after_dividends": 923.9,
+      "note": "supports ~$600m mid-2027 paydown assumed in net interest; earnout (<= $550m, 2027-28 metrics) excluded"
+    },
+    "sensitivities_pct_of_consensus_eps": {
+      "eps_per_1pt_legacy_growth": 0.0094,
+      "eps_per_1pt_legacy_margin": 0.0444,
+      "eps_per_5pt_incremental_margin": 0.0332,
+      "eps_per_100m_maverick_rev_at_16pct": 0.0108,
+      "legacy_growth_pts_for_10pct_eps": 10.59
+    }
+  }
+}

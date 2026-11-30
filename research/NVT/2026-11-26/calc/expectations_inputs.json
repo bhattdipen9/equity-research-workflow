@@ -1,0 +1,203 @@
+{
+  "calc": "expectations inputs",
+  "result": {
+    "implied_legacy_organic_growth_fy27_by_maverick_rev": {
+      "800.0": 0.2204,
+      "875.0": 0.207,
+      "950.0": 0.1936
+    },
+    "legacy_fy26_base": 5588.2,
+    "maverick_q4_26": 202.7,
+    "materiality_items": [
+      {
+        "name": "F1 legacy organic growth -5 pts on FY26 ex-Maverick sales at 25% incremental",
+        "pretax": -69.9,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F1 legacy organic growth -10 pts at 25% incremental",
+        "pretax": -139.7,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F1 legacy organic growth -10 pts at 35% decremental (under-absorbed new capacity)",
+        "pretax": -195.6,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F3 adjusted operating margin -1 pt on FY27 consensus revenue",
+        "pretax": -76.2,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F3 adjusted operating margin -2 pts on FY27 consensus revenue",
+        "pretax": -152.4,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F1+F3 combined: legacy growth -8 pts at 25% plus margin -1 pt",
+        "pretax": -188.0,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F2 Maverick FY27 revenue -$150m at 15% margin",
+        "pretax": -22.5,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F2 Maverick margin -3 pts on $875m",
+        "pretax": -26.2,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Net interest +$20m",
+        "pretax": -20.0,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Tax rate +1 pt on ~$1,480m adjusted pretax",
+        "pretax": -14.8,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Largest customer (11% of 2025 sales of $3,893.1m) volume -50% at 30% decremental",
+        "pretax": -64.2,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Largest customer at 11% of FY2027 consensus revenue, volume -50% at 30% decremental",
+        "pretax": -125.7,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "Unrecovered tariff cost +$50m",
+        "pretax": -50.0,
+        "verdict": "NOT MATERIAL"
+      }
+    ],
+    "magic_number_pretax": 147.84726153846154,
+    "consensus_quality": {
+      "consensus_Q4_26_eps": {
+        "n": 17,
+        "mean": 1.33921,
+        "low": 1.3207,
+        "high": 1.38566,
+        "range_pct_of_mean": 0.04850620888434219,
+        "flags": []
+      },
+      "consensus_Q1_27_eps": {
+        "n": 12,
+        "mean": 1.46804,
+        "low": 1.35883,
+        "high": 1.59,
+        "range_pct_of_mean": 0.15746846134982703,
+        "flags": []
+      },
+      "consensus_FY26_eps": {
+        "n": 19,
+        "mean": 5.38343,
+        "low": 5.18,
+        "high": 5.44212,
+        "range_pct_of_mean": 0.04869014735958308,
+        "flags": []
+      },
+      "consensus_FY27_eps": {
+        "n": 18,
+        "mean": 7.03176,
+        "low": 6.44,
+        "high": 7.71,
+        "range_pct_of_mean": 0.18060912204057014,
+        "flags": []
+      },
+      "consensus_FY26_rev": {
+        "n": 19,
+        "mean": 5805.35737,
+        "low": 5742.0,
+        "high": 5894.20606,
+        "range_pct_of_mean": 0.026218206787156056,
+        "flags": []
+      },
+      "consensus_FY27_rev": {
+        "n": 19,
+        "mean": 7619.93323,
+        "low": 7306.4,
+        "high": 7904.86,
+        "range_pct_of_mean": 0.0785387459359667,
+        "flags": []
+      }
+    },
+    "eps_trend_vs_90d": {
+      "0q": {
+        "current": 0.099,
+        "7daysAgo": 0.099,
+        "30daysAgo": 0.0219,
+        "60daysAgo": -0.0029
+      },
+      "+1q": {
+        "current": 0.0538,
+        "7daysAgo": 0.0526,
+        "30daysAgo": 0.0695,
+        "60daysAgo": 0.0044
+      },
+      "0y": {
+        "current": 0.0489,
+        "7daysAgo": 0.0489,
+        "30daysAgo": 0.0071,
+        "60daysAgo": 0.0015
+      },
+      "+1y": {
+        "current": 0.0885,
+        "7daysAgo": 0.0885,
+        "30daysAgo": 0.0484,
+        "60daysAgo": -0.0019
+      }
+    },
+    "wacc": {
+      "rf_10y": 0.0485,
+      "rf_date": "2026-11-25",
+      "beta_provider": 1.381,
+      "erp_assumption": 0.05,
+      "ke": 0.1176,
+      "kd_pre_tax": 0.0615,
+      "tax": 0.22,
+      "E": 17008.4,
+      "D": 3047.0,
+      "wacc": 0.107
+    },
+    "fcff0": 884.5,
+    "fcff0_basis": "FY26E FCF = 92.5% x $882m adj NI (guide 90-95%) + $88m adj net interest x (1-22%)",
+    "net_debt_used": 3123.0,
+    "reverse_dcf": {
+      "wacc0.107_g0.03": {
+        "implied_fcff_cagr": 0.09636556995678502,
+        "years": 10,
+        "target_ev": 20131.44,
+        "assumptions": {
+          "wacc": 0.107,
+          "terminal_growth": 0.03,
+          "fcff0": 884.5
+        }
+      },
+      "wacc0.09_g0.03": {
+        "implied_fcff_cagr": 0.061262096972050206,
+        "years": 10,
+        "target_ev": 20131.44,
+        "assumptions": {
+          "wacc": 0.09,
+          "terminal_growth": 0.03,
+          "fcff0": 884.5
+        }
+      },
+      "wacc0.11_g0.03": {
+        "implied_fcff_cagr": 0.10209235254455107,
+        "years": 10,
+        "target_ev": 20131.44,
+        "assumptions": {
+          "wacc": 0.11,
+          "terminal_growth": 0.03,
+          "fcff0": 884.5
+        }
+      }
+    }
+  }
+}

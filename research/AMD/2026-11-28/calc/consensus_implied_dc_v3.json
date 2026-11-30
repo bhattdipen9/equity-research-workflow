@@ -1,0 +1,15 @@
+{
+ "fy27_cons_rev": 95771.9,
+ "fy27_low": 80695.0,
+ "fy27_high": 120267.0,
+ "fy26_cons_rev": 52234.4,
+ "fy26_dc_est": 33389,
+ "nondc27_proxy": 19921.3,
+ "implied_dc27": 75850.6,
+ "implied_dc27_growth": 1.2717,
+ "implied_dc27_low": 60773.7,
+ "implied_dc27_high": 100345.7,
+ "dc_share_of_rev": 0.792,
+ "total_growth": 0.8335,
+ "note": "Consensus segment split not available (gap). Implied DC = consensus FY2027 revenue - non-DC proxy (OUR_ESTIMATE: FY2026E Client&Gaming x1.05, Embedded x1.10; FY2026E from 9M actuals + Q4 split estimate in the model config)."
+}

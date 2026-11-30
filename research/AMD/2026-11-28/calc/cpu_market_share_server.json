@@ -1,0 +1,26 @@
+{
+  "calc": "Industry size and market share",
+  "result": {
+    "size_low": 30000.0,
+    "size_high": 35000.0,
+    "size_median": 32500.0,
+    "size_spread_pct_of_median": 0.15384615384615385,
+    "size_sources": [
+      "FactSet Insight 2026-08-12 'Agentic AI and the claimed $200bn CPU market' - low end of $30-35bn CY2025 range (based on company announcements) [IC13]",
+      "FactSet Insight 2026-08-12 - high end of $30-35bn CY2025 range [IC13]"
+    ],
+    "bottom_up_sum": 16919.0,
+    "coverage_of_median": 0.5205846153846154,
+    "participants": [
+      {
+        "name": "Intel DCAI",
+        "revenue": 16919.0,
+        "basis": "Intel DCAI segment revenue FY2025 (Q4'25 earnings release, Exhibit 99.1, 2026-01-22); includes non-CPU DC products - upper bound for Xeon",
+        "share_low_pct": 48.34,
+        "share_high_pct": 56.39666666666667,
+        "share_mid_pct": 52.058461538461536
+      }
+    ],
+    "flags": []
+  }
+}

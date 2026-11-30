@@ -1,0 +1,20 @@
+{
+ "ei_rev": {
+  "2025": 1466.777,
+  "2026": 3704.7853466000006,
+  "2027": 4679.88484982512,
+  "2028": 5241.471031804135
+ },
+ "share": {
+  "2025_vs_dc_2025": 0.02949066087620886,
+  "2025_vs_dc_mfg_2025": 0.005565312247445524,
+  "2027_vs_dc_saar_sep2026": 0.048515320538918126,
+  "2027_vs_dc_saar_plus_mfg_2025": 0.015082682365799885
+ },
+ "sizes": {
+  "dc_2025": 49737.0,
+  "dc_plus_mfg_2025": 263557.0,
+  "dc_saar_sep2026": 96462.0
+ },
+ "note": "Industry size held at the Sep-2026 SAAR (no 2027 forecast in a cited source); whole-project value, so shares understate STRL's share of site/electrical work."
+}

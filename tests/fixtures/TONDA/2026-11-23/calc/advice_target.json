@@ -1,0 +1,24 @@
+{
+  "calc": "ADViCE price-target table",
+  "result": {
+    "A_price": 25.0,
+    "B_cons_NTM_EPS_Y1": 2.77,
+    "C_current_multiple": 9.025270758122744,
+    "D_market_multiple": 15.0,
+    "E_premium_to_market": -0.39831528279181705,
+    "F_cons_NTM_EPS_Y2": 2.98,
+    "G_cons_growth_time_passage": 0.07581227436823101,
+    "H_analyst_NTM_EPS_Y2": 3.0,
+    "J_analyst_vs_cons_Y2": 0.006711409395973256,
+    "K_market_multiple_future": 15.0,
+    "L_future_premium": -0.3333,
+    "M_target_multiple": 10.0005,
+    "N_target_vs_current_multiple": 0.10805540000000002,
+    "O_price_target": 30.0015,
+    "P_return": 0.2000599999999999,
+    "check_product": 0.20006000000000013,
+    "verdict": "DIFFERENTIATED on valuation (N)",
+    "warning": "Valuation-only call: historically fails ~85% of the time unless a forecast change or a cycle/life-cycle/transformation inflection justifies the re-rating.",
+    "threshold": 0.1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "calc": "Reverse DCF (priced-in growth)",
+  "result": {
+    "implied_fcff_cagr": 0.3526009748059421,
+    "years": 10,
+    "target_ev": 698595.9400000001,
+    "assumptions": {
+      "wacc": 0.13091712822352206,
+      "terminal_growth": 0.035,
+      "fcff0": 6909.6
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "_scope": "US, calendar 2025 (IESC fiscal year ended 2025-09-30), nominal USD millions. Top-down = Census value of private construction put in place (ALL trades, owner spend), so contractor segment revenue is a share of total project value, not of a site-work/electrical-only market (no government series for that trade slice; see gap list). Participant revenue = data-center/technology-tied segment or end-market lines only, never company totals.",
+ "size_estimates": [
+  {"source": "US Census Bureau, Annual Value of Private Construction Put in Place 2022-2025 (private.xlsx, row 'Data center', 2025; file dated 2026-08-03) - narrow: data centers only", "value": 49737},
+  {"source": "US Census Bureau, same table, 'Data center' 49,737 + 'Manufacturing' 213,820, 2025 - broad mission-critical (data center + all manufacturing incl. semiconductor/battery); sum by script", "value": 263557}
+ ],
+ "participants": [
+  {"name": "STRL E-Infrastructure Solutions", "revenue": 1466.777, "basis": "Segment revenue FY2025, 10-K filed 2026-02-26, Note 20 / MD&A; includes data center, manufacturing, warehouse; includes $170.4m from CEC acquired 2025-09-01"},
+  {"name": "FIX Technology customers (both segments)", "revenue": 4098.854, "basis": "Revenue by type of customer 'Technology' FY2025, 10-K filed 2026-02-19 revenue disaggregation note; mechanical+electrical; includes some non-data-center tech"},
+  {"name": "EME US electrical - Network and communications", "revenue": 2461.883, "basis": "US electrical construction segment, Network and communications market sector FY2025, 10-K filed 2026-02-26 revenue disaggregation (sector includes data centers, fiber, cabling)"},
+  {"name": "EME US mechanical - Network and communications", "revenue": 1670.355, "basis": "US mechanical construction segment, Network and communications market sector FY2025, 10-K filed 2026-02-26"},
+  {"name": "IESC Communications segment", "revenue": 1140.640, "basis": "Communications segment revenue FY ended 2025-09-30 (10-K filed 2026-11-20 comparative); data-center-led but includes distribution centers and high-tech manufacturing"}
+ ]
+}

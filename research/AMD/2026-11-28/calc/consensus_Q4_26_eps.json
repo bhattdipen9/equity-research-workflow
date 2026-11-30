@@ -1,0 +1,11 @@
+{
+  "calc": "Consensus quality",
+  "result": {
+    "n": 38,
+    "mean": 2.93078,
+    "low": 2.72,
+    "high": 3.05,
+    "range_pct_of_mean": 0.11259801145087643,
+    "flags": []
+  }
+}

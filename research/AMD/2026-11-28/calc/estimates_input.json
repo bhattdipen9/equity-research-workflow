@@ -1,0 +1,51 @@
+{
+  "price": 424.54,
+  "ev": 698595.9400000001,
+  "years": [
+    {
+      "label": "FY2026E",
+      "ours": {
+        "revenue": 52164.614100000006,
+        "ebitda": 13662.321035800001,
+        "eps": 8.0293102504401
+      },
+      "consensus": {
+        "revenue": 52234.35679,
+        "ebitda": 14283.44755,
+        "eps": 8.08682
+      }
+    },
+    {
+      "label": "FY2027E",
+      "ours": {
+        "revenue": 89079.20251620002,
+        "ebitda": 28147.86957671791,
+        "eps": 15.516923117409611
+      },
+      "consensus": {
+        "revenue": 95771.90683,
+        "ebitda": 31980.54729,
+        "eps": 17.60696
+      }
+    },
+    {
+      "label": "FY2028E",
+      "ours": {
+        "revenue": 125086.62444417272,
+        "ebitda": 41519.04033507421,
+        "eps": 22.728251765482025
+      },
+      "consensus": {
+        "revenue": 134300.37424,
+        "ebitda": 47059.70054,
+        "eps": 25.39682
+      }
+    }
+  ],
+  "eps_basis": "adjusted",
+  "consensus_period_mapping": {
+    "0y": 2026,
+    "+1y": 2027
+  },
+  "note": "ours = model of record (calc/model_export.json); consensus FY2026-FY2027 revenue and EPS from the Yahoo snapshot (identical to Capital IQ means); EBITDA FY2026-FY2028 and FY2028 revenue and EPS from S&P Capital IQ (calc/capiq_consensus.json)"
+}

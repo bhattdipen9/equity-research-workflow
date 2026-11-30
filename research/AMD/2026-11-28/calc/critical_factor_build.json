@@ -1,0 +1,91 @@
+{
+ "inputs": {
+  "dc26_m": 33858.0,
+  "server26_m": 19500.0,
+  "ai26_m": 14358.0,
+  "contra_per_gw_m": 380.0,
+  "consensus_dc27_m": 79160.20683000001,
+  "consensus_dc_margin": 0.3822393120445059
+ },
+ "cases": {
+  "base": {
+   "gw": 2.42,
+   "rev_per_gw_m": 14210.0,
+   "server_m": 39000.0,
+   "server_growth": 1.0,
+   "ai_net_m": 33468.6,
+   "ai_growth": 1.331,
+   "dc_rev_m": 72468.6,
+   "dc_growth": 1.1404,
+   "margin_pre_contra": 0.3675,
+   "dc_oi_m": 26050.6,
+   "dc_margin": 0.3595,
+   "dc_rev_vs_consensus_m": -6691.6,
+   "dc_rev_vs_consensus_pct": -0.0845
+  },
+  "best": {
+   "gw": 3.2,
+   "rev_per_gw_m": 17500.0,
+   "server_m": 42900.0,
+   "server_growth": 1.2,
+   "ai_net_m": 54784.0,
+   "ai_growth": 2.8156,
+   "dc_rev_m": 97684.0,
+   "dc_growth": 1.8851,
+   "margin_pre_contra": 0.39,
+   "dc_oi_m": 37355.0,
+   "dc_margin": 0.3824,
+   "dc_rev_vs_consensus_m": 18523.8,
+   "dc_rev_vs_consensus_pct": 0.234
+  },
+  "worst": {
+   "gw": 1.4,
+   "rev_per_gw_m": 11000.0,
+   "server_m": 33150.0,
+   "server_growth": 0.7,
+   "ai_net_m": 14868.0,
+   "ai_growth": 0.0355,
+   "dc_rev_m": 48018.0,
+   "dc_growth": 0.4182,
+   "margin_pre_contra": 0.335,
+   "dc_oi_m": 15732.3,
+   "dc_margin": 0.3276,
+   "dc_rev_vs_consensus_m": -31142.2,
+   "dc_rev_vs_consensus_pct": -0.3934
+  }
+ },
+ "consensus_implied": {
+  "server_m": 39000.0,
+  "gw_at_15bn_per_gw": 2.75,
+  "ai_rev_m": 40160.2,
+  "ai_growth": 1.7971,
+  "gw_at_base_net_per_gw": 2.9,
+  "dc_margin": 0.3822393120445059,
+  "dc_oi_m": 30258.1
+ },
+ "base_vs_consensus": {
+  "dc_oi_gap_pretax_m": -4207.5,
+  "of_which_volume_at_consensus_margin_m": -2557.8,
+  "of_which_margin_m": -1649.7,
+  "eps_effect": -2.195,
+  "magic_number_pretax_m": 2891.9,
+  "vs_magic_number": -1.45,
+  "volume_only_vs_magic_number": -0.88,
+  "margin_only_vs_magic_number": -0.57,
+  "eps_effect_pct_of_fy27_cons": -0.1246
+ },
+ "consensus_implied_gw_by_server_base": {
+  "17.5bn": {
+   "at_our_net_per_gw": 3.19,
+   "at_15bn_per_gw": 3.02
+  },
+  "19.5bn": {
+   "at_our_net_per_gw": 2.9,
+   "at_15bn_per_gw": 2.75
+  },
+  "21.5bn": {
+   "at_our_net_per_gw": 2.61,
+   "at_15bn_per_gw": 2.47
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+  "calc": "EPIC ranking",
+  "result": [
+    {
+      "factor": "F1 FY2027 E-Infrastructure operating margin vs consensus-implied ~22.1% (CEC mix, estimate-change releases, labour vs pricing)",
+      "E": 4,
+      "P": 3,
+      "I": 3,
+      "C": 4,
+      "total": 14,
+      "weighted": 14.0,
+      "gate": "CRITICAL",
+      "failing": ""
+    },
+    {
+      "factor": "F2 FY2027 E-Infrastructure revenue: conversion of $2.0bn unsigned awards / Texas-Georgia executive-order scope",
+      "E": 4,
+      "P": 3,
+      "I": 3,
+      "C": 3,
+      "total": 13,
+      "weighted": 13.0,
+      "gate": "CRITICAL",
+      "failing": ""
+    },
+    {
+      "factor": "F3 Cash conversion / receivables build",
+      "E": 1,
+      "P": 4,
+      "I": 4,
+      "C": 3,
+      "total": 12,
+      "weighted": 12.0,
+      "gate": "DEPRIORITISE (fails E)",
+      "failing": "E"
+    },
+    {
+      "factor": "F8 Aggregate hyperscaler capex 2027-28 (macro)",
+      "E": 5,
+      "P": 2,
+      "I": 2,
+      "C": 2,
+      "total": 11,
+      "weighted": 11.0,
+      "gate": "WATCH (low P, high E)",
+      "failing": "P,I,C"
+    },
+    {
+      "factor": "F7 Further M&A",
+      "E": 3,
+      "P": 3,
+      "I": 2,
+      "C": 3,
+      "total": 11,
+      "weighted": 11.0,
+      "gate": "DEPRIORITISE (fails I)",
+      "failing": "I"
+    },
+    {
+      "factor": "F5 Building Solutions housing downturn (DFW, Houston, Phoenix)",
+      "E": 1,
+      "P": 4,
+      "I": 3,
+      "C": 2,
+      "total": 10,
+      "weighted": 10.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F9 Corporate G&A and public-company cost step-up",
+      "E": 1,
+      "P": 3,
+      "I": 4,
+      "C": 2,
+      "total": 10,
+      "weighted": 10.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F4 Transportation (IIJA reauthorisation, state programmes)",
+      "E": 1,
+      "P": 3,
+      "I": 3,
+      "C": 2,
+      "total": 9,
+      "weighted": 9.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F6 NCI / JV share of profit",
+      "E": 1,
+      "P": 3,
+      "I": 3,
+      "C": 2,
+      "total": 9,
+      "weighted": 9.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    }
+  ]
+}

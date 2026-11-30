@@ -1,0 +1,4 @@
+{"price": 272.25, "dividend": 0, "cases": [
+ {"name": "Downside", "metric": 19.834350538611716, "multiple": 6.414361553016198},
+ {"name": "Base", "metric": 26.382050538611715, "multiple": 9.75716573777971},
+ {"name": "Upside", "metric": 29.806350538611714, "multiple": 11.88267175}]}

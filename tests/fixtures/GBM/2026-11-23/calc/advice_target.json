@@ -1,0 +1,23 @@
+{
+  "calc": "ADViCE price-target table",
+  "result": {
+    "A_price": 63.5,
+    "B_cons_NTM_EPS_Y1": 5.8,
+    "C_current_multiple": 10.948275862068966,
+    "D_market_multiple": 13.75,
+    "E_premium_to_market": -0.20376175548589337,
+    "F_cons_NTM_EPS_Y2": 5.9,
+    "G_cons_growth_time_passage": 0.017241379310344973,
+    "H_analyst_NTM_EPS_Y2": 6.8,
+    "J_analyst_vs_cons_Y2": 0.15254237288135575,
+    "K_market_multiple_future": 13.75,
+    "L_future_premium": -0.2,
+    "M_target_multiple": 11.0,
+    "N_target_vs_current_multiple": 0.0047244094488188,
+    "O_price_target": 74.8,
+    "P_return": 0.17795275590551185,
+    "check_product": 0.17795275590551163,
+    "verdict": "DIFFERENTIATED on forecast (J)",
+    "threshold": 0.1
+  }
+}

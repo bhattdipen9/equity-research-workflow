@@ -1,0 +1,56 @@
+{
+  "rating": "NR",
+  "headline": "No call: the price already assumes the data-center boom fades",
+  "lede": "We are not rating Sterling Infrastructure (STRL). Our FY2027 forecast is only slightly below consensus, and after a {pct_below_high} fall from its 52-week high the price already assumes less growth than either of us. A view could emerge with the Texas and Georgia executive-order texts in January 2027 and the first FY2027 guidance in February.",
+  "bullets": [
+    {
+      "title": "No rating: our forecast is close to consensus.",
+      "text": "Our {target_year} adjusted EPS of {eps_ours} is {eps_diff} against the {eps_cons} consensus (n={n_cons}), inside our {threshold} materiality threshold, and nothing supports a different multiple. With today's multiple held flat, our base value is {base_value} ({target_multiple} {target_year}E EPS)."
+    },
+    {
+      "title": "Consensus does not need margins to rise.",
+      "text": "Put into our model, the {eps_cons} consensus needs an E-Infrastructure margin of about 22.1%, flat on FY2026, and segment growth of about 30%. We use 21.2%, because lower-margin CEC electrical work grows faster, and 26.3% growth, because part of the $2.0bn of unsigned awards may start a quarter late."
+    },
+    {
+      "title": "Texas and Georgia pledges target new approvals.",
+      "text": "The governors-elect pledged to stop new data-center approvals, but most committed demand is already under construction. The one tool that reaches site work is the Texas construction-stormwater permit; the order texts are due from January 11, 2027."
+    },
+    {
+      "title": "The price already assumes growth levels off.",
+      "text": "At {price}, the stock trades on {current_multiple} FY2027 consensus EPS against a {peer_median_pe} peer median, and the price needs only about 6–10% annual cash-flow growth. Our cases range from {up_return0} to {down_return0}; our DCF cross-check is {dcf_value}."
+    },
+    {
+      "title": "What to watch.",
+      "text": "The ERCOT audit (Dec 10) and PUCT meeting (Dec 17); the Georgia and Texas executive orders (from Jan 11); Q4-26 results and the first FY2027 guidance (expected late February 2027). The CEO's planned share sales start December 23."
+    }
+  ],
+  "key_risks": "Texas or Georgia action that reaches projects already under way; slower conversion of the $2.0bn of unsigned awards; lower margins as CEC electrical work grows; a reversal of profit released on finished contracts; slow cash collection; CEO share sales from Dec 23 and a CEO succession by the end of 2027.",
+  "scenario_note": "Downside: Texas and Georgia delays and more CEC mix, at Sterling's 2019–23 average multiple. Base: today's multiple held flat. Upside: awards convert on time, at the peers' lower-quartile multiple.",
+  "sector_line": "United States · Industrials · Engineering & Construction",
+  "research_basis": "Public sources only. No management or expert interviews.",
+  "rating_history": [
+    {
+      "date": "2026-11-23",
+      "rating": "Not rated (provisional, negative bias)",
+      "price_target": "None",
+      "price": "$281.34 (intraday)",
+      "note": "Superseded"
+    },
+    {
+      "date": "2026-11-27",
+      "rating": "Not Rated (NR)",
+      "price_target": "None",
+      "price": "{price}",
+      "note": "This report"
+    }
+  ],
+  "valuation_methodology": "Reference values use P/E on FY2027 adjusted EPS: the base case holds today's multiple flat ({target_multiple}); the downside uses Sterling's 2019–23 average multiple converted to a forward basis (6.41x); the upside uses the peers' lower-quartile forward P/E (11.88x). A discounted cash flow at a {cost_of_equity} cost of equity and {terminal_growth} long-term growth is a cross-check.",
+  "risks_to_value": "Texas and Georgia executive or legislative action reaching projects in progress; slower conversion of unsigned awards; E-Infrastructure margin dilution from CEC electrical growth; reversal of favourable contract-estimate changes; labour cost inflation on fixed-price contracts; cash conversion and receivables; hyperscaler capital-spending cuts; CEO share sales and succession. Upside risks: a conservative FY2027 guide later beaten; narrow executive orders; re-rating toward peer multiples.",
+  "information_basis": "Based solely on public information: SEC filings (10-K FY2025, 10-Qs to Q3-2026, 8-Ks, DEF 14A), company releases and earnings-call transcripts from free public pages, US government statistics (Census, BEA, BLS) and press and third-party research.",
+  "conflicts_extra": "",
+  "chart_sources": {
+    "segment_mix": "Company filings (10-K FY2025, segment note)",
+    "market_share": "US Census Bureau (C30); company filings; Independent Equity Research analysis"
+  },
+  "replacements": []
+}

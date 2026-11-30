@@ -1,0 +1,22 @@
+{
+  "calc": "WACC",
+  "result": {
+    "re": 0.10923313650177244,
+    "rd_pre_tax": 0.06,
+    "rd_after_tax": 0.0456,
+    "weight_equity": 0.9807758618490725,
+    "weight_debt": 0.019224138150927446,
+    "wacc": 0.10800984429468553,
+    "flags": [],
+    "inputs": {
+      "rf": 0.0494,
+      "beta": 1.4245984881374387,
+      "erp": 0.042,
+      "tax_rate": 0.24,
+      "equity_value": 8459.08,
+      "debt": 165.806,
+      "re_given": 0.10923313650177244,
+      "source": "model of record (research/STRL/2026-11-27/calc/model_export.json)"
+    }
+  }
+}

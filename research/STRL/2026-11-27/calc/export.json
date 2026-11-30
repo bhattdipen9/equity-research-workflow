@@ -1,0 +1,65 @@
+{
+  "calc": "Report export",
+  "result": {
+    "report_sha256": "4e16b7a975566d03dd48fb1f1e20ad92257082c3d202f09b8d58bcac1627e3ca",
+    "images": [
+      {
+        "path": "charts/estimates.png",
+        "sha256": "d1f7bf33c5e8b9f6b2c503be152b25e2918889d0f17221d201a2b17b74de45d3"
+      },
+      {
+        "path": "charts/segment_mix.png",
+        "sha256": "43dcf613d39282d863314ebab2f679f659bffe14101ba81acced207f841731c1"
+      },
+      {
+        "path": "charts/factor_einfra.png",
+        "sha256": "ab4382b1215e9c0bd297a34a9434ad0a4803b8e86a7241763a9f77d04ede73b2"
+      },
+      {
+        "path": "charts/market_share.png",
+        "sha256": "5f8f70788470d253ce36f461f6fcc478067035c1cf2f9c4b9bef5c827297b202"
+      },
+      {
+        "path": "charts/revenue_margin.png",
+        "sha256": "702be8b6af2b1183e9e8d1ad8779dbab89c88ba68ebd449f71a190ffe092236b"
+      },
+      {
+        "path": "charts/price_vs_benchmark.png",
+        "sha256": "32ffc4e7cbf0f255675f87e0c9e69527ed6dde448b673e862ac76131f2cb3c82"
+      },
+      {
+        "path": "charts/valuation_history.png",
+        "sha256": "b95a2603614e2825820481ea402c0dcfc0ffd85f666502b4bfc972eba9cfaffb"
+      },
+      {
+        "path": "charts/scenarios.png",
+        "sha256": "15ddb919f3351561b1e90784d6168fc7b71dff5acd4da3c054d96d4db35f7562"
+      }
+    ],
+    "outputs": [
+      {
+        "format": "pdf",
+        "file": "Sterling Infrastructure (STRL) Equity Research Report 2026-11-27.pdf",
+        "sha256": "21789cbdf1df102c276e84a78f1d93bcc23d2d1d48604d0dca632c8eb06f31e9",
+        "bytes": 1823224,
+        "pages": 27
+      },
+      {
+        "format": "docx",
+        "file": "Sterling Infrastructure (STRL) Equity Research Report 2026-11-27.docx",
+        "sha256": "a1774951515fa30ac6c5645a8079c3a33cb74b976b05a4bb13e8de7a7268139c",
+        "bytes": 702139,
+        "images": 8,
+        "roundtrip": {
+          "headings": 47,
+          "tables": 22,
+          "images": 8
+        }
+      }
+    ],
+    "exported_utc": "2026-11-29T23:59:48+00:00",
+    "tools": {
+      "pandoc": "pandoc 2.12"
+    }
+  }
+}

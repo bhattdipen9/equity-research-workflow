@@ -1,0 +1,90 @@
+{
+ "calc": "Differentiation check",
+ "threshold": 0.1,
+ "eps_by_lean": {
+  "cautious": {
+   "2028": {
+    "eps": 21.0,
+    "consensus": 25.4,
+    "n": "35/36",
+    "vs_consensus": -0.1732
+   },
+   "2029": {
+    "eps": 23.85,
+    "consensus": 33.68,
+    "n": "8/8",
+    "vs_consensus": -0.2919
+   },
+   "2030": {
+    "eps": 28.07,
+    "consensus": 43.96,
+    "n": "8/8",
+    "vs_consensus": -0.3614
+   }
+  },
+  "neutral": {
+   "2028": {
+    "eps": 22.73,
+    "consensus": 25.4,
+    "n": "35/36",
+    "vs_consensus": -0.1051
+   },
+   "2029": {
+    "eps": 27.36,
+    "consensus": 33.68,
+    "n": "8/8",
+    "vs_consensus": -0.1876
+   },
+   "2030": {
+    "eps": 34.1,
+    "consensus": 43.96,
+    "n": "8/8",
+    "vs_consensus": -0.2244
+   }
+  },
+  "generous": {
+   "2028": {
+    "eps": 24.75,
+    "consensus": 25.4,
+    "n": "35/36",
+    "vs_consensus": -0.0254
+   },
+   "2029": {
+    "eps": 31.7,
+    "consensus": 33.68,
+    "n": "8/8",
+    "vs_consensus": -0.0588
+   },
+   "2030": {
+    "eps": 41.96,
+    "consensus": 43.96,
+    "n": "8/8",
+    "vs_consensus": -0.0455
+   }
+  }
+ },
+ "verdict_by_year": {
+  "2028": {
+   "material_at_neutral": true,
+   "robust_across_range": false
+  },
+  "2029": {
+   "material_at_neutral": true,
+   "robust_across_range": false
+  },
+  "2030": {
+   "material_at_neutral": true,
+   "robust_across_range": false
+  }
+ },
+ "fy2027": {
+  "ours": 15.52,
+  "consensus": 17.61,
+  "vs_consensus": -0.1187,
+  "breakeven_gross_per_gw_m": 16975.1,
+  "note": "FY2027 gap rests on revenue/GW $14.21bn (our mid) vs $15-20bn sell-side framing; at the break-even revenue per GW (calc/fy27_breakeven.json, E1301) our FY2027 DC equals consensus-implied"
+ },
+ "advice_J": -0.11858897346197395,
+ "advice_verdict_mechanical": "DIFFERENTIATED on forecast (J)",
+ "differentiated": false
+}

@@ -1,0 +1,8 @@
+id,date_accessed,source,location,source_type,claim_type,critical_factor,assumption,finding,direction,independence_group,confidence
+E1,2026-11-23,Labor consultant A,interview notes 2026-11-10,LIVE,THIRD_PARTY_VIEW,EU labor contract,wage settlement size,Union prioritises job security over wages after failed strike; expects ~4% settlement,SUPPORTS,LC-A,M
+E2,2026-11-23,Labor consultant B,interview notes 2026-11-12,LIVE,THIRD_PARTY_VIEW,EU labor contract,wage settlement size,Independent consultant also expects settlement near 4%,SUPPORTS,LC-B,M
+E3,2026-11-23,Trade journal,AutoWeek Asia 2026-10 p.12,MEDIA,FACT,EM competition,EM pricing pressure,Chinese and Indian start-ups recalling vehicles for quality defects,SUPPORTS,TJ-1,M
+E4,2026-11-23,EM auto consultants (2),interview notes 2026-11-14,LIVE,THIRD_PARTY_VIEW,EM competition,EM pricing pressure,Start-up quality gap persists for 2+ years; price cuts unlikely to win share,SUPPORTS,EMC,M
+E5,2026-11-23,GBM 10-K,Item 7 MD&A p.41,FILING,FACT,EU labor contract,wage settlement size,Last three settlements followed by EPS beats,SUPPORTS,10K,H
+E6,2026-11-23,Sell-side notes (3),summarised in press 2026-11-02,MEDIA,THIRD_PARTY_VIEW,EM competition,EM pricing pressure,Street models -3% to -5% EM pricing,CONTRADICTS,SS,M
+E7,2026-11-23,GBM management,Q3 call 2026-10-28,MGMT,MGMT_CLAIM,EU labor contract,wage settlement size,Guides to consensus $5.90 ahead of talks,NEUTRAL,MGMT,L

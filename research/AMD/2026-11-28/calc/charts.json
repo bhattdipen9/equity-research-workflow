@@ -1,0 +1,187 @@
+{
+  "calc": "Charts",
+  "result": {
+    "charts": [
+      {
+        "id": "price_vs_benchmark",
+        "file": "charts/price_vs_benchmark.png",
+        "title": "AMD relative to SPY",
+        "required": true,
+        "sha256": "33515c380b770019c010a970c244f4909b9b77575fb1ec2ea2540736e11d7ce3",
+        "sources": [
+          {
+            "path": "01_data/relperf_AMD.csv",
+            "sha256": "af3713ed8f4bc2c0fc744af1c45df59dc2990c2230f3ec4d8dfa7954ef8bdd0f"
+          },
+          {
+            "path": "01_data/relperf_AMD.json",
+            "sha256": "c83aa77335c1c9b838e5c8946689fea1359b4a9618697343af41b90b9240f1d1"
+          }
+        ]
+      },
+      {
+        "id": "revenue_margin",
+        "file": "charts/revenue_margin.png",
+        "title": "AMD: revenue and margin",
+        "required": true,
+        "sha256": "800c5f6b92eafc139d01ae90baf4ebd341f52ebba3f109bb317cdb4e4890ed51",
+        "sources": [
+          {
+            "path": "calc/model_export.json",
+            "sha256": "ee47987e546a9841cce06b4c246205e15a4835e99a58cd77ed68a6f1b1f8d4a0"
+          }
+        ]
+      },
+      {
+        "id": "estimates",
+        "file": "charts/estimates.png",
+        "title": "AMD: our EPS vs consensus",
+        "required": true,
+        "sha256": "c3b19eaebb3fc1f69bfa73ae0190ff10fd7bdbee5defbe1e9d5cc1deb1c9cb68",
+        "sources": [
+          {
+            "path": "calc/estimates.json",
+            "sha256": "8731b513e925a2556e2aa6331b57fad92f69251346f9cd764ba68fb7fdfd8bf8"
+          }
+        ]
+      },
+      {
+        "id": "scenarios",
+        "file": "charts/scenarios.png",
+        "title": "AMD: scenario values vs price",
+        "required": true,
+        "sha256": "4844712cb1162be489cf4ce2d34a9a16cfeab9fc0325e1a27bbdaa6e99053270",
+        "sources": [
+          {
+            "path": "calc/scenarios.json",
+            "sha256": "9fe9d68970cc30604d98102232be1bfa6f482013df2f61e711977198f80677b9"
+          },
+          {
+            "path": "calc/model_export.json",
+            "sha256": "ee47987e546a9841cce06b4c246205e15a4835e99a58cd77ed68a6f1b1f8d4a0"
+          }
+        ]
+      },
+      {
+        "id": "segment_mix",
+        "file": "charts/segment_mix.png",
+        "title": "AMD: Segment revenue FY2025",
+        "required": true,
+        "sha256": "f1da3d80da83496e323167504455ef75b7e3d6d13f2d35adcc598a08643a077e",
+        "sources": [
+          {
+            "path": "calc/mix_check.json",
+            "sha256": "39ba935a15c0af65a69c1466e8c00e55f20ad3effe99bf588ff080dbf76b1cff"
+          }
+        ]
+      },
+      {
+        "id": "valuation_history",
+        "file": "charts/valuation_history.png",
+        "title": "AMD: valuation history",
+        "required": false,
+        "sha256": "8807e3f1fe31b583ecf11d3a53923bc6289677880f3e2b5ff0f9e7dd893b7fad",
+        "sources": [
+          {
+            "path": "01_data/pe_history_ntm.csv",
+            "sha256": "0f03b239535747ba08ec84bc4a6f13932aa3bacda6f9bee4e53d572a66d9134c"
+          }
+        ]
+      },
+      {
+        "id": "guidance_track",
+        "file": "charts/guidance_track.png",
+        "title": "AMD: guidance track record",
+        "required": false,
+        "sha256": "dd30a1b118e38abbc53c4973ae20c187f14e71b4cb98ff6962444571f3949b7d",
+        "sources": [
+          {
+            "path": "calc/guidance_track.json",
+            "sha256": "b585df8e337d3a2a27f90bf7b7212bfaf9d9a9922ae3e0b81e6340b0f7ec37b5"
+          }
+        ]
+      },
+      {
+        "id": "market_share",
+        "file": "charts/market_share.png",
+        "title": "AMD: market share",
+        "required": false,
+        "sha256": "3485ec50de990bbf837a84e3556dba62ce6ef95b63af3e212c96b6e18280de52",
+        "sources": [
+          {
+            "path": "calc/market_share.json",
+            "sha256": "7dcfc7a694efc9fa3a1bee6fcbfca29ae26a5ba57a693c922085eecb411f4a30"
+          }
+        ]
+      },
+      {
+        "id": "factor_gw",
+        "file": "charts/factor_gw.png",
+        "title": "AMD: consensus needs somewhat more GW than we forecast, inside the range customers have scheduled",
+        "required": false,
+        "sha256": "d1623f3f790de327bf2b56a8d39c90bab449571e0f4a45cc4602fb42cfcb871d",
+        "sources": [
+          {
+            "path": "calc/factor_charts.json",
+            "sha256": "85fa2b7103dae35344fc8bb96aa1751bf8fa20e51c9951983596814c7e321056"
+          },
+          {
+            "path": "01_data/agents/ph4_a11_gw_calc.json",
+            "sha256": "769f4ee20afb14592082752b3aca538265f0d54869641344640d0e050dd63607"
+          },
+          {
+            "path": "calc/critical_factor_build.json",
+            "sha256": "3da52fee311d1e0e5d6c1b9cdc57cc2bb5b43d70ba2d502e90b6ad285e1a2eba"
+          }
+        ]
+      },
+      {
+        "id": "factor_dc",
+        "file": "charts/factor_dc.png",
+        "title": "AMD: our Data Center revenue and margin both sit below consensus",
+        "required": false,
+        "sha256": "e082ec90fffe93db8746b07fd8662f360a4e179379cbcdd4a575a7e0ee13c93f",
+        "sources": [
+          {
+            "path": "calc/factor_charts.json",
+            "sha256": "85fa2b7103dae35344fc8bb96aa1751bf8fa20e51c9951983596814c7e321056"
+          },
+          {
+            "path": "calc/critical_factor_build.json",
+            "sha256": "3da52fee311d1e0e5d6c1b9cdc57cc2bb5b43d70ba2d502e90b6ad285e1a2eba"
+          }
+        ]
+      },
+      {
+        "id": "factor_lean",
+        "file": "charts/factor_lean.png",
+        "title": "AMD: our below-consensus EPS depends on judgement, so it is not an edge",
+        "required": false,
+        "sha256": "41d8268dd941f23ff241270b42e0f521a54c66f96fa26060152546582e1ea398",
+        "sources": [
+          {
+            "path": "calc/factor_charts.json",
+            "sha256": "85fa2b7103dae35344fc8bb96aa1751bf8fa20e51c9951983596814c7e321056"
+          },
+          {
+            "path": "calc/differentiation_check.json",
+            "sha256": "5507a543142d134e53cb2f0b0b97c68b66d8160be4e2885f320029e00ff02c41"
+          },
+          {
+            "path": "calc/fy28_30_dc_build.json",
+            "sha256": "3c3d58b78909a3a6d6f426435983c7ce2bd4834eb1d9bd0ad1b040dc229c1366"
+          }
+        ]
+      }
+    ],
+    "skipped": [
+      {
+        "id": "sotp",
+        "required": false,
+        "reason": "no calc/sotp.json"
+      }
+    ],
+    "palette": "dataviz reference palette, light mode, slots 1-3 (documented as validated all-pairs); validate_palette.js not run on this machine (Node.js unavailable)",
+    "generated_utc": "2026-11-30T03:31:44+00:00"
+  }
+}

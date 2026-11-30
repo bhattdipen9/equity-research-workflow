@@ -1,0 +1,104 @@
+{
+  "calc": "EPIC ranking",
+  "result": [
+    {
+      "factor": "F1 2027 Data Center AI GPU revenue: GW deployment timing x revenue per GW (MI450/MI455X/Helios)",
+      "E": 5,
+      "P": 4,
+      "I": 3,
+      "C": 4,
+      "total": 16,
+      "weighted": 16.0,
+      "gate": "CRITICAL",
+      "failing": ""
+    },
+    {
+      "factor": "F2 2027 Data Center margin: contra-revenue from customer warrants, rack-scale mix, HBM/CoWoS cost (after red team: 0.65x Magic Number alone)",
+      "E": 2,
+      "P": 3,
+      "I": 4,
+      "C": 4,
+      "total": 13,
+      "weighted": 13.0,
+      "gate": "DEPRIORITISE (fails E)",
+      "failing": "E"
+    },
+    {
+      "factor": "F7 AI-capex financing stress at customers (vendor-financing exposure)",
+      "E": 5,
+      "P": 2,
+      "I": 2,
+      "C": 3,
+      "total": 12,
+      "weighted": 12.0,
+      "gate": "WATCH (low P, high E)",
+      "failing": "P,I"
+    },
+    {
+      "factor": "F3 Per-share dilution in the 12-month horizon: first warrant tranches and deal stock",
+      "E": 2,
+      "P": 3,
+      "I": 4,
+      "C": 3,
+      "total": 12,
+      "weighted": 12.0,
+      "gate": "DEPRIORITISE (fails E)",
+      "failing": "E"
+    },
+    {
+      "factor": "F5 Client PC demand under the DRAM shortage",
+      "E": 1,
+      "P": 4,
+      "I": 4,
+      "C": 2,
+      "total": 11,
+      "weighted": 11.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F4 Server CPU revenue: EPYC share vs Arm and Intel 18A",
+      "E": 2,
+      "P": 3,
+      "I": 3,
+      "C": 2,
+      "total": 10,
+      "weighted": 10.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F6 China AI licences / tariffs (MI308, MI325)",
+      "E": 1,
+      "P": 3,
+      "I": 2,
+      "C": 2,
+      "total": 8,
+      "weighted": 8.0,
+      "gate": "DEPRIORITISE (fails E,I,C)",
+      "failing": "E,I,C"
+    },
+    {
+      "factor": "F8 Gaming / console cycle",
+      "E": 1,
+      "P": 3,
+      "I": 3,
+      "C": 1,
+      "total": 8,
+      "weighted": 8.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    },
+    {
+      "factor": "F9 Embedded recovery",
+      "E": 1,
+      "P": 3,
+      "I": 3,
+      "C": 1,
+      "total": 8,
+      "weighted": 8.0,
+      "gate": "DEPRIORITISE (fails E,C)",
+      "failing": "E,C"
+    }
+  ]
+}

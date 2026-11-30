@@ -1,0 +1,60 @@
+{
+  "calc": "Industry size and market share",
+  "result": {
+    "size_low": 49737.0,
+    "size_high": 263557.0,
+    "size_median": 156647.0,
+    "size_spread_pct_of_median": 1.3649798591738111,
+    "size_sources": [
+      "US Census Bureau, Annual Value of Private Construction Put in Place 2022-2025 (private.xlsx, row 'Data center', 2025; file dated 2026-08-03) - narrow: data centers only",
+      "US Census Bureau, same table, 'Data center' 49,737 + 'Manufacturing' 213,820, 2025 - broad mission-critical (data center + all manufacturing incl. semiconductor/battery); sum by script"
+    ],
+    "bottom_up_sum": 10838.509,
+    "coverage_of_median": 0.06919065797621403,
+    "participants": [
+      {
+        "name": "STRL E-Infrastructure Solutions",
+        "revenue": 1466.777,
+        "basis": "Segment revenue FY2025, 10-K filed 2026-02-26, Note 20 / MD&A; includes data center, manufacturing, warehouse; includes $170.4m from CEC acquired 2025-09-01",
+        "share_low_pct": 0.5565312247445524,
+        "share_high_pct": 2.9490660876208863,
+        "share_mid_pct": 0.9363581811333764
+      },
+      {
+        "name": "FIX Technology customers (both segments)",
+        "revenue": 4098.854,
+        "basis": "Revenue by type of customer 'Technology' FY2025, 10-K filed 2026-02-19 revenue disaggregation note; mechanical+electrical; includes some non-data-center tech",
+        "share_low_pct": 1.5552058947400373,
+        "share_high_pct": 8.241055954319723,
+        "share_mid_pct": 2.616618256334306
+      },
+      {
+        "name": "EME US electrical - Network and communications",
+        "revenue": 2461.883,
+        "basis": "US electrical construction segment, Network and communications market sector FY2025, 10-K filed 2026-02-26 revenue disaggregation (sector includes data centers, fiber, cabling)",
+        "share_low_pct": 0.9340988856300534,
+        "share_high_pct": 4.949801958300661,
+        "share_mid_pct": 1.5716119683109155
+      },
+      {
+        "name": "EME US mechanical - Network and communications",
+        "revenue": 1670.355,
+        "basis": "US mechanical construction segment, Network and communications market sector FY2025, 10-K filed 2026-02-26",
+        "share_low_pct": 0.6337737187781012,
+        "share_high_pct": 3.3583750527776104,
+        "share_mid_pct": 1.0663178994809988
+      },
+      {
+        "name": "IESC Communications segment",
+        "revenue": 1140.64,
+        "basis": "Communications segment revenue FY ended 2025-09-30 (10-K filed 2026-11-20 comparative); data-center-led but includes distribution centers and high-tech manufacturing",
+        "share_low_pct": 0.43278683548530306,
+        "share_high_pct": 2.293342984096347,
+        "share_mid_pct": 0.7281594923618072
+      }
+    ],
+    "flags": [
+      "FRAGMENTED / SEGMENTED \u2014 listed participants cover under half of the industry; private and local firms dominate (LM9 beer example)."
+    ]
+  }
+}

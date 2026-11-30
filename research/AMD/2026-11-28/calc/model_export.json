@@ -1,0 +1,1870 @@
+{
+  "calc": "Model export",
+  "result": {
+    "input_dates": {
+      "price": {
+        "date": "2026-11-27",
+        "source": "AMD close $424.54 on 2026-11-27, Yahoo Finance via yfinance (retrieved 2026-11-28 19:46 UTC)."
+      },
+      "rf": {
+        "date": "2026-11-27",
+        "source": "10-year US Treasury par yield 4.94% on 2026-11-27 (U.S. Treasury daily par yield curve)."
+      },
+      "erp": {
+        "date": "2026-10-01",
+        "source": "Damodaran implied ERP for the S&P 500, 4.20% as of 2026-10-01 (latest published on his home page; Nov figure not found)."
+      },
+      "valuation_date": {
+        "date": "2026-11-27",
+        "source": "Assumptions valuation date"
+      },
+      "beta_sample_end": {
+        "date": "2026-11-20",
+        "source": "last weekly return date on the Beta sheet"
+      },
+      "comps_prices": {
+        "date": "2026-11-27",
+        "source": "Sources: SEC EDGAR XBRL (10-K + 10-Q LTM, companyfacts); prices Yahoo Finance 2026-11-27 close; AMD 2026 proxy (peer group); AMD 10-K FY2025 Item 1 Competition. Subject net debt = debt less cash and short-term investments."
+      }
+    },
+    "scenario_cases": {
+      "rg_dc": {
+        "label": "Data Center revenue growth",
+        "base": {
+          "2026": 1.0353,
+          "2027": 1.1404,
+          "2028": 0.4835,
+          "2029": 0.1846,
+          "2030": 0.2462
+        },
+        "base_rationale": "Guidance year 1, then research view",
+        "best": {
+          "2026": 1.0353,
+          "2027": 1.8851,
+          "2028": 0.4606,
+          "2029": 0.4002,
+          "2030": 0.2887
+        },
+        "best_rationale": "AI GPU ramp / share gains ahead",
+        "worst": {
+          "2026": 1.0353,
+          "2027": 0.4182,
+          "2028": 0.5476,
+          "2029": 0.1555,
+          "2030": 0.2077
+        },
+        "worst_rationale": "Ramp slips; digestion; competition"
+      },
+      "m_dc": {
+        "label": "Data Center operating margin",
+        "base": {
+          "2026": 0.3322,
+          "2027": 0.3595,
+          "2028": 0.365,
+          "2029": 0.37,
+          "2030": 0.37
+        },
+        "base_rationale": "Mix, scale and HBM/packaging costs",
+        "best": {
+          "2026": 0.3322,
+          "2027": 0.3824,
+          "2028": 0.39,
+          "2029": 0.4,
+          "2030": 0.4
+        },
+        "best_rationale": "Pricing holds; opex leverage",
+        "worst": {
+          "2026": 0.3322,
+          "2027": 0.3276,
+          "2028": 0.3,
+          "2029": 0.31,
+          "2030": 0.31
+        },
+        "worst_rationale": "Rack-scale mix, price competition"
+      },
+      "d_inv": {
+        "label": "Inventories (days of operating costs)",
+        "base": {
+          "2026": 130,
+          "2027": 110,
+          "2028": 105,
+          "2029": 100,
+          "2030": 100
+        },
+        "base_rationale": null,
+        "best": {
+          "2026": 130,
+          "2027": 95,
+          "2028": 95,
+          "2029": 95,
+          "2030": 95
+        },
+        "best_rationale": null,
+        "worst": {
+          "2026": 130,
+          "2027": 130,
+          "2028": 130,
+          "2029": 130,
+          "2030": 130
+        },
+        "worst_rationale": null
+      }
+    },
+    "case_snapshots": {
+      "base": {
+        "revenue": {
+          "2023": 22680,
+          "2024": 25785,
+          "2025": 34639,
+          "2026": 52164.6141,
+          "2027": 89079.2025,
+          "2028": 125086.6244,
+          "2029": 145735.2791,
+          "2030": 177746.5926
+        },
+        "ebitda": {
+          "2023": 3653,
+          "2024": 4747,
+          "2025": 6469,
+          "2026": 13662.321,
+          "2027": 28147.8696,
+          "2028": 41519.0403,
+          "2029": 49767.3622,
+          "2030": 61272.6787
+        },
+        "net_income": {
+          "2023": 854,
+          "2024": 1641,
+          "2025": 4335,
+          "2026": 9950.8415,
+          "2027": 21828.669,
+          "2028": 33532.8285,
+          "2029": 41216.2158,
+          "2030": 52051.2113
+        },
+        "eps": {
+          "2023": 0.5255,
+          "2024": 1.0024,
+          "2025": 2.6498,
+          "2026": 5.9925,
+          "2027": 13.0154,
+          "2028": 19.9342,
+          "2029": 24.5017,
+          "2030": 30.9428
+        },
+        "dcf": 230.0893
+      },
+      "best": {
+        "revenue": {
+          "2023": 22680,
+          "2024": 25785,
+          "2025": 34639,
+          "2026": 52164.6141,
+          "2027": 114292.6709,
+          "2028": 160253.8995,
+          "2029": 218154.8461,
+          "2030": 276486.1448
+        },
+        "ebitda": {
+          "2023": 3653,
+          "2024": 4747,
+          "2025": 6469,
+          "2026": 13662.321,
+          "2027": 38692.6127,
+          "2028": 56937.2503,
+          "2029": 80600.4179,
+          "2030": 102863.7101
+        },
+        "net_income": {
+          "2023": 854,
+          "2024": 1641,
+          "2025": 4335,
+          "2026": 9950.8415,
+          "2027": 31002.5955,
+          "2028": 47194.1228,
+          "2029": 68670.2425,
+          "2030": 89509.436
+        },
+        "eps": {
+          "2023": 0.5255,
+          "2024": 1.0024,
+          "2025": 2.6498,
+          "2026": 5.9925,
+          "2027": 18.4853,
+          "2028": 28.0554,
+          "2029": 40.8222,
+          "2030": 53.2105
+        },
+        "dcf": 385.7797
+      },
+      "worst": {
+        "revenue": {
+          "2023": 22680,
+          "2024": 25785,
+          "2025": 34639,
+          "2026": 52164.6141,
+          "2027": 64627.5215,
+          "2028": 91890.4007,
+          "2029": 104248.6105,
+          "2030": 122740.0945
+        },
+        "ebitda": {
+          "2023": 3653,
+          "2024": 4747,
+          "2025": 6469,
+          "2026": 13662.321,
+          "2027": 18559.3206,
+          "2028": 25501.7609,
+          "2029": 30385.5204,
+          "2030": 36183.4828
+        },
+        "net_income": {
+          "2023": 854,
+          "2024": 1641,
+          "2025": 4335,
+          "2026": 9950.8415,
+          "2027": 13486.6314,
+          "2028": 19392.2515,
+          "2029": 23668.1532,
+          "2030": 28972.6355
+        },
+        "eps": {
+          "2023": 0.5255,
+          "2024": 1.0024,
+          "2025": 2.6498,
+          "2026": 5.9925,
+          "2027": 8.0414,
+          "2028": 11.5281,
+          "2029": 14.07,
+          "2030": 17.2233
+        },
+        "dcf": 122.0464
+      }
+    },
+    "sensitivity": [
+      {
+        "driver": "Data Center revenue growth",
+        "worst": 160.08,
+        "best": 339.46,
+        "swing": 179.37999999999997,
+        "rank": 1,
+        "selected": "Yes"
+      },
+      {
+        "driver": "Data Center operating margin",
+        "worst": 184.66,
+        "best": 252.67,
+        "swing": 68.00999999999999,
+        "rank": 2,
+        "selected": "Yes"
+      },
+      {
+        "driver": "Inventories (days of operating costs)",
+        "worst": 218.05,
+        "best": 232.35,
+        "swing": 14.299999999999983,
+        "rank": 3,
+        "selected": "Yes"
+      },
+      {
+        "driver": "Effective tax rate (GAAP)",
+        "worst": 223.71,
+        "best": 233.28,
+        "swing": 9.569999999999993,
+        "rank": 4,
+        "selected": "-"
+      },
+      {
+        "driver": "Receivables (days of revenue)",
+        "worst": 223.8,
+        "best": 233.24,
+        "swing": 9.439999999999998,
+        "rank": 5,
+        "selected": "-"
+      },
+      {
+        "driver": "Stock-based compensation (% of revenue)",
+        "worst": 223.69,
+        "best": 231.08,
+        "swing": 7.390000000000015,
+        "rank": 6,
+        "selected": "-"
+      },
+      {
+        "driver": "Accounts payable (days of operating costs)",
+        "worst": 227.83,
+        "best": 233.96,
+        "swing": 6.1299999999999955,
+        "rank": 7,
+        "selected": "-"
+      },
+      {
+        "driver": "Client and Gaming operating margin",
+        "worst": 226.54,
+        "best": 232.22,
+        "swing": 5.680000000000007,
+        "rank": 8,
+        "selected": "-"
+      },
+      {
+        "driver": "Capital expenditures",
+        "worst": 231.3,
+        "best": 228.88,
+        "swing": 2.420000000000016,
+        "rank": 9,
+        "selected": "-"
+      },
+      {
+        "driver": "Embedded revenue growth",
+        "worst": 228.69,
+        "best": 230.88,
+        "swing": 2.1899999999999977,
+        "rank": 10,
+        "selected": "-"
+      },
+      {
+        "driver": "Embedded operating margin",
+        "worst": 228.93,
+        "best": 230.67,
+        "swing": 1.7399999999999807,
+        "rank": 11,
+        "selected": "-"
+      },
+      {
+        "driver": "Client and Gaming revenue growth",
+        "worst": 229.22,
+        "best": 230.83,
+        "swing": 1.6100000000000136,
+        "rank": 12,
+        "selected": "-"
+      },
+      {
+        "driver": "Share repurchases",
+        "worst": 230.88,
+        "best": 229.38,
+        "swing": 1.5,
+        "rank": 13,
+        "selected": "-"
+      },
+      {
+        "driver": "Non-GAAP tax rate",
+        "worst": 230.09,
+        "best": 230.09,
+        "swing": 0,
+        "rank": 14,
+        "selected": "-"
+      },
+      {
+        "driver": "Change in diluted share count",
+        "worst": 230.09,
+        "best": 230.09,
+        "swing": 0,
+        "rank": 15,
+        "selected": "-"
+      }
+    ],
+    "deliverables": {
+      "pdf": {
+        "path": "/Users/dipen/Documents/Financial Modeling Workflow/AMD Model.pdf",
+        "sha256": "55f7366989466f580dd090e388b6f9af9a663ef5a2ddfeeed23258b0f941cfca",
+        "modified": "2026-11-29T21:31:00"
+      },
+      "skeleton": {
+        "path": "/Users/dipen/Documents/Financial Modeling Workflow/AMD Model - Skeleton.xlsx",
+        "sha256": "a167928fa4915910fd4bb3f2adc6167bb564df2abb86d12389e1415788d6a368",
+        "modified": "2026-11-29T21:30:44"
+      }
+    },
+    "comps_tickers": [
+      "NVDA",
+      "AVGO",
+      "INTC",
+      "QCOM",
+      "MRVL"
+    ],
+    "source": {
+      "xlsx": "/Users/dipen/Documents/Financial Modeling Workflow/AMD Model.xlsx",
+      "map": "/Users/dipen/Documents/Financial Modeling Workflow/AMD Model.map.json",
+      "sha256": "b65e9c44d63e17dd8129580f181516026b737722654e50933db9a34f8cbaa689",
+      "modified": "2026-11-29T21:30:43",
+      "company": "Advanced Micro Devices, Inc.",
+      "exported": "2026-11-30T03:31:00+00:00"
+    },
+    "units": "$ millions except per-share; values are Excel's cached results",
+    "last_fy": 2025,
+    "years": [
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "historical_years": [
+      2023,
+      2024,
+      2025
+    ],
+    "forecast_years": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "inputs": {
+      "last_fy": 2025,
+      "fye_m": 12,
+      "fc1": 2026,
+      "val_date": "2026-11-27 00:00:00",
+      "price": 424.54,
+      "shares": 1661,
+      "mcap": 705160.9400000001,
+      "case1": "Base Case",
+      "case2": "Best Case",
+      "case3": "Worst Case",
+      "rf": 0.0494,
+      "erp": 0.042,
+      "beta_sel": 1,
+      "beta": 1.9680712842036507,
+      "re": 0.13205899393655335,
+      "dep_exist": 5,
+      "dep_new": 5,
+      "g": 0.035,
+      "sbc_cash": 1,
+      "tv_norm": 1
+    },
+    "master_check": "ALL CHECKS OK",
+    "bs_check": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "statements": {
+      "income_statement": {
+        "rev_tot": {
+          "label": "Total Revenue",
+          "values": {
+            "2023": 22680,
+            "2024": 25785,
+            "2025": 34639,
+            "2026": 52164.614100000006,
+            "2027": 89079.20251620002,
+            "2028": 125086.62444417272,
+            "2029": 145735.27911450574,
+            "2030": 177746.59262487097
+          }
+        },
+        "is_cor": {
+          "label": "Operating Costs excl. D&A (memo)",
+          "values": {
+            "2023": 19027,
+            "2024": 21038,
+            "2025": 28170,
+            "2026": 38502.29306420001,
+            "2027": 60931.33293948211,
+            "2028": 83567.5841090985,
+            "2029": 95967.91693003204,
+            "2030": 116473.91388991289
+          }
+        },
+        "is_ebitda": {
+          "label": "EBITDA",
+          "values": {
+            "2023": 3653,
+            "2024": 4747,
+            "2025": 6469,
+            "2026": 13662.321035800001,
+            "2027": 28147.86957671791,
+            "2028": 41519.04033507421,
+            "2029": 49767.362184473706,
+            "2030": 61272.678734958085
+          }
+        },
+        "is_dep": {
+          "label": "Depreciation & Amortization (memo)",
+          "values": {
+            "2023": 3252,
+            "2024": 2847,
+            "2025": 2775,
+            "2026": 2880.9,
+            "2027": 3271.4,
+            "2028": 3671.4,
+            "2029": 3971.4,
+            "2030": 4271.4
+          }
+        },
+        "is_ebit": {
+          "label": "Operating Income (EBIT)",
+          "values": {
+            "2023": 401,
+            "2024": 1900,
+            "2025": 3694,
+            "2026": 10781.421035800002,
+            "2027": 24876.469576717907,
+            "2028": 37847.64033507421,
+            "2029": 45795.962184473705,
+            "2030": 57001.27873495808
+          }
+        },
+        "is_int": {
+          "label": "Interest Expense, Net",
+          "values": {
+            "2023": 106,
+            "2024": 92,
+            "2025": 131,
+            "2026": 209.43,
+            "2027": -38.954610459519245,
+            "2028": -520.840671541376,
+            "2029": -1403.998543981456,
+            "2030": -2652.699803550389
+          }
+        },
+        "is_ebt": {
+          "label": "Income Before Taxes",
+          "values": {
+            "2023": 508,
+            "2024": 2022,
+            "2025": 4232,
+            "2026": 10529.991035800002,
+            "2027": 25090.42418717743,
+            "2028": 38543.481006615584,
+            "2029": 47374.96072845516,
+            "2030": 59828.97853850847
+          }
+        },
+        "is_tax": {
+          "label": "Total Income Taxes",
+          "values": {
+            "2023": -346,
+            "2024": 381,
+            "2025": -103,
+            "2026": 579.1495069690001,
+            "2027": 3261.755144333066,
+            "2028": 5010.652530860026,
+            "2029": 6158.744894699171,
+            "2030": 7777.767210006101
+          }
+        },
+        "is_ni": {
+          "label": "Net Income",
+          "values": {
+            "2023": 854,
+            "2024": 1641,
+            "2025": 4335,
+            "2026": 9950.841528831,
+            "2027": 21828.66904284436,
+            "2028": 33532.82847575556,
+            "2029": 41216.21583375599,
+            "2030": 52051.211328502366
+          }
+        },
+        "is_sh": {
+          "label": "Diluted Shares Outstanding",
+          "values": {
+            "2023": 1625,
+            "2024": 1637,
+            "2025": 1636,
+            "2026": 1660.5399999999997,
+            "2027": 1677.1453999999997,
+            "2028": 1682.1768361999996,
+            "2029": 1682.1768361999996,
+            "2030": 1682.1768361999996
+          }
+        },
+        "is_eps": {
+          "label": "Diluted EPS (GAAP)",
+          "values": {
+            "2023": 0.5255384615384615,
+            "2024": 1.0024434941967013,
+            "2025": 2.649755501222494,
+            "2026": 5.992533470335555,
+            "2027": 13.015370666636516,
+            "2028": 19.934187508790977,
+            "2029": 24.501714056925497,
+            "2030": 30.942770229843912
+          }
+        },
+        "is_aeps": {
+          "label": "Adjusted EPS (non-GAAP)",
+          "values": {
+            "2023": 2.6500001907692305,
+            "2024": 3.3099997678680513,
+            "2025": 4.169999871638142,
+            "2026": 8.0293102504401,
+            "2027": 15.516923117409611,
+            "2028": 22.728251765482025,
+            "2029": 27.36426786385904,
+            "2030": 34.09717549008097
+          }
+        },
+        "is_dps": {
+          "label": "Dividends per Share",
+          "values": {
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 0,
+            "2027": 0,
+            "2028": 0,
+            "2029": 0,
+            "2030": 0
+          }
+        }
+      },
+      "balance_sheet": {
+        "bs_cash": {
+          "label": "Cash & Cash Equivalents",
+          "values": {
+            "2023": 3933,
+            "2024": 3787,
+            "2025": 5539,
+            "2026": 10821.331727414836,
+            "2027": 24589.50490118217,
+            "2028": 49822.58697089873,
+            "2029": 85499.76581572539,
+            "2030": 129829.00085625166
+          }
+        },
+        "bs_rec": {
+          "label": "Accounts Receivable",
+          "values": {
+            "2023": 4323,
+            "2024": 6192,
+            "2025": 6315,
+            "2026": 10718.756321917808,
+            "2027": 15863.419626172607,
+            "2028": 22214.83767451155,
+            "2029": 25952.857924501022,
+            "2030": 31653.502796209897
+          }
+        },
+        "bs_inv": {
+          "label": "Inventories",
+          "values": {
+            "2023": 4351,
+            "2024": 5734,
+            "2025": 7920,
+            "2026": 13713.14547492055,
+            "2027": 18362.867461213787,
+            "2028": 23974.306916544654,
+            "2029": 26292.57998083069,
+            "2030": 31910.661339702157
+          }
+        },
+        "bs_tca": {
+          "label": "Total Current Assets",
+          "values": {
+            "2023": 16768,
+            "2024": 19049,
+            "2025": 26947,
+            "2026": 43839.152298225796,
+            "2027": 69197.9494005039,
+            "2028": 108543.59969794346,
+            "2029": 151542.24794165744,
+            "2030": 209119.65824626552
+          }
+        },
+        "bs_ppe": {
+          "label": "Property & Equipment, Net",
+          "values": {
+            "2023": 1589,
+            "2024": 1802,
+            "2025": 2312,
+            "2026": 4140.1,
+            "2027": 5868.700000000001,
+            "2028": 6997.300000000001,
+            "2029": 7525.9000000000015,
+            "2030": 7454.500000000002
+          }
+        },
+        "bs_gw": {
+          "label": "Goodwill",
+          "values": {
+            "2023": 24262,
+            "2024": 24839,
+            "2025": 25126,
+            "2026": 25216.3,
+            "2027": 25216.3,
+            "2028": 25216.3,
+            "2029": 25216.3,
+            "2030": 25216.3
+          }
+        },
+        "bs_intang": {
+          "label": "Acquisition-Related Intangibles, Net",
+          "values": {
+            "2023": 21363,
+            "2024": 18930,
+            "2025": 16705,
+            "2026": 14579.7,
+            "2027": 12579.7,
+            "2028": 10779.7,
+            "2029": 9279.7,
+            "2030": 8079.700000000001
+          }
+        },
+        "bs_ta": {
+          "label": "Total Assets",
+          "values": {
+            "2023": 67885,
+            "2024": 69226,
+            "2025": 76926,
+            "2026": 98052.2522982258,
+            "2027": 123639.6494005039,
+            "2028": 162813.89969794347,
+            "2029": 205341.14794165743,
+            "2030": 262147.1582462655
+          }
+        },
+        "bs_ap": {
+          "label": "Accounts Payable",
+          "values": {
+            "2023": 2055,
+            "2024": 2466,
+            "2025": 2929,
+            "2026": 8966.28742590959,
+            "2027": 10016.10952429843,
+            "2028": 12557.970289618628,
+            "2029": 13146.289990415346,
+            "2030": 15955.330669851079
+          }
+        },
+        "bs_tcl": {
+          "label": "Total Current Liabilities (excl. debt)",
+          "values": {
+            "2023": 5938,
+            "2024": 7281,
+            "2025": 8581,
+            "2026": 16112.124973854796,
+            "2027": 20998.476957802544,
+            "2028": 27937.4732950497,
+            "2029": 31113.65316891605,
+            "2030": 37869.29414415024
+          }
+        },
+        "bs_notes": {
+          "label": "Debt (current + long-term)",
+          "values": {
+            "2023": 2468,
+            "2024": 1721,
+            "2025": 3222,
+            "2026": 7079,
+            "2027": 7079,
+            "2028": 7079,
+            "2029": 7079,
+            "2030": 7079
+          }
+        },
+        "rv_end": {
+          "label": "Revolver Outstanding - Ending",
+          "values": {
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 0,
+            "2027": 0,
+            "2028": 0,
+            "2029": 0,
+            "2030": 0
+          }
+        },
+        "bs_tl": {
+          "label": "Total Liabilities",
+          "values": {
+            "2023": 11993,
+            "2024": 11658,
+            "2025": 13927,
+            "2026": 25315.124973854796,
+            "2027": 30201.476957802544,
+            "2028": 37140.4732950497,
+            "2029": 40316.65316891605,
+            "2030": 47072.29414415024
+          }
+        },
+        "bs_se": {
+          "label": "Total Stockholders' Equity",
+          "values": {
+            "2023": 55892,
+            "2024": 57568,
+            "2025": 62999,
+            "2026": 72737.127324371,
+            "2027": 93438.17244270137,
+            "2028": 125673.42640289378,
+            "2029": 165024.49477274143,
+            "2030": 215074.8641021153
+          }
+        },
+        "bs_tle": {
+          "label": "Total Liabilities and Equity",
+          "values": {
+            "2023": 67885,
+            "2024": 69226,
+            "2025": 76926,
+            "2026": 98052.2522982258,
+            "2027": 123639.64940050391,
+            "2028": 162813.89969794347,
+            "2029": 205341.14794165746,
+            "2030": 262147.15824626555
+          }
+        }
+      },
+      "cash_flow": {
+        "cf_ni": {
+          "label": "Net Income",
+          "values": {
+            "2023": 854,
+            "2024": 1641,
+            "2025": 4335,
+            "2026": 9950.841528831,
+            "2027": 21828.66904284436,
+            "2028": 33532.82847575556,
+            "2029": 41216.21583375599,
+            "2030": 52051.211328502366
+          }
+        },
+        "cf_dep": {
+          "label": "Depreciation & Amortization",
+          "values": {
+            "2023": 3252,
+            "2024": 2847,
+            "2025": 2775,
+            "2026": 2880.9,
+            "2027": 3271.4,
+            "2028": 3671.4,
+            "2029": 3971.4,
+            "2030": 4271.4
+          }
+        },
+        "cf_sbc": {
+          "label": "Stock-Based Compensation",
+          "values": {
+            "2023": 1384,
+            "2024": 1407,
+            "2025": 1638,
+            "2026": 2055.28579554,
+            "2027": 2672.3760754860004,
+            "2028": 3502.425484436836,
+            "2029": 3934.852536091655,
+            "2030": 4799.158000871516
+          }
+        },
+        "cf_wc": {
+          "label": "Changes in Working Capital & Other",
+          "values": {
+            "2023": -2804,
+            "2024": -1691,
+            "2025": -1287,
+            "2026": -4078.695596956164,
+            "2027": -6704.271944563032,
+            "2028": -7173.571890475832,
+            "2029": -4145.28952502098,
+            "2030": -6492.534288847612
+          }
+        },
+        "cf_cfo": {
+          "label": "Operating Cash Flow",
+          "values": {
+            "2023": 1667,
+            "2024": 3041,
+            "2025": 7709,
+            "2026": 10808.331727414836,
+            "2027": 21068.173173767333,
+            "2028": 33533.08206971656,
+            "2029": 44977.17884482666,
+            "2030": 54629.23504052627
+          }
+        },
+        "cf_capex": {
+          "label": "Capital Expenditures",
+          "values": {
+            "2023": -546,
+            "2024": -636,
+            "2025": -974,
+            "2026": -2545,
+            "2027": -3000,
+            "2028": -3000,
+            "2029": -3000,
+            "2030": -3000
+          }
+        },
+        "cf_acq": {
+          "label": "Acquisitions, Net of Cash Acquired",
+          "values": {
+            "2023": -131,
+            "2024": -548,
+            "2025": -1760,
+            "2026": -129,
+            "2027": 0,
+            "2028": 0,
+            "2029": 0,
+            "2030": 0
+          }
+        },
+        "cf_cfi": {
+          "label": "Investing Cash Flow",
+          "values": {
+            "2023": -1423,
+            "2024": -1101,
+            "2025": -5533,
+            "2026": -7115,
+            "2027": -3500,
+            "2028": -3500,
+            "2029": -3500,
+            "2030": -3500
+          }
+        },
+        "cf_notes": {
+          "label": "Net Borrowings / (Repayments)",
+          "values": {
+            "2023": 0,
+            "2024": -750,
+            "2025": 1491,
+            "2026": 3857,
+            "2027": 0,
+            "2028": 0,
+            "2029": 0,
+            "2030": 0
+          }
+        },
+        "cf_div": {
+          "label": "Dividends",
+          "values": {
+            "2023": 0,
+            "2024": 0,
+            "2025": 0,
+            "2026": 0,
+            "2027": 0,
+            "2028": 0,
+            "2029": 0,
+            "2030": 0
+          }
+        },
+        "cf_rep": {
+          "label": "Share Repurchases",
+          "values": {
+            "2023": -985,
+            "2024": -862,
+            "2025": -1316,
+            "2026": -521,
+            "2027": -3000,
+            "2028": -4000,
+            "2029": -5000,
+            "2030": -6000
+          }
+        },
+        "cf_cff": {
+          "label": "Financing Cash Flow",
+          "values": {
+            "2023": -1146,
+            "2024": -2062,
+            "2025": -431,
+            "2026": 1589,
+            "2027": -3800,
+            "2028": -4800,
+            "2029": -5800,
+            "2030": -6800
+          }
+        },
+        "cf_chg": {
+          "label": "Change in the Cash Position",
+          "values": {
+            "2023": -902,
+            "2024": -122,
+            "2025": 1745,
+            "2026": 5282.331727414836,
+            "2027": 13768.173173767333,
+            "2028": 25233.08206971656,
+            "2029": 35677.17884482666,
+            "2030": 44329.23504052627
+          }
+        },
+        "cf_end": {
+          "label": "Ending Cash",
+          "values": {
+            "2023": 3933,
+            "2024": 3811,
+            "2025": 5556,
+            "2026": 10821.331727414836,
+            "2027": 24589.50490118217,
+            "2028": 49822.58697089873,
+            "2029": 85499.76581572539,
+            "2030": 129829.00085625166
+          }
+        },
+        "cf_fcf": {
+          "label": "Free Cash Flow (CFO less Capex)",
+          "values": {
+            "2023": 1121,
+            "2024": 2405,
+            "2025": 6735,
+            "2026": 8263.331727414836,
+            "2027": 18068.173173767333,
+            "2028": 30533.08206971656,
+            "2029": 41977.17884482666,
+            "2030": 51629.23504052627
+          }
+        }
+      }
+    },
+    "valuation": {
+      "t_fcfe": {
+        "label": "Final-year FCFE",
+        "value": 46030.07703965475
+      },
+      "t_base": {
+        "label": "Normalized FCFE",
+        "value": 46030.07703965475
+      },
+      "t_g": {
+        "label": "Terminal growth (g)",
+        "value": 0.035
+      },
+      "t_re": {
+        "label": "Cost of equity (Re)",
+        "value": 0.13205899393655335
+      },
+      "t_tv": {
+        "label": "Terminal value at final year-end  [FCFE x (1+g) / (Re - g)]",
+        "value": 490847.1415558384
+      },
+      "t_pvtv": {
+        "label": "PV of terminal value",
+        "value": 295380.89028576476
+      },
+      "t_pvf": {
+        "label": "Sum of PV of forecast FCFE",
+        "value": 86797.46745765308
+      },
+      "t_eq": {
+        "label": "Equity value",
+        "value": 382178.35774341784
+      },
+      "t_sh": {
+        "label": "Diluted shares outstanding (MM)",
+        "value": 1661
+      },
+      "t_px": {
+        "label": "DCF value per share",
+        "value": 230.08931832836714
+      },
+      "t_cur": {
+        "label": "Current share price",
+        "value": 424.54
+      },
+      "t_up": {
+        "label": "Upside / (downside)",
+        "value": -0.4580267623112848
+      },
+      "t_tvpct": {
+        "label": "Terminal value as % of equity value",
+        "value": 0.7728875387655361
+      }
+    },
+    "drivers": {
+      "rg_dc": {
+        "label": "Data Center revenue growth",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": 0.9364224137931034,
+          "2025": 0.3224421655139518,
+          "2026": 1.0353,
+          "2027": 1.1404,
+          "2028": 0.4835,
+          "2029": 0.1846,
+          "2030": 0.2462
+        },
+        "scenario_driver": "Yes",
+        "basis": "FY2026: 9M $21,039M + Q4 $12,819M (Q3-26 call guide: approximately +50% q/q) = +103.5%. FY2027 (research F1, v3 2026-11-29): server CPU $19.5bn x 2.0 (Q3-26 call: server revenue to double in 2027) = $39.0bn + 2.42 GW x ($14.21bn - $0.38bn contra) = $72.5bn vs consensus-implied ~$79.2bn (v4 proxy); Best 3.2 GW x $17.5bn, server x2.2; Worst 1.4 GW x $11.0bn, server x1.7. Neutral judgement inputs (midpoints of evidenced ranges). FY2028 bottom-up: 3.62 GW (0.83 GW first-tranche carryover + probability-weighted OpenAI 67.5%/Meta 80%/Anthropic 50%/HUMAIN 75% tranches) x revenue/GW +16%/yr; server CPU +26%/yr to 46.2% share of a $170bn 2030 market (UBS). FY2029-30: FY2028 share of AI accelerator spend (7.7%) +0.5pt/yr (SemiAnalysis 13-Nov-2026: $758bn/$796bn/$923bn). Consensus-implied FY2028 DC needs ~4.2 GW. Run research/AMD/2026-11-28, calc/fy28_30_dc_build.json"
+      },
+      "rg_cg": {
+        "label": "Client and Gaming revenue growth",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": -0.11175550032219461,
+          "2025": 0.5079282827235982,
+          "2026": -0.0304,
+          "2027": -0.15,
+          "2028": 0.05,
+          "2029": 0.04,
+          "2030": 0.03
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M $11,168M + Q4 $2,940M (guide: down >20% q/q) = +-3.0%. FY2027 -15%: management plans for PC unit shipments to fall by a double-digit percentage in 2027 (Q3-26 call); Q4-26 annualised ~$11.8bn. Low single digits thereafter."
+      },
+      "rg_em": {
+        "label": "Embedded revenue growth",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": -0.33151663221199024,
+          "2025": -0.028956986224346393,
+          "2026": 0.2159,
+          "2027": 0.1,
+          "2028": 0.08,
+          "2029": 0.06,
+          "2030": 0.05
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M $2,959M (+18% y/y) + Q4 $1,241M (guide: double-digit q/q growth) = +21.6%. Embedded recovery continues, fading."
+      },
+      "other_rev": {
+        "label": "Other revenue (user-defined)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 0,
+          "2024": 0,
+          "2025": 0,
+          "2026": 0,
+          "2027": 0,
+          "2028": 0,
+          "2029": 0,
+          "2030": 0
+        },
+        "scenario_driver": "-",
+        "basis": "Spare line for any new revenue stream."
+      },
+      "m_dc": {
+        "label": "Data Center operating margin",
+        "unit": "(%)",
+        "values": {
+          "2023": 0.19504310344827586,
+          "2024": 0.276810557278003,
+          "2025": 0.21659152389540126,
+          "2026": 0.3322,
+          "2027": 0.3595,
+          "2028": 0.365,
+          "2029": 0.37,
+          "2030": 0.37
+        },
+        "scenario_driver": "Yes",
+        "basis": "FY2026 33.2%: 9M $6,584M (31.3%) + Q4 estimate from guided 55% non-GAAP GM and ~$3.75bn guided opex. FY2027 (secondary F2): 36.75% pre-contra (rollforward net of HBM4/N2 inflation) less warrant contra-revenue at 100% = 35.9% vs consensus-implied ~38.2%; Best 38.2%, Worst 32.7%. Run research/AMD/2026-11-28, calc/critical_factor_build.json"
+      },
+      "m_cg": {
+        "label": "Client and Gaming operating margin",
+        "unit": "(%)",
+        "values": {
+          "2023": 0.08515143146460462,
+          "2024": 0.12301792931910042,
+          "2025": 0.19621993127147766,
+          "2026": 0.1539,
+          "2027": 0.15,
+          "2028": 0.16,
+          "2029": 0.16,
+          "2030": 0.16
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 15.4%: 9M 15.5%; Q4 15% (memory-cost pressure on PC demand)."
+      },
+      "m_em": {
+        "label": "Embedded operating margin",
+        "unit": "(%)",
+        "values": {
+          "2023": 0.493892125540312,
+          "2024": 0.3994939555805454,
+          "2025": 0.35987261146496813,
+          "2026": 0.3984,
+          "2027": 0.4,
+          "2028": 0.4,
+          "2029": 0.4,
+          "2030": 0.4
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 39.8%: 9M 39.8%; held ~40% (FY2023 49%, FY2025 36%)."
+      },
+      "p_sbc": {
+        "label": "Stock-based compensation (% of revenue)",
+        "unit": "(%)",
+        "values": {
+          "2023": 0.06102292768959436,
+          "2024": 0.05456660849331006,
+          "2025": 0.04728773925344265,
+          "2026": 0.0394,
+          "2027": 0.03,
+          "2028": 0.028,
+          "2029": 0.027,
+          "2030": 0.027
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M SBC $1,513M + Q4 ~$540M (Q3 $523M) = ~$2,053M. Falls as a share of revenue as revenue scales (FY2025 4.7%)."
+      },
+      "amort": {
+        "label": "Amortization of acquisition-related intangibles",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 2811,
+          "2024": 2393,
+          "2025": 2254,
+          "2026": 2164,
+          "2027": 2000,
+          "2028": 1800,
+          "2029": 1500,
+          "2030": 1200
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M $1,629M + Q4 ~$535M. Run-off of Xilinx/ZT intangibles thereafter (OUR_ESTIMATE; FY2025 10-K amortization schedule to be checked)."
+      },
+      "acqit": {
+        "label": "Acquisition-related & other costs",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 224,
+          "2024": 390,
+          "2025": 115,
+          "2026": 91,
+          "2027": 150,
+          "2028": 100,
+          "2029": 100,
+          "2030": 100
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M All Other $3,193M - SBC $1,513M - amortization $1,629M = $51M, + Q4 ~$40M. FY2027 higher for World Labs / Taalas integration (estimate)."
+      },
+      "adj_oth": {
+        "label": "Other non-GAAP pre-tax adjustments",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 22.713,
+          "2024": 16.126,
+          "2025": -397.483,
+          "2026": 485,
+          "2027": 0,
+          "2028": 0,
+          "2029": 0,
+          "2030": 0
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 9M: warrant fair-value loss +$1,097M, LT investment gains -$616M, legal contingencies +$24M, equity income -$17M, disc. ops -$3M (Q3-26 release reconciliations). Q4 warrant remeasurement not forecast."
+      },
+      "othinc": {
+        "label": "Other non-operating income / (expense)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 213,
+          "2024": 214,
+          "2025": 669,
+          "2026": -42,
+          "2027": 175,
+          "2028": 175,
+          "2029": 175,
+          "2030": 175
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M other income -$139M (incl. warrant -$1,097M) + equity income $17M + disc. ops $3M; Q4 guide other income net of interest expense ~$4M => FY2026 non-operating net -$251M = -$42M here less $209M modelled interest expense. FY2027+: interest on short-term investments (~3.5% x $5.0bn); interest on cash is modelled separately."
+      },
+      "tax_rate": {
+        "label": "Effective tax rate (GAAP)",
+        "unit": "(%)",
+        "values": {
+          "2023": -0.6811023622047244,
+          "2024": 0.1884272997032641,
+          "2025": -0.024338374291115312,
+          "2026": 0.055,
+          "2027": 0.13,
+          "2028": 0.13,
+          "2029": 0.13,
+          "2030": 0.13
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M benefit $65M (Q3 -$555M discrete) + Q4 ~13% => ~5.5%. FY2027+ ~13% (non-GAAP rate; GAAP volatile)."
+      },
+      "ng_tax": {
+        "label": "Non-GAAP tax rate",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 0.13,
+          "2027": 0.13,
+          "2028": 0.13,
+          "2029": 0.13,
+          "2030": 0.13
+        },
+        "scenario_driver": "-",
+        "basis": "AMD non-GAAP tax rate 13% (FY2023-FY2025 and Q3-26 reconciliation: tax $518M on non-GAAP pre-tax $3,989M). Worst: global minimum tax drift."
+      },
+      "tax_red": {
+        "label": "Book-tax timing differences (reduction in taxable EBT)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 0,
+          "2027": 0,
+          "2028": 0,
+          "2029": 0,
+          "2030": 0
+        },
+        "scenario_driver": "-",
+        "basis": "Not modelled (deferred-tax movements are driven by intangible amortization and contingencies; set to zero)."
+      },
+      "capex": {
+        "label": "Capital expenditures",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 546,
+          "2024": 636,
+          "2025": 974,
+          "2026": 2545,
+          "2027": 3000,
+          "2028": 3000,
+          "2029": 3000,
+          "2030": 3000
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M $1,845M + Q4 ~$700M (Q3 $648M). FY2025 $974M."
+      },
+      "acqspend": {
+        "label": "Acquisitions (net of cash acquired)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 131,
+          "2024": 548,
+          "2025": 1760,
+          "2026": 129,
+          "2027": 0,
+          "2028": 0,
+          "2029": 0,
+          "2030": 0
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M $129M. World Labs and Taalas (announced Q3/Q4-26) prices not disclosed: GAP, set to zero."
+      },
+      "acq_int": {
+        "label": "Share of acquisition price booked as intangibles",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 0.3,
+          "2027": 0.3,
+          "2028": 0.3,
+          "2029": 0.3,
+          "2030": 0.3
+        },
+        "scenario_driver": "-",
+        "basis": "Estimate; the rest goes to goodwill."
+      },
+      "inv_oth": {
+        "label": "Investing activities - other (investments, net)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": -746,
+          "2024": 83,
+          "2025": -2799,
+          "2026": -4441,
+          "2027": -500,
+          "2028": -500,
+          "2029": -500,
+          "2030": -500
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 9M: ST investments net -$3,344M, LT investments -$1,082M, other -$15M; Q4 nil. FY2027+: strategic LT investments ~$0.5bn/yr (estimate)."
+      },
+      "d_rec": {
+        "label": "Receivables (days of revenue)",
+        "unit": "(days)",
+        "values": {
+          "2023": 69.57208994708995,
+          "2024": 87.89109947643979,
+          "2025": 66.54276971044199,
+          "2026": 75,
+          "2027": 65,
+          "2028": 65,
+          "2029": 65,
+          "2030": 65
+        },
+        "scenario_driver": "-",
+        "basis": "Sep-26 AR $9,209M = ~63 days of Q3 annualized revenue; year-end days on annual revenue run higher in a ramp year. FY2025 67 days."
+      },
+      "d_inv": {
+        "label": "Inventories (days of operating costs)",
+        "unit": "(days)",
+        "values": {
+          "2023": 83.46638986703107,
+          "2024": 99.75491966917008,
+          "2025": 102.61980830670926,
+          "2026": 130,
+          "2027": 110,
+          "2028": 105,
+          "2029": 100,
+          "2030": 100
+        },
+        "scenario_driver": "Yes",
+        "basis": "Sep-26 inventory $11,463M (up $3.5bn YTD for the MI450/Helios ramp); FY2025 103 days of operating costs excl. D&A."
+      },
+      "d_oca": {
+        "label": "Prepaid & other current assets (days of revenue)",
+        "unit": "(days)",
+        "values": {
+          "2023": 37.35295414462081,
+          "2024": 28.260849331006398,
+          "2025": 22.76047230000866,
+          "2026": 25,
+          "2027": 22,
+          "2028": 22,
+          "2029": 22,
+          "2030": 22
+        },
+        "scenario_driver": "-",
+        "basis": "Sep-26 $3,023M = ~21 days of Q3 annualized revenue; FY2025 23 days."
+      },
+      "d_ap": {
+        "label": "Accounts payable (days of operating costs)",
+        "unit": "(days)",
+        "values": {
+          "2023": 39.42161139433436,
+          "2024": 42.90122635231486,
+          "2025": 37.951189208377706,
+          "2026": 85,
+          "2027": 60,
+          "2028": 55,
+          "2029": 50,
+          "2030": 50
+        },
+        "scenario_driver": "-",
+        "basis": "Sep-26 AP $7,756M (up $4.8bn YTD) = ~72 days of Q3 annualized operating costs; FY2025 38 days."
+      },
+      "d_dr": {
+        "label": "Accrued & other current liabilities (days of revenue)",
+        "unit": "(days)",
+        "values": {
+          "2023": 62.49096119929454,
+          "2024": 68.34554973821989,
+          "2025": 59.55656918502266,
+          "2026": 50,
+          "2027": 45,
+          "2028": 45,
+          "2029": 45,
+          "2030": 45
+        },
+        "scenario_driver": "-",
+        "basis": "Sep-26 accrued + other current $6,730M = ~46 days of Q3 annualized revenue; FY2025 60 days."
+      },
+      "notes": {
+        "label": "Net borrowings / (repayments)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 0,
+          "2024": -750,
+          "2025": 1491,
+          "2026": 3857,
+          "2027": 0,
+          "2028": 0,
+          "2029": 0,
+          "2030": 0
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: Aug-2026 notes issuance (net $4,726M) less $875M repaid; total debt $7,079M at Sep-26 vs $3,222M at FY2025. Refinanced thereafter."
+      },
+      "buyback": {
+        "label": "Share repurchases",
+        "unit": "($ MM)",
+        "values": {
+          "2023": 985,
+          "2024": 862,
+          "2025": 1316,
+          "2026": 521,
+          "2027": 3000,
+          "2028": 4000,
+          "2029": 5000,
+          "2030": 6000
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M $221M + Q4 ~$300M. FY2027+ ~35-40% of FCF (OUR_ESTIMATE); remaining authorization to be confirmed (Phase 1c)."
+      },
+      "ofin": {
+        "label": "Other financing (withholding, ESPP, other)",
+        "unit": "($ MM)",
+        "values": {
+          "2023": -161,
+          "2024": -450,
+          "2025": -606,
+          "2026": -1747,
+          "2027": -800,
+          "2028": -800,
+          "2029": -800,
+          "2030": -800
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 9M: tax withholding -$1,836M, ESPP +$210M, other -$21M; Q4 -$100M. FY2025 -$606M."
+      },
+      "sh_chg": {
+        "label": "Change in diluted share count",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": 0.007384615384615323,
+          "2025": -0.0006108735491753281,
+          "2026": 0.015,
+          "2027": 0.01,
+          "2028": 0.003,
+          "2029": 0,
+          "2030": 0
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 ~1,660M weighted diluted vs 1,636M; Q4-26 guide ~1,668M incl. potential World Labs and Taalas shares (Q3-26 deck slide 24). FY2027 +1.0% (full year of deal shares). Then: award dilution net of buybacks; customer warrants (OpenAI up to 160M shares) enter the worst path until the research run sizes them."
+      },
+      "r_cash": {
+        "label": "Interest rate earned on cash",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 0,
+          "2027": 0.035,
+          "2028": 0.035,
+          "2029": 0.035,
+          "2030": 0.035
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026 interest income sits inside the other-income driver (actuals). 3.5% thereafter."
+      },
+      "r_rev": {
+        "label": "Interest rate on revolver",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 0.06,
+          "2027": 0.06,
+          "2028": 0.06,
+          "2029": 0.06,
+          "2030": 0.06
+        },
+        "scenario_driver": "-",
+        "basis": null
+      },
+      "r_notes": {
+        "label": "Average cost of debt (on beginning balance)",
+        "unit": "(%)",
+        "values": {
+          "2023": null,
+          "2024": null,
+          "2025": null,
+          "2026": 0.065,
+          "2027": 0.048,
+          "2028": 0.048,
+          "2029": 0.048,
+          "2030": 0.048
+        },
+        "scenario_driver": "-",
+        "basis": "FY2026: 9M interest expense $136M + Q4 ~$75M on the FY2025 opening balance $3,222M (new notes from Aug-2026) = 6.5%. ~4.8% blended thereafter."
+      }
+    },
+    "scenario_drivers": [
+      "rg_dc",
+      "m_dc",
+      "d_inv"
+    ],
+    "summary_dcf_rows": [
+      [
+        230.0893,
+        230.08931832836714
+      ],
+      [
+        385.7797
+      ],
+      [
+        122.0464
+      ]
+    ],
+    "segments": [
+      {
+        "key": "dc",
+        "name": "Data Center",
+        "rev": {
+          "2023": 6496,
+          "2024": 12579,
+          "2025": 16635,
+          "2026": 33857.215500000006,
+          "2027": 72467.98405620002,
+          "2028": 107506.25434737273,
+          "2029": 127351.90889989774,
+          "2030": 158705.94887105256
+        },
+        "oi": {
+          "2023": 1267,
+          "2024": 3482,
+          "2025": 3603,
+          "2026": 11247.3669891,
+          "2027": 26052.240268203906,
+          "2028": 39239.78283679105,
+          "2029": 47120.20629296216,
+          "2030": 58721.201082289444
+        },
+        "m": {
+          "2023": 0.19504310344827586,
+          "2024": 0.276810557278003,
+          "2025": 0.21659152389540126,
+          "2026": 0.3322,
+          "2027": 0.3595,
+          "2028": 0.365,
+          "2029": 0.37,
+          "2030": 0.37
+        },
+        "g": {
+          "2023": null,
+          "2024": 0.9364224137931034,
+          "2025": 0.3224421655139518,
+          "2026": 1.0353,
+          "2027": 1.1404,
+          "2028": 0.4835,
+          "2029": 0.1846,
+          "2030": 0.2462
+        }
+      },
+      {
+        "key": "cg",
+        "name": "Client and Gaming",
+        "rev": {
+          "2023": 10863,
+          "2024": 9649,
+          "2025": 14550,
+          "2026": 14107.68,
+          "2027": 11991.528,
+          "2028": 12591.1044,
+          "2029": 13094.748576,
+          "2030": 13487.59103328
+        },
+        "oi": {
+          "2023": 925,
+          "2024": 1187,
+          "2025": 2855,
+          "2026": 2171.171952,
+          "2027": 1798.7292,
+          "2028": 2014.576704,
+          "2029": 2095.15977216,
+          "2030": 2158.0145653248
+        },
+        "m": {
+          "2023": 0.08515143146460462,
+          "2024": 0.12301792931910042,
+          "2025": 0.19621993127147766,
+          "2026": 0.1539,
+          "2027": 0.15,
+          "2028": 0.16,
+          "2029": 0.16,
+          "2030": 0.16
+        },
+        "g": {
+          "2023": null,
+          "2024": -0.11175550032219461,
+          "2025": 0.5079282827235982,
+          "2026": -0.0304,
+          "2027": -0.15,
+          "2028": 0.05,
+          "2029": 0.04,
+          "2030": 0.03
+        }
+      },
+      {
+        "key": "em",
+        "name": "Embedded",
+        "rev": {
+          "2023": 5321,
+          "2024": 3557,
+          "2025": 3454,
+          "2026": 4199.7186,
+          "2027": 4619.690460000001,
+          "2028": 4989.265696800001,
+          "2029": 5288.621638608001,
+          "2030": 5553.052720538401
+        },
+        "oi": {
+          "2023": 2628,
+          "2024": 1421,
+          "2025": 1243,
+          "2026": 1673.16789024,
+          "2027": 1847.8761840000004,
+          "2028": 1995.7062787200005,
+          "2029": 2115.4486554432006,
+          "2030": 2221.221088215361
+        },
+        "m": {
+          "2023": 0.493892125540312,
+          "2024": 0.3994939555805454,
+          "2025": 0.35987261146496813,
+          "2026": 0.3984,
+          "2027": 0.4,
+          "2028": 0.4,
+          "2029": 0.4,
+          "2030": 0.4
+        },
+        "g": {
+          "2023": null,
+          "2024": -0.33151663221199024,
+          "2025": -0.028956986224346393,
+          "2026": 0.2159,
+          "2027": 0.1,
+          "2028": 0.08,
+          "2029": 0.06,
+          "2030": 0.05
+        }
+      }
+    ],
+    "dcf_sensitivity": {
+      "rows": "cost of equity",
+      "cols": "terminal growth",
+      "re": [
+        0.12205899393655335,
+        0.12705899393655334,
+        0.13205899393655335,
+        0.13705899393655335,
+        0.14205899393655336
+      ],
+      "g": [
+        0.025,
+        0.030000000000000002,
+        0.035,
+        0.04,
+        0.045000000000000005
+      ],
+      "value_per_share": [
+        [
+          236.23266988697767,
+          247.09115614652058,
+          259.1968985215496,
+          272.7778895919732,
+          288.1212954535378
+        ],
+        [
+          223.47280918759176,
+          233.13351786409314,
+          243.8436306523925,
+          255.78395669081348,
+          269.17937320324785
+        ],
+        [
+          211.92085007209437,
+          220.5600360090942,
+          230.08931832836714,
+          240.6537284403511,
+          252.43161571698982
+        ],
+        [
+          201.41480989746677,
+          209.17647337791772,
+          217.69864440219916,
+          227.09885574800438,
+          237.52017442334264
+        ],
+        [
+          191.8203882188196,
+          198.82326670383154,
+          206.4802591710056,
+          214.88750324970695,
+          224.16094671269164
+        ]
+      ]
+    },
+    "ratios": {
+      "m_roe": {
+        "label": "Return on Equity",
+        "values": {
+          "2023": 0.015279467544550203,
+          "2024": 0.028505419677598665,
+          "2025": 0.06881061604152447,
+          "2026": 0.13680553377445404,
+          "2027": 0.23361618139770712,
+          "2028": 0.26682513110013706,
+          "2029": 0.24975817008569348,
+          "2030": 0.24201438669183115
+        }
+      },
+      "rev_g": {
+        "label": "Revenue Growth",
+        "values": {
+          "2023": null,
+          "2024": 0.13690476190476186,
+          "2025": 0.3433779329067288,
+          "2026": 0.5059503478737841,
+          "2027": 0.7076557366155232,
+          "2028": 0.4042180543929359,
+          "2029": 0.16507484123171534,
+          "2030": 0.2196538388293312
+        }
+      },
+      "m_ebitda": {
+        "label": "EBITDA Margin",
+        "values": {
+          "2023": 0.16106701940035273,
+          "2024": 0.1840992825286019,
+          "2025": 0.18675481393804672,
+          "2026": 0.2619078329537571,
+          "2027": 0.3159869956356975,
+          "2028": 0.3319223020012386,
+          "2029": 0.34149152138632793,
+          "2030": 0.34471928732986906
+        }
+      },
+      "m_ebit": {
+        "label": "Operating Margin (GAAP)",
+        "values": {
+          "2023": 0.017680776014109348,
+          "2024": 0.0736862516967229,
+          "2025": 0.10664280146655504,
+          "2026": 0.20668073984275867,
+          "2027": 0.2792623740899999,
+          "2028": 0.30257144201669584,
+          "2029": 0.31424074158798115,
+          "2030": 0.3206884469243111
+        }
+      },
+      "m_ni": {
+        "label": "Net Margin",
+        "values": {
+          "2023": 0.037654320987654324,
+          "2024": 0.06364165212332752,
+          "2025": 0.12514795461762754,
+          "2026": 0.19075846146882547,
+          "2027": 0.24504787230077169,
+          "2028": 0.2680768517398242,
+          "2029": 0.28281563725809983,
+          "2030": 0.2928394325867891
+        }
+      },
+      "is_seg": {
+        "label": "Total Segment Operating Income",
+        "values": {
+          "2023": 4820,
+          "2024": 6090,
+          "2025": 7701,
+          "2026": 15091.706831340001,
+          "2027": 29698.84565220391,
+          "2028": 43250.065819511045,
+          "2029": 51330.81472056536,
+          "2030": 63100.4367358296
+        }
+      }
+    },
+    "archive": {
+      "xlsx": {
+        "path": "06_model/AMD Model.xlsx",
+        "sha256": "b65e9c44d63e17dd8129580f181516026b737722654e50933db9a34f8cbaa689"
+      },
+      "map": {
+        "path": "06_model/AMD Model.map.json",
+        "sha256": "d023910a519d45d96217113aaa952a1739e9f8aa4b41248eba52b3789098666f"
+      },
+      "pdf": {
+        "path": "06_model/AMD Model.pdf",
+        "sha256": "55f7366989466f580dd090e388b6f9af9a663ef5a2ddfeeed23258b0f941cfca"
+      }
+    }
+  }
+}

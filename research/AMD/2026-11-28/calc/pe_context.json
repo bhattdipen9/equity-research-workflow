@@ -1,0 +1,30 @@
+{
+ "2026-11-27 (current)": {
+  "price": 424.54,
+  "fy27_eps": 17.60696,
+  "fy27_pe": 24.11
+ },
+ "2026-10-06 peak price vs 60-day-ago FY27 EPS (~2026-09-29)": {
+  "price": 649.42,
+  "fy27_eps": 15.57829,
+  "fy27_pe": 41.69
+ },
+ "~2026-08-30 (90 days ago) price 459.6 on 2026-09-01": {
+  "price": 459.6,
+  "fy27_eps": 15.32884,
+  "fy27_pe": 29.98
+ },
+ "ntm_pe_current": 26.31,
+ "peer_fwd_pe_provider": {
+  "NVDA": 9.06,
+  "AVGO": 16.16,
+  "MRVL": 19.01,
+  "INTC": 32.06,
+  "QCOM": 14.72,
+  "AMD": 24.07,
+  "peer_median_ex_AMD": 16.16
+ },
+ "amd_premium_to_peer_median": 0.4895,
+ "amd_premium_to_nvda": 1.6567,
+ "note": "Provider fwd P/E = price / next-FY adjusted EPS (NVDA FY ends Jan-2028; AVGO Oct; MRVL Jan); not NTM-aligned. Historical NTM P/E series not available free (gap)."
+}

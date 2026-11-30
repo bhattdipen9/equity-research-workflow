@@ -1,0 +1,8 @@
+{
+  "_note": "Masthead and analyst line for the broker-format company report (tools/company_report.py). Never put a real broker's name or branding here.",
+  "house": "Independent Equity Research",
+  "analyst": "Dipen Bhatt",
+  "country": "United States",
+  "registered_analyst": false,
+  "ai_assisted": true
+}

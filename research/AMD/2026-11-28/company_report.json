@@ -1,0 +1,66 @@
+{
+  "rating": "NR",
+  "headline": "No call: after testing for bias, we find no robust difference from consensus",
+  "lede": "We are not rating Advanced Micro Devices (AMD). With neutral assumptions our adjusted EPS is 11.9% below consensus for FY2027 and 10.5% below for FY2028, but with every judgement at the generous end of the evidence the FY2028 gap shrinks to 2.5%, so we have no edge. The stock may be fairly priced on public information. AMD's Q4-26 results and Q1-27 guidance on 2027-02-02 are the next test.",
+  "bullets": [
+    {
+      "title": "No rating.",
+      "text": "Our FY2027 adjusted EPS of $15.52 is 11.9% below the $17.61 consensus, and our FY2028 EPS of $22.73 is 10.5% below Capital IQ's $25.40. Our valuation methods disagree widely: {base_value} ({base_return}) on today's forward multiple, mostly from the passage of time, $499 if every warrant share is issued, and {dcf_value} on the DCF."
+    },
+    {
+      "title": "FY2027: a little below, within the range.",
+      "text": "Consensus implies about 2.5–3.2 GW of AI GPUs and a ~38.2% Data Center margin; we use 2.42 GW and 35.9%. Each difference falls short of our materiality threshold alone, and at a revenue per GW of about $17.0bn, inside analysts' $15–20bn range, our FY2027 Data Center revenue matches consensus."
+    },
+    {
+      "title": "FY2028: signed contracts, undated tranches.",
+      "text": "Weighting each customer's later tranches by how likely they are gives 3.62 GW and Data Center growth of 48.4% to $107.5bn, 7.9% below the level consensus implies; consensus needs about 4.2 GW, close to every tranche arriving on schedule. No customer has dated its second GW."
+    },
+    {
+      "title": "FY2029–30: a market whose forecasts were just cut.",
+      "text": "The newest independent forecast has AI-chip spending growing 21% in 2028, 5% in 2029 and 16% in 2030. Our EPS is 18.8% and 22.4% below consensus in FY2029–30, but within 6% with generous assumptions. AMD trades at 28.1x forward earnings, in the cheapest fifth of its history; the downside case is {down_value}."
+    },
+    {
+      "title": "What to watch.",
+      "text": "Q4-26 results and the Q1-27 guide on 2027-02-02 (consensus $19.1bn); the cloud providers' 2027 spending plans; and any customer dating its second GW."
+    }
+  ],
+  "key_risks": "Our numbers may be too low: our own test shows consensus is reachable with reasonable assumptions, management raised its 2027 outlook in November, and AMD says frontier labs plan multi-gigawatt MI500 deployments. They may also not be low enough: customer financing stress, AMD's own guarantees and compute backstops, up to 320m warrant shares and NVIDIA's 9x multiple point to a deeper downside.",
+  "scenario_note": "All three use Capital IQ forward P/Es. Downside: 1.4 GW in FY2027, fewer later tranches and AMD's lowest multiple since 2022. Base: 2.42 GW in FY2027 and 3.62 GW in FY2028 at today's multiple. Upside: 3.2 GW and every tranche on schedule (4.1 GW in FY2028) at AMD's median multiple since 2022. Values are FY2028 adjusted EPS times the multiple converted to the same twelve-month basis.",
+  "sector_line": "Semiconductors · AI accelerators and CPUs",
+  "research_basis": "Public sources and licensed S&P Capital IQ data (consensus, multiples, transcripts). No management or expert interviews.",
+  "rating_history": [
+    {
+      "date": "2026-11-28",
+      "rating": "Not Rated (NR)",
+      "price_target": "None",
+      "price": "{price}",
+      "note": "Initiation; provisional view, no rating"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": "Not Rated (NR)",
+      "price_target": "None",
+      "price": "{price}",
+      "note": "Revised with Capital IQ data; no call, below-consensus bias"
+    },
+    {
+      "date": "2026-11-29",
+      "rating": "Not Rated (NR)",
+      "price_target": "None",
+      "price": "{price}",
+      "note": "FY2028–30 research and bias test; no call, not differentiated"
+    }
+  ],
+  "valuation_methodology": "Price to next-twelve-month adjusted EPS (sum of four quarters of Capital IQ consensus). Base: today's forward multiple held flat on our EPS one year out ({base_value}). Downside: AMD's lowest forward P/E since 2022. Upside: AMD's median forward P/E since 2022. Cross-check: free-cash-flow-to-equity DCF at a {cost_of_equity} cost of equity and {terminal_growth} terminal growth ({dcf_value} per share). No target is issued: our forecast is not robustly different from consensus, and the methods disagree widely.",
+  "risks_to_value": "Upside: second-GW tranches dated early, new MI500 customers, higher revenue per GW, gross margin holding at about 55% through the ramp, and a return of investor appetite for the sector. Downside: deliveries slipping, customers failing to finance projects, guarantees being called, slower AI-chip spending, share loss to custom chips or NVIDIA, warrant dilution and rising HBM4 costs.",
+  "information_basis": "Based on public information: SEC filings (10-K FY2025, 10-Qs to 2026-11-04, 8-K earnings releases, DEF 14A filed 2026-03-27, warrant exhibits), company releases, supplier and customer disclosures, and press and third-party research; plus S&P Capital IQ consensus, multiples and call transcripts licensed to the author.",
+  "conflicts_extra": "",
+  "chart_sources": {
+    "market_share": "Omdia; Futurum; company filings; Independent Equity Research analysis",
+    "segment_mix": "Company filings (10-K FY2025, segment note)",
+    "valuation_history": "S&P Capital IQ (forward P/E, monthly)",
+    "factor_gw": "Company and customer disclosures; supplier commentary; Independent Equity Research estimates",
+    "factor_lean": "Independent Equity Research estimates; S&P Capital IQ consensus"
+  },
+  "replacements": []
+}

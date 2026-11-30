@@ -1,0 +1,94 @@
+{
+  "calc": "Factor charts",
+  "result": {
+    "charts": [
+      {
+        "id": "factor_einfra",
+        "type": "cases",
+        "title": "STRL: consensus needs a flat E-Infrastructure margin; mix pulls ours slightly lower",
+        "subtitle": "FY2027 E-Infrastructure margin, revenue growth and CEC share of the segment by scenario; dashed line = consensus-implied",
+        "panels": [
+          {
+            "title": "E-Infrastructure margin (%)",
+            "fmt": "{:.1f}",
+            "bars": [
+              {
+                "label": "Downside",
+                "value": 18.35146816249239,
+                "emphasis": false
+              },
+              {
+                "label": "Base",
+                "value": 21.248406065071144,
+                "emphasis": true
+              },
+              {
+                "label": "Upside",
+                "value": 23.17267719763983,
+                "emphasis": false
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 22.093249437168648
+            }
+          },
+          {
+            "title": "E-Infrastructure growth (%)",
+            "fmt": "{:.1f}",
+            "bars": [
+              {
+                "label": "Downside",
+                "value": 2.576770086271285,
+                "emphasis": false
+              },
+              {
+                "label": "Base",
+                "value": 26.322451328325624,
+                "emphasis": true
+              },
+              {
+                "label": "Upside",
+                "value": 33.67108524746891,
+                "emphasis": false
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 29.67108524746891
+            }
+          },
+          {
+            "title": "CEC share of segment (%)",
+            "fmt": "{:.0f}",
+            "bars": [
+              {
+                "label": "Downside",
+                "value": 42.0,
+                "emphasis": false
+              },
+              {
+                "label": "Base",
+                "value": 35.0,
+                "emphasis": true
+              },
+              {
+                "label": "Upside",
+                "value": 30.10708790559309,
+                "emphasis": false
+              }
+            ],
+            "reference": {
+              "label": "FY2026",
+              "value": 30.10708790559309
+            }
+          }
+        ],
+        "source_note": "Company filings; Independent Equity Research estimates; consensus implied from Yahoo Finance totals",
+        "sources": [
+          "calc/critical_factor_build.json"
+        ]
+      }
+    ]
+  }
+}

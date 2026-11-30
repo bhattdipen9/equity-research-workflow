@@ -1,0 +1,161 @@
+{
+  "calc": "Mix check",
+  "result": {
+    "tables": [
+      {
+        "name": "Segment revenue FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 2490049.0,
+        "sum": 2490049.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 58.90554764183356,
+          "Transportation": 25.72937319707363,
+          "Building": 15.365079161092813
+        },
+        "source": "10-K FY2025 Note 20"
+      },
+      {
+        "name": "Segment revenue 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 3557781.0,
+        "sum": 3557781.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 78.85454444778922,
+          "Transportation": 12.782658629072447,
+          "Building": 8.362796923138326
+        },
+        "source": "10-Q Q3 2026 Note 17"
+      },
+      {
+        "name": "Operating income FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 405916.0,
+        "sum": 405916.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 85.24941120823027,
+          "Transportation": 19.168990628602963,
+          "Building": 9.624405049320549
+        },
+        "source": "10-K FY2025 Note 20"
+      },
+      {
+        "name": "Operating income 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 663917.0,
+        "sum": 663917.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 96.26625014873848,
+          "Transportation": 11.01975096284626,
+          "Building": 3.0683052249001004
+        },
+        "source": "10-Q Q3 2026 Note 17"
+      },
+      {
+        "name": "End-market revenue FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 2490049.0,
+        "sum": 2490049.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 58.90554764183356,
+          "Heavy Highway": 17.09183232940396,
+          "Aviation": 2.518665295341578,
+          "Other Services": 6.118875572328094,
+          "Residential": 12.832960315238777,
+          "Commercial": 2.5321188458540376
+        },
+        "source": "10-K FY2025 Note 4"
+      },
+      {
+        "name": "End-market revenue 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 3557781.0,
+        "sum": 3557781.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 78.85454444778922,
+          "Heavy Highway": 8.954654600718818,
+          "Aviation": 1.924176895654904,
+          "Other Services": 1.9038271326987244,
+          "Residential": 6.826980075502118,
+          "Commercial": 1.5358168476362093
+        },
+        "source": "10-Q Q3 2026 Note 4"
+      },
+      {
+        "name": "Contract-type revenue 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 3557781.0,
+        "sum": 3557781.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Lump sum": 63.28034243816581,
+          "Fixed-unit price": 21.149896522579663,
+          "Residential and Other": 15.569761039254525
+        },
+        "source": "10-Q Q3 2026 Note 4"
+      },
+      {
+        "name": "RPO by segment Q3 2026",
+        "period": "2026-09-30",
+        "unit": "value",
+        "total": 4048816.0,
+        "sum": 4048816.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "E-Infrastructure": 75.33254166156229,
+          "Transportation": 23.802637610600236,
+          "Building (commercial)": 0.8648207278374715
+        },
+        "source": "10-Q Q3 2026 Note 4"
+      },
+      {
+        "name": "Adjusted NI bridge 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 527432.0,
+        "sum": 527432.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "GAAP NI to Sterling": 88.49064903153392,
+          "SBC": 5.080465349087655,
+          "Intangible amortization": 5.418897601965751,
+          "Acquisition costs": 3.0470278633074974,
+          "Earn-out": 1.4149691334617542,
+          "Debt extinguishment": 0.23984134447663397
+        },
+        "source": "8-K EX-99.1 2026-10-28"
+      }
+    ],
+    "verdict": "PASS"
+  }
+}

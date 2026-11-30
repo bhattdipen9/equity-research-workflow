@@ -1,0 +1,39 @@
+{
+ "fy28_adj_eps": {
+  "worst": 14.322151765482024,
+  "base": 22.728251765482025,
+  "best": 30.849451765482023
+ },
+ "base_adj_per_share_2028": 2.794051765482024,
+ "ntm_to_fy28_conversion": 0.9289743609672416,
+ "multiples_ntm_basis": {
+  "Downside": 14.33549,
+  "Base": 28.145819397106393,
+  "Upside": 31.994255
+ },
+ "multiples_on_fy28": {
+  "Downside": 13.317302661902282,
+  "Base": 26.146744588326307,
+  "Upside": 29.721842593247974
+ },
+ "downside_multiple_month": "2022-09-30",
+ "sensitivities": {
+  "base_at_peer_median_nextfy": 341.227213670805,
+  "loss_path_worst_eps_at_nvda": 120.57948841793107,
+  "base_fully_diluted_320m": 499.2911033945397,
+  "upside_fully_diluted_320m": 770.3593390792088,
+  "base_first_tranches": 576.0188114183505,
+  "dilution_factor_320m": 0.840175806612726,
+  "base_at_peer_median_nextfy_return": -0.19624248911573705,
+  "loss_path_worst_eps_at_nvda_return": -0.7159761426062772,
+  "base_fully_diluted_320m_return": 0.17607552502600377,
+  "upside_fully_diluted_320m_return": 0.8145742193414254,
+  "base_first_tranches_return": 0.35680692377243717
+ },
+ "rationale": {
+  "Downside": "AMD's lowest month-end forward P/E since 2022 (14.3x, 2022-09-30, Capital IQ)",
+  "Base": "today's forward P/E on Capital IQ's quarterly NTM consensus, held flat",
+  "Upside": "AMD's median month-end forward P/E since 2022 (32.0x, Capital IQ)"
+ },
+ "note": "All three multiples on one basis (Capital IQ forward P/E). Peer median (Yahoo next-FY basis) kept only as a labelled sensitivity. Dilution: model FY2028 diluted shares 1,682.2M; first tranches 53.3M (1/6 of 320M, OUR_ESTIMATE)."
+}

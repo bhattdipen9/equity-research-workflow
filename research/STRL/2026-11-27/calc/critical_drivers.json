@@ -1,0 +1,65 @@
+{
+ "drivers": {
+  "m_ei": {
+   "critical_factor": "F1 FY2027 E-Infrastructure operating margin",
+   "values": {
+    "2027": 0.2125,
+    "2028": 0.212,
+    "2029": 0.212,
+    "2030": 0.212
+   },
+   "best": {
+    "2027": 0.2317,
+    "2028": 0.232,
+    "2029": 0.232,
+    "2030": 0.232
+   },
+   "worst": {
+    "2027": 0.1835,
+    "2028": 0.18,
+    "2029": 0.185,
+    "2030": 0.185
+   },
+   "evidence": "E110,E140,E401-E415,E431-E459,red team 01_data/agents/red_team.md (CEC input corrected)",
+   "build": "calc/critical_factor_build.json F1"
+  },
+  "rg_ei": {
+   "critical_factor": "F2 FY2027 E-Infrastructure revenue (unsigned-award conversion; Texas/Georgia scope)",
+   "values": {
+    "2027": 0.2632,
+    "2028": 0.12,
+    "2029": 0.08,
+    "2030": 0.05
+   },
+   "best": {
+    "2027": 0.3367,
+    "2028": 0.18,
+    "2029": 0.1,
+    "2030": 0.06
+   },
+   "worst": {
+    "2027": 0.0258,
+    "2028": -0.05,
+    "2029": 0.03,
+    "2030": 0.03
+   },
+   "evidence": "E124,E313,E471-E498,E511-E534",
+   "build": "calc/critical_factor_build.json F2"
+  }
+ },
+ "scenarios": {
+  "metric": "eps",
+  "basis": "adjusted",
+  "year": 2027,
+  "cases": {
+   "Downside": "worst",
+   "Base": "base",
+   "Upside": "best"
+  }
+ },
+ "consensus_implied": {
+  "m_ei_2027": 0.2209,
+  "rg_ei_2027": 0.2967,
+  "source": "calc/model_sizing.json"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "calc": "FY2027 break-even revenue per GW",
+ "consensus_implied_dc27_m": 79160.2,
+ "server27_m": 39000.0,
+ "consensus_implied_ai27_m": 40160.2,
+ "our_gw": 2.42,
+ "breakeven_net_per_gw_m": 16595.1,
+ "breakeven_gross_per_gw_m": 16975.1,
+ "our_gross_per_gw_m": 14210.0,
+ "gw_needed_at_our_rev_per_gw": 2.9,
+ "sources": [
+  "calc/consensus_implied_dc.json",
+  "calc/critical_factor_build.json"
+ ]
+}

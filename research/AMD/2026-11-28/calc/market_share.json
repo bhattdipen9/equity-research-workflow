@@ -1,0 +1,42 @@
+{
+  "calc": "Industry size and market share",
+  "result": {
+    "size_low": 205600.0,
+    "size_high": 207000.0,
+    "size_median": 206300.0,
+    "size_spread_pct_of_median": 0.0067862336403296175,
+    "size_sources": [
+      "Omdia (Aug-2025)",
+      "Futurum (Nov-2025)"
+    ],
+    "bottom_up_sum": 183861.0,
+    "coverage_of_median": 0.8912312166747455,
+    "participants": [
+      {
+        "name": "NVIDIA",
+        "revenue": 162361.0,
+        "basis": "Data Center COMPUTE revenue FY2026 (Jan-26-2025 to Jan-25-2026), 10-K Note 16; excludes Data Center networking 31,376",
+        "share_low_pct": 78.43526570048309,
+        "share_high_pct": 78.9693579766537,
+        "share_mid_pct": 78.7014057198255
+      },
+      {
+        "name": "Broadcom",
+        "revenue": 20000.0,
+        "basis": "AI semiconductor revenue FY2025 (to 2025-11-02), ~$20bn per Q4 FY25 release; INCLUDES AI networking (Ethernet switching, NICs) - overstates XPU-only revenue; covers Google TPU silicon value",
+        "share_low_pct": 9.66183574879227,
+        "share_high_pct": 9.727626459143968,
+        "share_mid_pct": 9.694619486185168
+      },
+      {
+        "name": "Marvell",
+        "revenue": 1500.0,
+        "basis": "Custom AI XPU revenue FY2026 (to 2026-01-31) ~$1.5bn per management on Q4 FY26 call as reported by Yahoo Finance; approximate",
+        "share_low_pct": 0.7246376811594203,
+        "share_high_pct": 0.7295719844357976,
+        "share_mid_pct": 0.7270964614638875
+      }
+    ],
+    "flags": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "scope": "Calendar 2025 data-center AI accelerator spend (merchant GPU + custom XPU), $m. Participant revenue is the closest disclosed fiscal year.",
+ "size_estimates": [
+  {
+   "source": "Omdia (Aug-2025)",
+   "value": 207000
+  },
+  {
+   "source": "Futurum (Nov-2025)",
+   "value": 205600
+  }
+ ],
+ "participants": [
+  {
+   "name": "NVIDIA",
+   "revenue": 162361,
+   "basis": "Data Center COMPUTE revenue FY2026 (Jan-26-2025 to Jan-25-2026), 10-K Note 16; excludes Data Center networking 31,376"
+  },
+  {
+   "name": "Broadcom",
+   "revenue": 20000,
+   "basis": "AI semiconductor revenue FY2025 (to 2025-11-02), ~$20bn per Q4 FY25 release; INCLUDES AI networking (Ethernet switching, NICs) - overstates XPU-only revenue; covers Google TPU silicon value"
+  },
+  {
+   "name": "Marvell",
+   "revenue": 1500,
+   "basis": "Custom AI XPU revenue FY2026 (to 2026-01-31) ~$1.5bn per management on Q4 FY26 call as reported by Yahoo Finance; approximate"
+  }
+ ],
+ "gaps": [
+  "AMD Instinct revenue 2025: not disclosed by AMD (Data Center segment 16,635 combines EPYC + Instinct).",
+  "Intel Gaudi 2025 revenue: not disclosed.",
+  "Google TPU / AWS Trainium / Meta MTIA internal value: not disclosed; partly captured in Broadcom and Marvell revenue (design partner + silicon), not at system value.",
+  "Huawei Ascend / Cambricon (China) 2025 revenue: not disclosed in primary sources."
+ ]
+}

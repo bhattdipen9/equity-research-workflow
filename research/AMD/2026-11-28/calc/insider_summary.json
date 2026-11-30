@@ -1,0 +1,18 @@
+{
+  "calc": "Insider activity",
+  "result": {
+    "as_of": "2026-11-28",
+    "window_days": 365,
+    "open_market_buys": 0,
+    "buy_value": 0.0,
+    "distinct_buyers": 0,
+    "sells": 23,
+    "sell_value": 307645883.9814,
+    "distinct_sellers": 8,
+    "sells_under_10b5_1": 19,
+    "net_value": -307645883.9814,
+    "flags": [
+      "CEO/CFO SELLING (HU JEAN X, SU LISA T) \u2014 check plan status and the share of holdings sold."
+    ]
+  }
+}

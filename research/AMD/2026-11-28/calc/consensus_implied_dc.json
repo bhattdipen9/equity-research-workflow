@@ -1,0 +1,24 @@
+{
+ "fy27_cons_rev": 95771.90683,
+ "fy27_low": 80695.0,
+ "fy27_high": 120267.0,
+ "fy26_cons_rev": 52234.35679,
+ "fy26_segments_est": {
+  "dc": 33858.0,
+  "cg": 14108.4,
+  "em": 4199.6
+ },
+ "q4_split": {
+  "dc": 12819.0,
+  "cg": 2940.4,
+  "em": 1240.6
+ },
+ "nondc27_proxy": 16611.7,
+ "implied_dc27": 79160.20683000001,
+ "implied_dc27_growth": 1.338005990607833,
+ "implied_dc27_low": 64083.3,
+ "implied_dc27_high": 103655.3,
+ "dc_share_of_rev": 0.8265493446894964,
+ "total_growth": 0.8335040903257576,
+ "note": "v4: Client & Gaming x0.85 (was x1.05) and the guided Q4 split (was C&G $3.5bn, Embedded $1.15bn); v3 values in critical_factor_build_v2/v3 files"
+}

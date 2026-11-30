@@ -1,0 +1,21 @@
+{
+  "calc": "Herfindahl-Hirschman Index",
+  "result": {
+    "inputs": {
+      "shares_pct": [
+        64.5,
+        35.5
+      ],
+      "residual_unit_pct": null,
+      "merge": null
+    },
+    "named_share_pct": 100.0,
+    "residual_pct": 0.0,
+    "residual_firms": 0.0,
+    "hhi": 5420.5,
+    "equivalent_equal_firms": 1.8448482612305137,
+    "cr4_pct": 100.0,
+    "concentration": "HIGHLY CONCENTRATED (>1,800)",
+    "flags": []
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "calc": "Mix check",
+  "result": {
+    "tables": [
+      {
+        "name": "Segment revenue FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 34639.0,
+        "sum": 34639.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Data Center": 48.02390369236987,
+          "Client and Gaming": 42.00467680937671,
+          "Embedded": 9.971419498253415
+        },
+        "source": "10-K FY2025 Note 4"
+      },
+      {
+        "name": "Client and Gaming split FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 14550.0,
+        "sum": 14550.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Client": 73.12714776632302,
+          "Gaming": 26.872852233676976
+        },
+        "source": "10-K FY2025 Note 4"
+      },
+      {
+        "name": "Operating income FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 3694.0,
+        "sum": 3694.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Data Center": 97.53654574986464,
+          "Client and Gaming": 77.28749323226855,
+          "Embedded": 33.6491608012994
+        },
+        "source": "10-K FY2025 Note 4"
+      },
+      {
+        "name": "All Other FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 4007.0,
+        "sum": 4007.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Amortization": 56.2515597704018,
+          "SBC": 40.87846269029199,
+          "Acquisition-related and other": 5.690042425754929,
+          "Other": 0.5240828550037434
+        },
+        "source": "10-K FY2025 Note 4 All Other table"
+      },
+      {
+        "name": "Segment revenue 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 35166.0,
+        "sum": 35166.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Data Center": 59.82767445828357,
+          "Client": 25.297162031507707,
+          "Gaming": 6.460785986464199,
+          "Embedded": 8.414377523744525
+        },
+        "source": "10-Q Q3 2026 Note 4; 8-K EX-99.1 2026-11-03"
+      },
+      {
+        "name": "Operating income 9M 2026",
+        "period": "9M 2026",
+        "unit": "value",
+        "total": 6298.0,
+        "sum": 6298.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Data Center": 104.54112416640203,
+          "Client and Gaming": 27.469037789774532,
+          "Embedded": 18.688472530962212
+        },
+        "source": "10-Q Q3 2026 Note 4"
+      },
+      {
+        "name": "Segment revenue Q3 2026",
+        "period": "Q3 2026",
+        "unit": "value",
+        "total": 13377.0,
+        "sum": 13377.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Data Center": 63.88577408985572,
+          "Client": 22.045301637138373,
+          "Gaming": 5.778575166330269,
+          "Embedded": 8.290349106675638
+        },
+        "source": "8-K EX-99.1 2026-11-03"
+      },
+      {
+        "name": "Operating income Q3 2026",
+        "period": "Q3 2026",
+        "unit": "value",
+        "total": 2832.0,
+        "sum": 2832.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Data Center": 101.76553672316385,
+          "Client and Gaming": 20.233050847457626,
+          "Embedded": 15.995762711864407
+        },
+        "source": "8-K EX-99.1 2026-11-03"
+      },
+      {
+        "name": "Revenue by billing location FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 34639.0,
+        "sum": 34639.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "United States": 32.804064782470626,
+          "China incl. Hong Kong": 22.37651202401917,
+          "Taiwan": 14.971563844221832,
+          "Singapore": 12.36756257397731,
+          "Other": 17.480296775311064
+        },
+        "source": "10-K FY2025 Note 4"
+      },
+      {
+        "name": "Non-GAAP NI bridge Q3 2026",
+        "period": "Q3 2026",
+        "unit": "value",
+        "total": 3471.0,
+        "sum": 3471.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "GAAP NI": 69.95102276001153,
+          "SBC": 15.067703831748776,
+          "Amortization": 15.384615384615385,
+          "Acquisition-related": 0.7778738115816768,
+          "Legal contingency": 0.20167098818784213,
+          "Warrant FV change": 31.60472486315183
+        },
+        "source": "8-K EX-99.1 2026-11-03"
+      },
+      {
+        "name": "Non-GAAP NI bridge FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 6831.0,
+        "sum": 6831.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "GAAP NI": 63.4606938954765,
+          "SBC": 23.978919631093543,
+          "Amortization": 32.996632996633,
+          "Acquisition-related and other": 3.3816425120772946,
+          "Loss contingency": 0.30742204655248134
+        },
+        "source": "8-K EX-99.1 2026-02-03 (Q4-25 release)"
+      },
+      {
+        "name": "Unconditional purchase commitments Q3 2026",
+        "period": "2026-09-26",
+        "unit": "value",
+        "total": 48761.0,
+        "sum": 48761.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Rest of 2026": 23.006090933327865,
+          "2027": 45.54049342712413,
+          "2028": 10.170012920161605,
+          "2029": 7.764401878550481,
+          "2030": 8.677016468078998,
+          "2031+": 4.841984372756916
+        },
+        "source": "10-Q Q3 2026 Note 11"
+      }
+    ],
+    "verdict": "PASS"
+  }
+}

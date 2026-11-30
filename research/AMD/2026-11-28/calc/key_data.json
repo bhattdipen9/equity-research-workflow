@@ -1,0 +1,25 @@
+{
+  "calc": "Key data box",
+  "result": {
+    "inputs": {
+      "price": 424.54,
+      "diluted_shares": 1661.0,
+      "debt": 9211.0,
+      "cash": 15776.0,
+      "high_52w": 658.52,
+      "low_52w": 188.22,
+      "adv_shares": 29.012328571428572,
+      "dividend_annual": null,
+      "other_claims": 0.0
+    },
+    "market_cap": 705160.9400000001,
+    "net_debt": -6565.0,
+    "enterprise_value": 698595.9400000001,
+    "net_debt_to_market_cap": -0.009309931432106832,
+    "pct_below_52w_high": 0.355311911559254,
+    "pct_above_52w_low": 1.2555520136011054,
+    "flags": [],
+    "adv_value": 12316.893971714286,
+    "adv_pct_of_shares": 0.017466784209168317
+  }
+}

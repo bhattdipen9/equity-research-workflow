@@ -1,0 +1,65 @@
+{
+  "calc": "Estimates table",
+  "result": {
+    "price": 424.54,
+    "ev": 698595.9400000001,
+    "multiples_basis": "current price and current EV for every year",
+    "years": [
+      {
+        "label": "FY2026E",
+        "revenue_ours": 52164.614100000006,
+        "ebitda_ours": 13662.321035800001,
+        "eps_ours": 8.0293102504401,
+        "pe_ours": 52.873782025888254,
+        "ev_ebitda_ours": 51.13303502160704,
+        "ev_sales_ours": 13.392142394857666,
+        "revenue_consensus": 52234.35679,
+        "ebitda_consensus": 14283.44755,
+        "eps_consensus": 8.08682,
+        "pe_consensus": 52.49776797307224,
+        "ev_ebitda_consensus": 48.90947633997508,
+        "ev_sales_consensus": 13.374261366108039,
+        "revenue_diff": -0.00133518806942301,
+        "ebitda_diff": -0.04348575594412418,
+        "eps_diff": -0.007111540699545671
+      },
+      {
+        "label": "FY2027E",
+        "revenue_ours": 89079.20251620002,
+        "ebitda_ours": 28147.86957671791,
+        "eps_ours": 15.516923117409611,
+        "pe_ours": 27.35980559984063,
+        "ev_ebitda_ours": 24.818785595689747,
+        "ev_sales_ours": 7.842413495708527,
+        "revenue_consensus": 95771.90683,
+        "ebitda_consensus": 31980.54729,
+        "eps_consensus": 17.60696,
+        "pe_consensus": 24.112055687069205,
+        "ev_ebitda_consensus": 21.844402275706024,
+        "ev_sales_consensus": 7.294372255112799,
+        "revenue_diff": -0.06988170681074435,
+        "ebitda_diff": -0.1198440313896858,
+        "eps_diff": -0.1187051531093607
+      },
+      {
+        "label": "FY2028E",
+        "revenue_ours": 111788.74936986002,
+        "ebitda_ours": 37037.656435030825,
+        "eps_ours": 20.21796857825952,
+        "pe_ours": 20.998153120908,
+        "ev_ebitda_ours": 18.861774940469953,
+        "ev_sales_ours": 6.249250876657114,
+        "revenue_consensus": 134300.37424,
+        "ebitda_consensus": 47059.70054,
+        "eps_consensus": 25.39682,
+        "pe_consensus": 16.716266052206535,
+        "ev_ebitda_consensus": 14.84488706863327,
+        "ev_sales_consensus": 5.201742317944564,
+        "revenue_diff": -0.16762146045781556,
+        "ebitda_diff": -0.21296446832360516,
+        "eps_diff": -0.20391731806346158
+      }
+    ],
+    "gaps": []
+  }
+}

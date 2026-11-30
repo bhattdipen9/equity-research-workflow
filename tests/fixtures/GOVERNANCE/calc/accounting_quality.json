@@ -1,0 +1,27 @@
+{
+  "calc": "Accounting quality",
+  "result": {
+    "years": [
+      {
+        "year": "2023",
+        "cfo_to_ni": 1.6,
+        "accruals_to_revenue": -0.008571428571428572,
+        "sbc_pct_revenue": 0.0014285714285714286
+      },
+      {
+        "year": "2024",
+        "cfo_to_ni": 1.6346153846153846,
+        "accruals_to_revenue": -0.00904109589041096,
+        "sbc_pct_revenue": 0.0015068493150684932
+      },
+      {
+        "year": "2025",
+        "cfo_to_ni": 1.6363636363636365,
+        "accruals_to_revenue": -0.009210526315789473,
+        "sbc_pct_revenue": 0.0015789473684210526
+      }
+    ],
+    "basis": "net income incl. discontinued operations (SEC facts)",
+    "flags": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "calc": "WACC",
+  "result": {
+    "re": 0.13205899393655335,
+    "rd_pre_tax": 0.05,
+    "rd_after_tax": 0.043500000000000004,
+    "weight_equity": 0.9871061575761648,
+    "weight_debt": 0.0128938424238352,
+    "wacc": 0.13091712822352206,
+    "flags": [],
+    "inputs": {
+      "rf": 0.0494,
+      "beta": 1.9680712842036507,
+      "erp": 0.042,
+      "tax_rate": 0.13,
+      "equity_value": 705161.0,
+      "debt": 9211.0,
+      "re_given": 0.13205899393655335,
+      "source": "model of record (research/AMD/2026-11-28/calc/model_export.json)"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "calc": "Company report",
+  "result": {
+    "pdf": "Advanced Micro Devices (AMD) - Company Report 2026-11-28.pdf",
+    "pdf_sha256": "3bd1b384ed9d46e9b4c0170f23a87b4710ced70129dd9f23c2685e177296c0b5",
+    "pages": 18,
+    "rating": "NR",
+    "price_target": null,
+    "exhibits": 32,
+    "file_refs": 46,
+    "evidence_cited": 116,
+    "publisher": {
+      "house": "Independent Equity Research",
+      "analyst": "Dipen Bhatt"
+    },
+    "publisher_sha256": "55735a3337fa5e0b70fc99be360a375290c1b44ad05af12aab61ad3206e9a233",
+    "inputs": {
+      "REPORT.md": "b128aafe35a572f01b312cc956286b1395aa63de183a9a3262eb8cf6346bd4b8",
+      "company_report.json": "b7f46da9db5b4763de13a26151b16ac63eff61a9241c84d8380b79d0441180d6",
+      "04_evidence_log.csv": "340e496fc58f453d3c33053bc92eafad0a3d272f096a14769ed31a4939f2b7b1",
+      "01_data/price_1y.csv": "c1408dff08800856002392cc942760f842e6dec20b88fd110630270b79efab11",
+      "01_data/snapshot_AMD.json": "ca86722bfb5617b9dbda1de5ab66f9047c54353e5f2ce9a3456b10ba8afb8d3a",
+      "calc/key_data.json": "ac5077f6ddcff1b62903a6ce4434e32c43fea2b7df9892cc8eb17924ed53a5e7",
+      "calc/estimates.json": "8731b513e925a2556e2aa6331b57fad92f69251346f9cd764ba68fb7fdfd8bf8",
+      "calc/scenarios.json": "9fe9d68970cc30604d98102232be1bfa6f482013df2f61e711977198f80677b9",
+      "calc/advice_target.json": "8153b5b693c41129425d251c5adac1b21b283d97833be07399df45d13414dc4e",
+      "calc/model_export.json": "ee47987e546a9841cce06b4c246205e15a4835e99a58cd77ed68a6f1b1f8d4a0",
+      "charts/segment_mix.png": "f1da3d80da83496e323167504455ef75b7e3d6d13f2d35adcc598a08643a077e",
+      "charts/factor_gw.png": "d1623f3f790de327bf2b56a8d39c90bab449571e0f4a45cc4602fb42cfcb871d",
+      "charts/factor_dc.png": "e082ec90fffe93db8746b07fd8662f360a4e179379cbcdd4a575a7e0ee13c93f",
+      "charts/factor_lean.png": "41d8268dd941f23ff241270b42e0f521a54c66f96fa26060152546582e1ea398",
+      "charts/market_share.png": "3485ec50de990bbf837a84e3556dba62ce6ef95b63af3e212c96b6e18280de52",
+      "charts/revenue_margin.png": "800c5f6b92eafc139d01ae90baf4ebd341f52ebba3f109bb317cdb4e4890ed51",
+      "charts/price_vs_benchmark.png": "33515c380b770019c010a970c244f4909b9b77575fb1ec2ea2540736e11d7ce3",
+      "charts/valuation_history.png": "8807e3f1fe31b583ecf11d3a53923bc6289677880f3e2b5ff0f9e7dd893b7fad",
+      "charts/scenarios.png": "4844712cb1162be489cf4ce2d34a9a16cfeab9fc0325e1a27bbdaa6e99053270",
+      "charts/guidance_track.png": "dd30a1b118e38abbc53c4973ae20c187f14e71b4cb98ff6962444571f3949b7d"
+    },
+    "untraced_numbers": [],
+    "built_utc": "2026-11-30T03:32:09Z"
+  }
+}

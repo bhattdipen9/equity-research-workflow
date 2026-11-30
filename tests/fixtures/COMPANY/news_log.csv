@@ -1,0 +1,6 @@
+id,date_published,outlet,tier,topic,headline,url,independence_group,finding
+E22,2026-09-10,Reuters,3,deals,GBM sells parts unit,https://example.com/r1,G-n1,sale agreed
+E23,2026-08-02,Trade weekly,4,customers_contracts,Fleet contract,https://example.com/t1,G-n2,contract
+E24,2026-07-15,SEC 8-K,1,management,New CFO,https://example.com/8k,G-n3,appointment
+E25,2026-10-20,AP,3,operations,EM plant opens,https://example.com/ap,G-n4,capacity
+E26,2026-06-30,Regulator,1,legal_regulatory,Inquiry closed,https://example.com/reg,G-n5,closed

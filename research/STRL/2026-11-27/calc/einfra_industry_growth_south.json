@@ -1,0 +1,36 @@
+{
+  "calc": "Industry growth vs economy",
+  "result": {
+    "periods": 6,
+    "industry_cagr": 0.34570516619452407,
+    "gdp_cagr": 0.061764322256772086,
+    "relative_cagr": 0.283940843937752,
+    "elasticity_beta": -0.9834652898987423,
+    "correlation": -0.08906709890114343,
+    "volatility_ratio": 11.041847124607724,
+    "years_industry_down_gdp_up": 1,
+    "industry_growth": [
+      -0.006555944055944063,
+      -0.10184777826660796,
+      0.15576781778104332,
+      0.7961432506887052,
+      1.028669183577159,
+      0.5804594358825239
+    ],
+    "gdp_growth": [
+      -0.007646292369232199,
+      0.1109022613550672,
+      0.097442761361902,
+      0.06777424107076557,
+      0.05588698954635274,
+      0.050382949982864744
+    ],
+    "thresholds": {
+      "growth_margin": 0.02,
+      "cyclical_beta": 1.5,
+      "defensive_beta": 0.5
+    },
+    "indicative_class": "GROWTH (above-trend, little cycle sensitivity)",
+    "flag": "SHORT SERIES \u2014 fewer than 8 growth years rarely spans a full cycle; label as indicative."
+  }
+}

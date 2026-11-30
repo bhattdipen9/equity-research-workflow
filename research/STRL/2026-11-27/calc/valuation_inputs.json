@@ -1,0 +1,64 @@
+{
+ "price": 272.25,
+ "price_date": "2026-11-27",
+ "cons_fy27_adj_eps": 27.90257,
+ "ttm_gaap_eps_provider": 17.83,
+ "current_multiple_fy27": 9.75716573777971,
+ "conversion_ratio_fwd_adj_to_ttm_gaap": 2.0102716138328534,
+ "ttm_eps_lagged_series": 13.879999999999999,
+ "conversion_ratio_alt_provider_ttm": 1.5649226023555807,
+ "hist_2019_23_mean_as_fwd_adj_alt": 8.239774242815477,
+ "time_passage_sensitivity_fy28_at_current_multiple": 289.769032772038,
+ "hist_2019_23_ttm_mean": 12.89460895088928,
+ "hist_2019_23_ttm_min": 6.241379441886112,
+ "hist_2019_23_ttm_max": 23.781609809261628,
+ "hist_2019_23_mean_as_fwd_adj": 6.414361553016198,
+ "hist_2024_26_ttm_mean_as_fwd_adj": 16.633945579035224,
+ "peer_fwd_pe": {
+  "n": 8,
+  "q1": 11.88267175,
+  "median": 16.117606,
+  "q3": 19.254072999999998,
+  "min": 8.729901,
+  "max": 26.634407
+ },
+ "peer_list": [
+  "EME",
+  "FIX",
+  "IESC",
+  "MYRG",
+  "PRIM",
+  "DY",
+  "PWR",
+  "GVA",
+  "ROAD"
+ ],
+ "multiples_chosen": {
+  "Downside": 6.414361553016198,
+  "Base": 9.75716573777971,
+  "Upside": 11.88267175
+ },
+ "multiples_rationale": {
+  "Downside": "STRL's own 2019-2023 (pre-data-center) trailing GAAP P/E mean, converted to forward-adjusted with the consensus/trailing ratio",
+  "Base": "Today's multiple on FY2027 consensus held flat (ADViCE default, N = 0)",
+  "Upside": "Peers-only lower quartile of provider forward P/E: no durable moat and higher beta argue against the peer median"
+ },
+ "eps": {
+  "worst": 19.834350538611716,
+  "base": 26.382050538611715,
+  "best": 29.806350538611714
+ },
+ "downside_multiple_sensitivity": {
+  "6.41x 2019-23 mean (lag-consistent conversion)": 127.22469552391712,
+  "8.24x 2019-23 mean (provider-TTM conversion)": 163.4305706910261,
+  "peer minimum fwd P/E": 173.15191660137697,
+  "today's multiple": 193.52704550645475
+ },
+ "downside_multiple_sensitivity_vs_price": {
+  "6.41x 2019-23 mean (lag-consistent conversion)": -0.5326916601509013,
+  "8.24x 2019-23 mean (provider-TTM conversion)": -0.3997040562313091,
+  "peer minimum fwd P/E": -0.36399663323644826,
+  "today's multiple": -0.289156857643876
+ },
+ "upside_at_peer_median": 480.40701427923136
+}

@@ -1,0 +1,12 @@
+{
+ "basis": "NTM = sum of S&P Capital IQ quarterly consensus Q4-26..Q3-27 (normalized EPS; revenue)",
+ "ntm_eps": 15.083590000000001,
+ "ntm_revenue_m": 84255.44503999999,
+ "q4_guided_nongaap_op_margin": 0.3294,
+ "incremental_margin_q3_vs_q2": 0.4503,
+ "incr_note": "Q3-26 vs Q2-26 non-GAAP operating income (3,923-3,094)/(13,377-11,536) revenue, from the Q3-26 release",
+ "previous": {
+  "ntm_eps": 16.136,
+  "ntm_revenue_m": 88885.7
+ }
+}

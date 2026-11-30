@@ -1,0 +1,24 @@
+{
+ "all 320M warrant shares vest": {
+  "new_shares_m": 320.0,
+  "pct_of_base": 19.18,
+  "eps_after": 13.539,
+  "eps_change_pct": -16.1,
+  "pretax_equivalent_m": 4979.7
+ },
+ "first GW tranche each (1/6 of 320M, assumes equal tranches - OUR_ESTIMATE)": {
+  "new_shares_m": 53.3,
+  "pct_of_base": 3.2,
+  "eps_after": 15.636,
+  "eps_change_pct": -3.1,
+  "pretax_equivalent_m": 958.5
+ },
+ "World Labs stock at $424.54 (~$8.2bn)": {
+  "new_shares_m": 19.3,
+  "pct_of_base": 1.16,
+  "eps_after": 15.951,
+  "eps_change_pct": -1.14,
+  "pretax_equivalent_m": 354.1
+ },
+ "note": "Equivalent pre-tax = EPS change x 1,668M shares / (1 - 13% non-GAAP tax); compare with Magic Number $3,093.7M (calc/materiality.json). Q4-26 share guide 1,668M already includes potential World Labs/Taalas shares [E147]."
+}

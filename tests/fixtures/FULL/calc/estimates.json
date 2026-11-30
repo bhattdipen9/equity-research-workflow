@@ -1,0 +1,49 @@
+{
+  "calc": "Estimates table",
+  "result": {
+    "price": 63.5,
+    "ev": 6650.0,
+    "multiples_basis": "current price and current EV for every year",
+    "years": [
+      {
+        "label": "FY2026E",
+        "revenue_ours": 40000,
+        "ebitda_ours": 3000,
+        "eps_ours": 6.8,
+        "pe_ours": 9.338235294117647,
+        "ev_ebitda_ours": 2.216666666666667,
+        "ev_sales_ours": 0.16625,
+        "revenue_consensus": 39000,
+        "ebitda_consensus": 2900,
+        "eps_consensus": 5.9,
+        "pe_consensus": 10.762711864406779,
+        "ev_ebitda_consensus": 2.293103448275862,
+        "ev_sales_consensus": 0.17051282051282052,
+        "revenue_diff": 0.02564102564102555,
+        "ebitda_diff": 0.034482758620689724,
+        "eps_diff": 0.15254237288135575
+      },
+      {
+        "label": "FY2027E",
+        "revenue_ours": 42000,
+        "ebitda_ours": 3300,
+        "eps_ours": 7.3,
+        "pe_ours": 8.698630136986301,
+        "ev_ebitda_ours": 2.015151515151515,
+        "ev_sales_ours": 0.15833333333333333,
+        "revenue_consensus": 40500,
+        "ebitda_consensus": null,
+        "eps_consensus": 6.4,
+        "pe_consensus": 9.921875,
+        "ev_ebitda_consensus": null,
+        "ev_sales_consensus": 0.16419753086419753,
+        "revenue_diff": 0.03703703703703698,
+        "ebitda_diff": null,
+        "eps_diff": 0.140625
+      }
+    ],
+    "gaps": [
+      "FY2027E consensus ebitda"
+    ]
+  }
+}

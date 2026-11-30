@@ -1,0 +1,32 @@
+{
+ "definition": "NTM = sum of four quarters of Capital IQ quarterly consensus normalized EPS; ours phased by consensus quarterly shares",
+ "cons_quarters": {
+  "FQ1 2026": 1.37,
+  "FQ2 2026": 1.66,
+  "FQ3 2026": 2.09,
+  "FQ4 2026": 2.93078,
+  "FQ1 2027": 3.30209,
+  "FQ2 2027": 4.00102,
+  "FQ3 2027": 4.8497,
+  "FQ4 2027": 5.64287,
+  "FQ1 2028": 5.62733,
+  "FQ2 2028": 5.99667,
+  "FQ3 2028": 6.68786,
+  "FQ4 2028": 7.38933
+ },
+ "cons_ntm_y1": 15.08359,
+ "cons_ntm_y2": 23.954729999999998,
+ "ours_q4_26": 2.9093102504400994,
+ "ours_ntm_y1": 13.505939231770775,
+ "ours_ntm_y2": 21.113963159741246,
+ "ours_fy27": 15.516923117409611,
+ "ours_fy28": 22.728251765482025,
+ "cons_fy27": 17.60696,
+ "cons_fy28": 25.39682,
+ "current_ntm_multiple": 28.145819397106393,
+ "capiq_ntm_pe_now": 28.1458,
+ "cons_ntm_growth_one_year": 0.5881318704631986,
+ "ours_vs_cons_y2": -0.11858897346197395,
+ "ours_vs_cons_y1": -0.10459385121375109,
+ "previous_basis_note": "v3 used Q4-26 + 3/4 FY2027 = $16.14 for consensus NTM, 7% above the quarterly sum"
+}

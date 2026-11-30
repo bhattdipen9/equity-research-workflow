@@ -1,0 +1,328 @@
+{
+ "calc": "FY2028-30 Data Center build",
+ "inputs": {
+  "fy27_base": {
+   "gw": 2.42,
+   "rev_per_gw_m": 14210.0,
+   "server_m": 39000.0,
+   "ai_net_m": 33468.6,
+   "dc_m": 72468.6
+  },
+  "contra_per_gw_m": 380.0,
+  "first_tranches_gw": 3.25,
+  "pace_gw_per_yr": {
+   "openai": 1.3333333333333333,
+   "meta": 1.5,
+   "anthropic_2nd_gw": 1.0,
+   "humain": 0.25
+  },
+  "probabilities": {
+   "base": {
+    "openai": 0.6,
+    "meta": 0.75,
+    "anthropic_2nd_gw": 0.5,
+    "humain": 0.75
+   },
+   "worst": {
+    "openai": 0.3,
+    "meta": 0.5,
+    "anthropic_2nd_gw": 0.0,
+    "humain": 0.5
+   },
+   "best": {
+    "openai": 1.0,
+    "meta": 1.0,
+    "anthropic_2nd_gw": 1.0,
+    "humain": 1.0
+   }
+  },
+  "rev_per_gw_growth": {
+   "worst": 0.0,
+   "base": 0.1,
+   "best": 0.2
+  },
+  "share_rule": {
+   "worst": "hold",
+   "base": "hold",
+   "best": "plus1pt"
+  },
+  "market_revised_bn": {
+   "2027": 627,
+   "2028": 758,
+   "2029": 796,
+   "2030": 923
+  },
+  "market_prior_bn": {
+   "2027": 770,
+   "2028": 1054,
+   "2030": 1531,
+   "2029": 1270.3
+  },
+  "server_share": 0.462,
+  "server_market_2030_bn": {
+   "worst": 137.0,
+   "base": 153.5,
+   "best": 223.0
+  }
+ },
+ "cases": {
+  "base": {
+   "gw": {
+    "2027": 2.42,
+    "2028": 3.44,
+    "2029": 3.28,
+    "2030": 3.45
+   },
+   "gw_2028_parts": {
+    "first_tranche_carryover": 0.83,
+    "openai": 0.8,
+    "meta": 1.125,
+    "anthropic_2nd_gw": 0.5,
+    "humain": 0.188
+   },
+   "gw_contracted_pace_probability_weighted": {
+    "2029": 2.11,
+    "2030": 2.11
+   },
+   "gw_contracted_pace_unweighted": 3.08,
+   "rev_per_gw_gross_m": {
+    "2027": 14210.0,
+    "2028": 15631.0,
+    "2029": 17194.0,
+    "2030": 18914.0
+   },
+   "ai_net_m": {
+    "2027": 33469.0,
+    "2028": 52502.0,
+    "2029": 55134.0,
+    "2030": 63930.0
+   },
+   "ai_growth": {
+    "2028": 0.5687,
+    "2029": 0.0501,
+    "2030": 0.1595
+   },
+   "accelerator_market_bn": {
+    "2027": 627,
+    "2028": 758,
+    "2029": 796,
+    "2030": 923
+   },
+   "ai_share_of_market": {
+    "2027": 0.0534,
+    "2028": 0.0693,
+    "2029": 0.0693,
+    "2030": 0.0693
+   },
+   "server_m": {
+    "2027": 39000.0,
+    "2028": 47602.0,
+    "2029": 58102.0,
+    "2030": 70917.0
+   },
+   "server_growth": 0.2206,
+   "server_2030_check": {
+    "share": 0.462,
+    "market_bn": 153.5
+   },
+   "dc_m": {
+    "2027": 72469.0,
+    "2028": 100104.0,
+    "2029": 113235.0,
+    "2030": 134847.0
+   },
+   "dc_growth": {
+    "2028": 0.3813,
+    "2029": 0.1312,
+    "2030": 0.1909
+   },
+   "dc_cagr_2027_30": 0.23
+  },
+  "worst": {
+   "gw": {
+    "2027": 1.4,
+    "2028": 3.12,
+    "2029": 3.28,
+    "2030": 3.81
+   },
+   "gw_2028_parts": {
+    "first_tranche_carryover": 1.85,
+    "openai": 0.4,
+    "meta": 0.75,
+    "anthropic_2nd_gw": 0.0,
+    "humain": 0.125
+   },
+   "gw_contracted_pace_probability_weighted": {
+    "2029": 1.27,
+    "2030": 1.27
+   },
+   "gw_contracted_pace_unweighted": 3.08,
+   "rev_per_gw_gross_m": {
+    "2027": 11000.0,
+    "2028": 11000.0,
+    "2029": 11000.0,
+    "2030": 11000.0
+   },
+   "ai_net_m": {
+    "2027": 14868.0,
+    "2028": 33188.0,
+    "2029": 34851.0,
+    "2030": 40412.0
+   },
+   "ai_growth": {
+    "2028": 1.2321,
+    "2029": 0.0501,
+    "2030": 0.1595
+   },
+   "accelerator_market_bn": {
+    "2027": 627,
+    "2028": 758,
+    "2029": 796,
+    "2030": 923
+   },
+   "ai_share_of_market": {
+    "2027": 0.0237,
+    "2028": 0.0438,
+    "2029": 0.0438,
+    "2030": 0.0438
+   },
+   "server_m": {
+    "2027": 33150.0,
+    "2028": 41125.0,
+    "2029": 51020.0,
+    "2030": 63294.0
+   },
+   "server_growth": 0.2406,
+   "server_2030_check": {
+    "share": 0.462,
+    "market_bn": 137.0
+   },
+   "dc_m": {
+    "2027": 48018.0,
+    "2028": 74313.0,
+    "2029": 85871.0,
+    "2030": 103706.0
+   },
+   "dc_growth": {
+    "2028": 0.5476,
+    "2029": 0.1555,
+    "2030": 0.2077
+   },
+   "dc_cagr_2027_30": 0.2926
+  },
+  "best": {
+   "gw": {
+    "2027": 3.2,
+    "2028": 4.13,
+    "2029": 4.65,
+    "2030": 5.17
+   },
+   "gw_2028_parts": {
+    "first_tranche_carryover": 0.05,
+    "openai": 1.333,
+    "meta": 1.5,
+    "anthropic_2nd_gw": 1.0,
+    "humain": 0.25
+   },
+   "gw_contracted_pace_probability_weighted": {
+    "2029": 3.08,
+    "2030": 3.08
+   },
+   "gw_contracted_pace_unweighted": 3.08,
+   "rev_per_gw_gross_m": {
+    "2027": 17500.0,
+    "2028": 21000.0,
+    "2029": 25200.0,
+    "2030": 30240.0
+   },
+   "ai_net_m": {
+    "2027": 54784.0,
+    "2028": 85229.0,
+    "2029": 115423.0,
+    "2030": 154421.0
+   },
+   "ai_growth": {
+    "2028": 0.5557,
+    "2029": 0.3543,
+    "2030": 0.3379
+   },
+   "accelerator_market_bn": {
+    "2027": 770,
+    "2028": 1054,
+    "2030": 1531,
+    "2029": 1270.3
+   },
+   "ai_share_of_market": {
+    "2027": 0.0711,
+    "2028": 0.0809,
+    "2029": 0.0909,
+    "2030": 0.1009
+   },
+   "server_m": {
+    "2027": 42900.0,
+    "2028": 57450.0,
+    "2029": 76934.0,
+    "2030": 103026.0
+   },
+   "server_growth": 0.3392,
+   "server_2030_check": {
+    "share": 0.462,
+    "market_bn": 223.0
+   },
+   "dc_m": {
+    "2027": 97684.0,
+    "2028": 142679.0,
+    "2029": 192357.0,
+    "2030": 257447.0
+   },
+   "dc_growth": {
+    "2028": 0.4606,
+    "2029": 0.3482,
+    "2030": 0.3384
+   },
+   "dc_cagr_2027_30": 0.3813
+  }
+ },
+ "consensus_implied_dc_m": {
+  "2027": 79161.0,
+  "2028": 116720.0,
+  "2029": 160192.0,
+  "2030": 212153.0
+ },
+ "consensus_implied_dc_growth": {
+  "2028": 0.4745,
+  "2029": 0.3724,
+  "2030": 0.3244
+ },
+ "consensus_n": {
+  "2028": "39/39",
+  "2029": "9/9",
+  "2030": "9/9"
+ },
+ "base_vs_consensus_implied_pct": {
+  "2028": -0.1424,
+  "2029": -0.2931,
+  "2030": -0.3644
+ },
+ "consensus_implied_ai_2028_m": 69118.0,
+ "consensus_implied_gw_2028_at_base_rev_per_gw": 4.53,
+ "current_model_dc_growth": {
+  "2028": 0.3,
+  "2029": 0.2,
+  "2030": 0.12
+ },
+ "base_rate_note": "Episodes: NVIDIA DC FY2024-27 +217/+142/+68/~+107% (E1201-); Cisco, Qualcomm, early NVIDIA show a down year when customer capex turned; Base Rate Book: >$50bn sales, 5-yr real CAGR >=20% in 0.9% of cases.",
+ "base_rate_episodes_available": [
+  "NVDA_DC_early",
+  "NVDA_DC_AI",
+  "NVDA_Gaming_crypto",
+  "CSCO",
+  "INTC",
+  "QCOM_CDMA",
+  "SMCI",
+  "MU",
+  "ANET",
+  "AVGO_AI",
+  "AVGO_total"
+ ]
+}

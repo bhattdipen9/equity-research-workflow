@@ -1,0 +1,87 @@
+{
+  "calc": "Accounting quality",
+  "result": {
+    "years": [
+      {
+        "year": "2016",
+        "cfo_to_ni": null,
+        "accruals_to_revenue": -0.13405880990970132,
+        "sbc_pct_revenue": 0.019912016670525584
+      },
+      {
+        "year": "2017",
+        "cfo_to_ni": null,
+        "accruals_to_revenue": -0.008566533409480296,
+        "sbc_pct_revenue": 0.01846563868265753
+      },
+      {
+        "year": "2018",
+        "cfo_to_ni": 0.10089020771513353,
+        "accruals_to_revenue": 0.0467953667953668,
+        "sbc_pct_revenue": 0.021158301158301158
+      },
+      {
+        "year": "2019",
+        "cfo_to_ni": 1.4457478005865103,
+        "accruals_to_revenue": -0.022582082900014858,
+        "sbc_pct_revenue": 0.029267567969098202
+      },
+      {
+        "year": "2020",
+        "cfo_to_ni": 0.43012048192771085,
+        "accruals_to_revenue": 0.1453446686469323,
+        "sbc_pct_revenue": 0.028065143910683193
+      },
+      {
+        "year": "2021",
+        "cfo_to_ni": 1.1135357368753953,
+        "accruals_to_revenue": -0.02184495557989534,
+        "sbc_pct_revenue": 0.023061944748691738,
+        "adj_eps": 2.79,
+        "gaap_eps": 2.57,
+        "adj_to_gaap_gap": 0.08560311284046707
+      },
+      {
+        "year": "2022",
+        "cfo_to_ni": 2.7007575757575757,
+        "accruals_to_revenue": -0.09512308800474556,
+        "sbc_pct_revenue": 0.045803143934579044,
+        "adj_eps": 3.5,
+        "gaap_eps": 0.84,
+        "adj_to_gaap_gap": 3.166666666666667
+      },
+      {
+        "year": "2023",
+        "cfo_to_ni": 1.9519906323185012,
+        "accruals_to_revenue": -0.03584656084656085,
+        "sbc_pct_revenue": 0.06102292768959436,
+        "adj_eps": 2.65,
+        "gaap_eps": 0.53,
+        "adj_to_gaap_gap": 4.0
+      },
+      {
+        "year": "2024",
+        "cfo_to_ni": 1.8531383302864106,
+        "accruals_to_revenue": -0.05429513282916424,
+        "sbc_pct_revenue": 0.05456660849331006,
+        "adj_eps": 3.31,
+        "gaap_eps": 1.0,
+        "adj_to_gaap_gap": 2.31
+      },
+      {
+        "year": "2025",
+        "cfo_to_ni": 1.7783160322952711,
+        "accruals_to_revenue": -0.0974046594878605,
+        "sbc_pct_revenue": 0.04728773925344265,
+        "adj_eps": 4.17,
+        "gaap_eps": 2.65,
+        "adj_to_gaap_gap": 0.5735849056603775
+      }
+    ],
+    "basis": "net income incl. discontinued operations (SEC facts)",
+    "flags": [
+      "HIGH SBC \u2014 above 5% of revenue; treat as a real cost.",
+      "LARGE NON-GAAP GAP \u2014 adjusted EPS 57% above GAAP in the latest year."
+    ]
+  }
+}

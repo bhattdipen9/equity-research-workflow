@@ -1,0 +1,69 @@
+{
+  "calc": "Model check",
+  "result": {
+    "model": {
+      "xlsx": "/Users/dipen/Documents/Financial Modeling Workflow/AMD Model.xlsx",
+      "map": "/Users/dipen/Documents/Financial Modeling Workflow/AMD Model.map.json",
+      "sha256": "71e38e87e5f9a2c4bc105227c25ab1fb6ee09d51beb86f66766cbcba30314135",
+      "modified": "2026-11-29T19:15:51",
+      "company": "Advanced Micro Devices, Inc.",
+      "exported": "2026-11-30T01:15:53+00:00"
+    },
+    "eps_basis": "adjusted",
+    "tolerance": 0.005,
+    "gates": [
+      {
+        "gate": "G1 integrity",
+        "status": "PASS",
+        "detail": "master check 'ALL CHECKS OK'; balance-sheet check max 0"
+      },
+      {
+        "gate": "G2 base case",
+        "status": "PASS",
+        "detail": "live DCF/share 202.0323590986081; Base snapshot 202.0324 (they differ if the scenario switch is not Base or snapshots are stale)"
+      },
+      {
+        "gate": "G3 history ties",
+        "status": "PASS",
+        "detail": "9 values compared (facts_AMD_annual.csv; net income = continuing + discontinued)"
+      },
+      {
+        "gate": "G4 anchor test",
+        "status": "WAIVED",
+        "detail": "FY2026 adjusted EPS 8.029; no guidance: AMD gives quarterly revenue and non-GAAP gross-margin guidance only, no annual EPS guidance; FY2026 = 9M actuals + Q4 guide midpoint"
+      },
+      {
+        "gate": "G5 market inputs",
+        "status": "PASS",
+        "detail": "price model 424.54 vs snapshot 424.5400085449219; diluted shares model 1661 vs key data 1661.0"
+      },
+      {
+        "gate": "G6 critical drivers",
+        "status": "PASS",
+        "detail": "8 driver values compared"
+      },
+      {
+        "gate": "G7 input freshness",
+        "status": "PASS",
+        "detail": "as of 2026-11-28: price 2026-11-27 (1d); valuation_date 2026-11-27 (1d); rf 2026-11-27 (1d); comps_prices 2026-11-27 (1d); beta_sample_end 2026-11-20 (8d); erp 2026-10-01 (58d)"
+      },
+      {
+        "gate": "G8 scenario alignment",
+        "status": "PASS",
+        "detail": "Downside=worst FY2028 eps: research 10.430668578259521 vs model 10.430668578259521 (case GAAP EPS + base adjustment/share); Base=base FY2028 eps: research 20.21796857825952 vs model 20.21796857825952 (model adjusted EPS); Upside=best FY2028 eps: research 28.63416857825952 vs model 28.63416857825952 (case GAAP EPS + base adjustment/share)"
+      },
+      {
+        "gate": "G9 deliverables",
+        "status": "PASS",
+        "detail": "PDF newer than model; sensitivity 15 drivers, 3 selected = scenario drivers; archived in 06_model/"
+      },
+      {
+        "gate": "G10 shared inputs",
+        "status": "PASS",
+        "detail": "model Re 13.2059% = 4.94% + 1.968 x 4.20%; research WACC 13.0917% on Re 13.2059%; Reverse DCF (priced-in growth): 2 file(s), central at WACC; peers model ['AVGO', 'INTC', 'MRVL', 'NVDA', 'QCOM'] vs research ['AVGO', 'INTC', 'MRVL', 'NVDA', 'QCOM']"
+      }
+    ],
+    "verdict": "PASS",
+    "scenarios_sha256": "0d601da3704754c7a9c05310ee1eb3a63fcd7fdb9685c2fb5d9591967c060c29"
+  }
+}

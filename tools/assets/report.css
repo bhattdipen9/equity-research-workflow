@@ -1,0 +1,58 @@
+/* House style for the exported research report (PDF via headless Chrome).
+   Ink and rule colors follow the dataviz reference palette used by tools/charts.py. */
+:root {
+  --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --rule: #c3c2b7; --hair: #e1e0d9; --wash: #f0efec; --accent: #2a78d6;
+}
+@page { size: Letter; margin: 0.7in 0.7in 0.75in 0.7in; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 9.5pt; line-height: 1.42; color: var(--ink); background: #ffffff;
+  max-width: none; margin: 0; padding: 0;
+}
+h1, h2, h3, h4 { color: var(--ink); line-height: 1.2; break-after: avoid; page-break-after: avoid; }
+/* H1 #1 is the report headline. Later H1s are part labels (Front page / Body / Back matter);
+   Body and Back matter (H1 #3 onward) start new pages, Front page follows the headline. */
+h1 { font-size: 17pt; font-weight: 650; margin: 0 0 8pt; }
+h1 ~ h1 { font-size: 11pt; font-weight: 600; color: var(--muted); text-transform: uppercase;
+          letter-spacing: 0.06em; margin: 14pt 0 4pt; }
+h1:nth-of-type(n+3) { break-before: page; page-break-before: always; margin-top: 0; }
+h2 { font-size: 12.5pt; font-weight: 650; margin: 16pt 0 6pt; padding-bottom: 3pt;
+     border-bottom: 1px solid var(--rule); }
+h3 { font-size: 10.5pt; font-weight: 650; margin: 12pt 0 4pt; }
+h4 { font-size: 9.5pt; font-weight: 650; margin: 10pt 0 3pt; color: var(--ink-2); }
+p { margin: 0 0 6pt; }
+ul, ol { margin: 0 0 6pt; padding-left: 16pt; }
+li { margin: 0 0 2pt; }
+a { color: var(--accent); text-decoration: none; }
+hr { border: 0; border-top: 1px solid var(--hair); margin: 10pt 0; }
+strong { font-weight: 650; }
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 8.5pt; }
+
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 10pt; font-size: 8.3pt;
+        font-variant-numeric: tabular-nums; break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+th { text-align: left; font-weight: 650; background: var(--wash); color: var(--ink);
+     border-bottom: 1px solid var(--rule); padding: 3pt 5pt; vertical-align: bottom; }
+td { border-bottom: 1px solid var(--hair); padding: 2.5pt 5pt; vertical-align: top; }
+/* Alignment is set per column by export_report.py: numeric columns right, text columns left. */
+
+img { max-width: 100%; height: auto; display: block; margin: 6pt 0 2pt; }
+figure { margin: 6pt 0 10pt; break-inside: avoid; page-break-inside: avoid; }
+figcaption { font-size: 8pt; color: var(--ink-2); margin-top: 2pt; }
+/* The metadata block under the headline. */
+h1:first-of-type + p { font-size: 8.5pt; color: var(--ink-2); border-top: 1px solid var(--rule);
+                        border-bottom: 1px solid var(--rule); padding: 5pt 0; margin-bottom: 10pt; }
+
+/* Source footnotes (export_report.py turns evidence ids and workings files into numbered notes) */
+a.footnote-ref { text-decoration: none; color: #2a78d6; }
+a.footnote-ref sup { font-size: 0.62em; line-height: 0; }
+section.footnotes { font-size: 7pt; line-height: 1.35; color: #52514e; break-before: page; }
+section.footnotes::before { content: "Notes and sources"; display: block; font-size: 11pt; font-weight: 600;
+  color: #0b0b0b; margin: 0 0 6pt 0; }
+section.footnotes hr { display: none; }
+section.footnotes ol { padding-left: 2.2em; margin: 0; }
+section.footnotes li { margin: 0 0 1.5pt 0; overflow-wrap: anywhere; }
+section.footnotes a.footnote-back { display: none; }

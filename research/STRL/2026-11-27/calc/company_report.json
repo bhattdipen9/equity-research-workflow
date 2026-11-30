@@ -1,0 +1,40 @@
+{
+  "calc": "Company report",
+  "result": {
+    "pdf": "Sterling Infrastructure (STRL) - Company Report 2026-11-28.pdf",
+    "pdf_sha256": "d48ae7c30e34a0af0442ae135947f2f7ea148223761f22ed34add71bde4f23a4",
+    "pages": 20,
+    "rating": "NR",
+    "price_target": null,
+    "exhibits": 28,
+    "file_refs": 42,
+    "evidence_cited": 102,
+    "publisher": {
+      "house": "Independent Equity Research",
+      "analyst": "Dipen Bhatt"
+    },
+    "publisher_sha256": "55735a3337fa5e0b70fc99be360a375290c1b44ad05af12aab61ad3206e9a233",
+    "inputs": {
+      "REPORT.md": "4e16b7a975566d03dd48fb1f1e20ad92257082c3d202f09b8d58bcac1627e3ca",
+      "company_report.json": "53a74d589c7b13184c59fc83a9e69ce13e4455280c36bba41f73c08d8573abf4",
+      "04_evidence_log.csv": "3bc8bed615b18a20e582d0089b88400533e5d46e25688a6e54520c842c4a099e",
+      "01_data/price_1y.csv": "c771c7d73f0b79c23a3204baf80de36b56ee59fdbb307bc25f57053c9ee93189",
+      "01_data/snapshot_STRL.json": "b0c612344c3d8abb3b91cf7c3bdc17cdfc48d33bd3d4d70ac380995890b37917",
+      "calc/key_data.json": "ed230af2c8d7836f2b7c1e276de12628d65a7d73a2c5de500e8931fca8a813c5",
+      "calc/estimates.json": "2c5aae28f7761c4b631da14711abde654dc827ab3c5c2ab75890b27cf630d67b",
+      "calc/scenarios.json": "d4e23a07d78003fa60064ce316116365879b5cc3d9bd5ba2906203492af025d2",
+      "calc/advice_target.json": "c62c1c2a8ce0d1b0141981e88209d8d7a7d30d6fc7ef9f1ee7ab6e47117cd337",
+      "calc/model_export.json": "799709a19703e56ec57bf7fbb3407ec46c847c599310bd5d7388d4ac7f976302",
+      "calc/peer_multiples.json": "62ae3d7d88409d17c3ef0d604b74a68a0c0e3205c64dc07585dbd84e5a0f6dce",
+      "charts/segment_mix.png": "43dcf613d39282d863314ebab2f679f659bffe14101ba81acced207f841731c1",
+      "charts/factor_einfra.png": "ab4382b1215e9c0bd297a34a9434ad0a4803b8e86a7241763a9f77d04ede73b2",
+      "charts/market_share.png": "5f8f70788470d253ce36f461f6fcc478067035c1cf2f9c4b9bef5c827297b202",
+      "charts/revenue_margin.png": "702be8b6af2b1183e9e8d1ad8779dbab89c88ba68ebd449f71a190ffe092236b",
+      "charts/price_vs_benchmark.png": "32ffc4e7cbf0f255675f87e0c9e69527ed6dde448b673e862ac76131f2cb3c82",
+      "charts/valuation_history.png": "b95a2603614e2825820481ea402c0dcfc0ffd85f666502b4bfc972eba9cfaffb",
+      "charts/scenarios.png": "15ddb919f3351561b1e90784d6168fc7b71dff5acd4da3c054d96d4db35f7562"
+    },
+    "untraced_numbers": [],
+    "built_utc": "2026-11-29T23:59:49Z"
+  }
+}

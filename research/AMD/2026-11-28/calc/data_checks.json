@@ -1,0 +1,11 @@
+{
+ "price": 424.5400085449219,
+ "diluted_shares_m": 1661,
+ "mcap_calc": 705161.0,
+ "mcap_provider": 702641.5,
+ "mcap_diff_pct": 0.36,
+ "cash_sti_m": 15776,
+ "debt_m": 7079,
+ "net_cash_ex_leases_m": 8697,
+ "source": "Q3-26 release balance sheet; snapshot"
+}

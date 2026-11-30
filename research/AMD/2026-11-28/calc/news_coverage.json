@@ -1,0 +1,29 @@
+{
+  "calc": "News coverage",
+  "result": {
+    "as_of": "2026-11-28",
+    "window_days": 365,
+    "items": 32,
+    "independent_groups": 28,
+    "min_groups": 8,
+    "groups_by_topic": {
+      "deals": 6,
+      "customers_contracts": 6,
+      "management": 7,
+      "legal_regulatory": 5,
+      "operations": 6
+    },
+    "declared_none_found": [],
+    "topics_missing": [],
+    "groups_by_tier": {
+      "filing / regulator": 10,
+      "company release or presentation": 11,
+      "trade press / industry body": 4,
+      "other media": 3
+    },
+    "stale_or_future_items": [],
+    "invalid_items": [],
+    "flags": [],
+    "verdict": "PASS"
+  }
+}

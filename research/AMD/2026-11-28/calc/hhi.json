@@ -1,0 +1,24 @@
+{
+  "calc": "Herfindahl-Hirschman Index",
+  "result": {
+    "inputs": {
+      "shares_pct": [
+        78.7,
+        9.7,
+        0.7
+      ],
+      "residual_unit_pct": null,
+      "merge": null
+    },
+    "named_share_pct": 89.10000000000001,
+    "residual_pct": 10.899999999999991,
+    "residual_firms": 0.0,
+    "hhi": 6288.27,
+    "equivalent_equal_firms": 1.5902625046316394,
+    "cr4_pct": 89.10000000000001,
+    "concentration": "HIGHLY CONCENTRATED (>1,800)",
+    "flags": [
+      "10.9% of the market is unallocated and excluded \u2014 HHI is a lower bound; pass --residual-unit to model the tail explicitly."
+    ]
+  }
+}

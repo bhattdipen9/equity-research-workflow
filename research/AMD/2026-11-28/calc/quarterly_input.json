@@ -1,0 +1,78 @@
+{
+  "calc": "Quarterly estimates input",
+  "result": {
+    "periods": [
+      {
+        "label": "Q4-26E"
+      },
+      {
+        "label": "Q1-27E"
+      }
+    ],
+    "lines": [
+      {
+        "label": "Revenue, ours ($m)",
+        "values": [
+          16998.614100000006,
+          17738.31311026409
+        ]
+      },
+      {
+        "label": "Revenue, consensus ($m)",
+        "values": [
+          17056.738549,
+          19071.02918
+        ]
+      },
+      {
+        "label": "Consensus range ($m)",
+        "text": [
+          "16,985\u201317,369",
+          "15,762\u201320,534"
+        ]
+      },
+      {
+        "label": "Adjusted EPS, ours",
+        "unit": "$",
+        "values": [
+          2.9093102504400994,
+          2.9101149009691114
+        ]
+      },
+      {
+        "label": "Adjusted EPS, consensus",
+        "unit": "$",
+        "values": [
+          2.93078,
+          3.30209
+        ]
+      },
+      {
+        "label": "Analysts (EPS)",
+        "values": [
+          38,
+          35
+        ]
+      }
+    ],
+    "method": "Q4-26 = FY2026 model less 9M-26 actuals; Q1-27 = our FY2027 x consensus Q1 share of FY2027",
+    "inputs": {
+      "eps_9m_quarters": [
+        1.37,
+        1.66,
+        2.09
+      ],
+      "rev_9m": 35166.0,
+      "q1_share_rev": 0.1991296802083313,
+      "q1_share_eps": 0.18754458464152812
+    },
+    "consensus_source": "Yahoo Finance via yfinance (unofficial; verify decisive figures against filings) retrieved 2026-11-28T19:46:14Z",
+    "sources": [
+      "01_data/8k_earnings/AMD_8-K_2026-05-05_EX-99.1.txt",
+      "01_data/8k_earnings/AMD_8-K_2026-08-04_EX-99.1.txt",
+      "01_data/AMD_8-K_EX99.1_2026-11-03.txt",
+      "calc/model_export.json",
+      "01_data/snapshot_AMD.json"
+    ]
+  }
+}

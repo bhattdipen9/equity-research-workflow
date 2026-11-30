@@ -1,0 +1,58 @@
+{
+  "calc": "Guidance track record",
+  "result": {
+    "rows": [
+      {
+        "period": "FY2022",
+        "metric": "adj EPS",
+        "kind": "initial",
+        "low": 5.0,
+        "high": 5.4,
+        "mid": 5.2,
+        "actual": 5.5,
+        "position": "above",
+        "surprise_vs_mid": 0.05769230769230771
+      },
+      {
+        "period": "FY2023",
+        "metric": "adj EPS",
+        "kind": "initial",
+        "low": 5.4,
+        "high": 5.8,
+        "mid": 5.6,
+        "actual": 5.6,
+        "position": "within",
+        "surprise_vs_mid": 0.0
+      },
+      {
+        "period": "FY2024",
+        "metric": "adj EPS",
+        "kind": "initial",
+        "low": 5.6,
+        "high": 6.0,
+        "mid": 5.8,
+        "actual": 5.5,
+        "position": "below",
+        "surprise_vs_mid": -0.051724137931034475
+      },
+      {
+        "period": "FY2025",
+        "metric": "adj EPS",
+        "kind": "initial",
+        "low": 5.8,
+        "high": 6.2,
+        "mid": 6.0,
+        "actual": 6.0,
+        "position": "within",
+        "surprise_vs_mid": 0.0
+      }
+    ],
+    "n_initial_scored": 4,
+    "hit_rate": 0.75,
+    "beat_rate": 0.25,
+    "mean_surprise_vs_mid": 0.0014920424403183086,
+    "read": "ACCURATE GUIDER \u2014 actuals land near the guided range.",
+    "updates_raised": 0,
+    "updates_lowered": 0
+  }
+}

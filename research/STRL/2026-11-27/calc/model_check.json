@@ -1,0 +1,69 @@
+{
+  "calc": "Model check",
+  "result": {
+    "model": {
+      "xlsx": "/Users/dipen/Documents/Financial Modeling Workflow/Sterling Model.xlsx",
+      "map": "/Users/dipen/Documents/Financial Modeling Workflow/Sterling Model.map.json",
+      "sha256": "3249d8145bc1b9a2bd9387c6e355812dec1d221d370f6b44acc1ed5c07b62c82",
+      "modified": "2026-11-28T00:55:01",
+      "company": "Sterling Infrastructure, Inc.",
+      "exported": "2026-11-28T06:55:19+00:00"
+    },
+    "eps_basis": "adjusted",
+    "tolerance": 0.005,
+    "gates": [
+      {
+        "gate": "G1 integrity",
+        "status": "PASS",
+        "detail": "master check 'ALL CHECKS OK'; balance-sheet check max 0"
+      },
+      {
+        "gate": "G2 base case",
+        "status": "PASS",
+        "detail": "live DCF/share 391.2308367249331; Base snapshot 391.2308 (they differ if the scenario switch is not Base or snapshots are stale)"
+      },
+      {
+        "gate": "G3 history ties",
+        "status": "PASS",
+        "detail": "9 values compared (facts_STRL_annual.csv; net income = continuing + discontinued)"
+      },
+      {
+        "gate": "G4 anchor test",
+        "status": "PASS",
+        "detail": "FY2026 adjusted EPS 21.837 vs guidance 21.7\u201321.96"
+      },
+      {
+        "gate": "G5 market inputs",
+        "status": "PASS",
+        "detail": "price model 272.25 vs snapshot 272.25; diluted shares model 31.071 vs key data 31.071"
+      },
+      {
+        "gate": "G6 critical drivers",
+        "status": "PASS",
+        "detail": "8 driver values compared"
+      },
+      {
+        "gate": "G7 input freshness",
+        "status": "PASS",
+        "detail": "as of 2026-11-27: price 2026-11-27 (0d); valuation_date 2026-11-27 (0d); rf 2026-11-27 (0d); comps_prices 2026-11-27 (0d); beta_sample_end 2026-11-20 (7d); erp 2026-10-01 (57d)"
+      },
+      {
+        "gate": "G8 scenario alignment",
+        "status": "PASS",
+        "detail": "Downside=worst FY2027 eps: research 19.834350538611716 vs model 19.834310991522994 (case GAAP EPS + base adjustment/share); Base=base FY2027 eps: research 26.382050538611715 vs model 26.382010991522993 (model adjusted EPS); Upside=best FY2027 eps: research 29.806350538611714 vs model 29.80631099152299 (case GAAP EPS + base adjustment/share)"
+      },
+      {
+        "gate": "G9 deliverables",
+        "status": "PASS",
+        "detail": "PDF newer than model; sensitivity 15 drivers, 3 selected = scenario drivers; archived in 06_model/"
+      },
+      {
+        "gate": "G10 shared inputs",
+        "status": "PASS",
+        "detail": "model Re 10.9233% = 4.94% + 1.425 x 4.20%; research WACC 10.8010% on Re 10.9233%; Reverse DCF (priced-in growth): 3 file(s), central at WACC; peers model ['DY', 'EME', 'FIX', 'GVA', 'IESC', 'MYRG', 'PRIM', 'PWR', 'ROAD'] vs research ['DY', 'EME', 'FIX', 'GVA', 'IESC', 'MYRG', 'PRIM', 'PWR', 'ROAD']"
+      }
+    ],
+    "verdict": "PASS",
+    "scenarios_sha256": "d4e23a07d78003fa60064ce316116365879b5cc3d9bd5ba2906203492af025d2"
+  }
+}

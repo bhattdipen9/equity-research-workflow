@@ -1,0 +1,3 @@
+id,date_accessed,source,location,source_type,claim_type,critical_factor,assumption,finding,direction,independence_group,confidence
+E1,2026-11-23,Tonda management,group meeting,MGMT,MGMT_CLAIM,new models,unit demand,New models will be hot sellers,SUPPORTS,MGMT,L
+E2,2026-11-23,Tonda 10-K,MD&A,FILING,FACT,new models,unit demand,Launch schedule,NEUTRAL,10K,M

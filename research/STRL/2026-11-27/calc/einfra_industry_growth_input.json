@@ -1,0 +1,13 @@
+{
+ "series": "US private construction put in place: Data center (nominal, $ millions, calendar year) vs US nominal GDP (BEA A191RC, $ millions)",
+ "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+ "industry": [1797, 2744, 4120, 4666, 6934, 8481, 9231, 9947, 12583, 19995, 34797, 49737],
+ "gdp": [17608138, 18295019, 18804913, 19612102, 20656516, 21539982, 21375281, 23745848, 26059709, 27825886, 29380991, 30861292],
+ "sources": [
+  "2014-2021: US Census Bureau, Value of Construction Put in Place, 'Annual Value of Private Construction Put in Place 2012-2021', https://www.census.gov/construction/c30/xlsx/privateha2.xlsx, row 'Data center' (file last-modified 2025-01-17). Prior to 2014 data center was in general office.",
+  "2022-2025: US Census Bureau, 'Annual Value of Private Construction Put in Place 2022-2025', https://www.census.gov/construction/c30/xlsx/private.xlsx, row 'Data center' (file last-modified 2026-08-03; annual revision vintage 2026).",
+  "GDP: BEA NIPA flat file https://apps.bea.gov/national/Release/TXT/NipaDataA.txt, series A191RC 'Gross domestic product, current dollars' (millions; file last-modified 2026-11-25).",
+  "Vintage caveat: 2014-2021 levels are from an earlier Census vintage than 2022-2025; the 2021->2022 step mixes vintages."
+ ],
+ "ytd_2026": {"data_center_nsa_jan_sep_2026": 54207, "data_center_nsa_jan_sep_2025": 36350, "data_center_saar_sep_2026p": 96462, "data_center_saar_sep_2025": 50700, "manufacturing_nsa_ytd_sep_2026": 128912, "manufacturing_nsa_ytd_sep_2025": 164739, "source": "Census C30 release 2026-11-02 (Sep-2026 data): privtime.xlsx (NSA monthly, summed by script), privsatime.xlsx (SAAR), release.xlsx Table 2 (private manufacturing YTD)"}
+}

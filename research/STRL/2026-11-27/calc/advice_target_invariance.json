@@ -1,0 +1,23 @@
+{
+  "calc": "ADViCE price-target table",
+  "result": {
+    "A_price": 272.25,
+    "B_cons_NTM_EPS_Y1": 27.90257,
+    "C_current_multiple": 9.75716573777971,
+    "D_market_multiple": 9.75716573777971,
+    "E_premium_to_market": 0.0,
+    "F_cons_NTM_EPS_Y2": 27.90257,
+    "G_cons_growth_time_passage": 0.0,
+    "H_analyst_NTM_EPS_Y2": 27.90257,
+    "J_analyst_vs_cons_Y2": 0.0,
+    "K_market_multiple_future": 9.75716573777971,
+    "L_future_premium": 0.0,
+    "M_target_multiple": 9.75716573777971,
+    "N_target_vs_current_multiple": 0.0,
+    "O_price_target": 272.25,
+    "P_return": 0.0,
+    "check_product": 0.0,
+    "verdict": "NOT DIFFERENTIATED: J and N below threshold \u2014 return is time passage; no stock call",
+    "threshold": 0.1
+  }
+}

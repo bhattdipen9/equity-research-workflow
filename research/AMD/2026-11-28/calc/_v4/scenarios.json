@@ -1,0 +1,37 @@
+{
+  "calc": "Scenarios",
+  "result": {
+    "price": 424.54,
+    "cases": [
+      {
+        "name": "Downside",
+        "target": 142.92752697471116,
+        "price_return": -0.6633355467689472,
+        "total_return": -0.6633355467689472,
+        "prob": null,
+        "metric": 10.430668578259521,
+        "multiple": 13.702623748645678
+      },
+      {
+        "name": "Base",
+        "target": 543.9294890111228,
+        "price_return": 0.28122082491902467,
+        "total_return": 0.28122082491902467,
+        "prob": null,
+        "metric": 20.21796857825952,
+        "multiple": 26.90327106334574
+      },
+      {
+        "name": "Upside",
+        "target": 875.684716843117,
+        "price_return": 1.0626671617353298,
+        "total_return": 1.0626671617353298,
+        "prob": null,
+        "metric": 28.63416857825952,
+        "multiple": 30.581810484554467
+      }
+    ],
+    "upside_to_downside_ratio": 1.6020054509538861,
+    "note": "ratio = (upside target - price)/(price - downside target)"
+  }
+}

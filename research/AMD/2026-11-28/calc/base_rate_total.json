@@ -1,0 +1,12 @@
+{
+  "calc": "Reference-class check",
+  "result": {
+    "forecast": 0.7077,
+    "hist_mean": 0.27773333333333333,
+    "hist_median": 0.2326,
+    "hist_min": -0.039,
+    "hist_max": 0.6833,
+    "percentile_of_forecast": 1.0,
+    "flag": "Forecast is at an extreme of the reference class \u2014 requires an explicit, evidenced reason (optimism/pessimism bias check)"
+  }
+}

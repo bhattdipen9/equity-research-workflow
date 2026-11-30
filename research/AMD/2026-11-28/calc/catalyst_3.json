@@ -1,0 +1,11 @@
+{
+  "calc": "Catalyst quality",
+  "result": {
+    "total_of_20": 15,
+    "grade": "LOW (unknown timing => low-quality catalyst)",
+    "research_to_raise": [
+      "material",
+      "forecastable"
+    ]
+  }
+}

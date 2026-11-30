@@ -1,0 +1,63 @@
+{
+  "calc": "Accounting quality",
+  "result": {
+    "years": [
+      {
+        "year": "2016",
+        "cfo_to_ni": null,
+        "accruals_to_revenue": -0.07753980087607572,
+        "sbc_pct_revenue": 0.0026227208772928883
+      },
+      {
+        "year": "2017",
+        "cfo_to_ni": 2.1319617801497803,
+        "accruals_to_revenue": -0.01372711538501688,
+        "sbc_pct_revenue": 0.002967771029627604
+      },
+      {
+        "year": "2020",
+        "cfo_to_ni": 2.904930742684253,
+        "accruals_to_revenue": -0.06569454928436227,
+        "sbc_pct_revenue": 0.009491024163268767
+      },
+      {
+        "year": "2021",
+        "cfo_to_ni": 2.5370260994492777,
+        "accruals_to_revenue": -0.06807746748738311,
+        "sbc_pct_revenue": 0.008322409772804082
+      },
+      {
+        "year": "2022",
+        "cfo_to_ni": 2.0581809301058605,
+        "accruals_to_revenue": -0.06366717982453166,
+        "sbc_pct_revenue": 0.007192122235559806
+      },
+      {
+        "year": "2023",
+        "cfo_to_ni": 3.4516173235728966,
+        "accruals_to_revenue": -0.17235777386905882,
+        "sbc_pct_revenue": 0.0074139463520716915
+      },
+      {
+        "year": "2024",
+        "cfo_to_ni": 1.9307934017190953,
+        "accruals_to_revenue": -0.11326589644552586,
+        "sbc_pct_revenue": 0.008981659510832062,
+        "adj_eps": 7.09,
+        "gaap_eps": 8.27,
+        "adj_to_gaap_gap": -0.1426844014510278
+      },
+      {
+        "year": "2025",
+        "cfo_to_ni": 1.5163999682925904,
+        "accruals_to_revenue": -0.06017351465774368,
+        "sbc_pct_revenue": 0.009711053878859411,
+        "adj_eps": 10.88,
+        "gaap_eps": 9.38,
+        "adj_to_gaap_gap": 0.15991471215351805
+      }
+    ],
+    "basis": "net income incl. discontinued operations (SEC facts)",
+    "flags": []
+  }
+}

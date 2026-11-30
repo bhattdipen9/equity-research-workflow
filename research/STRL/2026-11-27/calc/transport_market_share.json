@@ -1,0 +1,44 @@
+{
+  "calc": "Industry size and market share",
+  "result": {
+    "size_low": 145495.0,
+    "size_high": 203500.0,
+    "size_median": 174497.5,
+    "size_spread_pct_of_median": 0.33241163913523114,
+    "size_sources": [
+      "US Census C30 Annual Value of Public Construction Put in Place 2025, Highway and street (Total Public), public.xlsx, accessed 2026-11-27 [FACT; national, public highway only]",
+      "ARTBA market outlook 2025 total value of US transportation construction activity $203.5bn, artba.org news 2025-12-12 [THIRD_PARTY; scope not defined, broader than highway]"
+    ],
+    "bottom_up_sum": 7107.91,
+    "coverage_of_median": 0.040733592171807616,
+    "participants": [
+      {
+        "name": "Sterling Transportation Solutions",
+        "revenue": 640.674,
+        "basis": "STRL 10-K FY2025 Note revenue disaggregation: Transportation Solutions revenue (heavy highway 425.6, aviation 62.7, other 152.4); excludes RHB (deconsolidated 2024-12-31)",
+        "share_low_pct": 0.3148275184275184,
+        "share_high_pct": 0.4403409051857452,
+        "share_mid_pct": 0.3671536841502027
+      },
+      {
+        "name": "Granite Construction - Construction segment",
+        "revenue": 3654.88,
+        "basis": "GVA 8-K Ex.99.1 FY2025 (2026-02-11): Construction segment revenue; includes non-transportation civil/water/site work, so overstates transportation share",
+        "share_low_pct": 1.796009828009828,
+        "share_high_pct": 2.5120313412832056,
+        "share_mid_pct": 2.094517113425694
+      },
+      {
+        "name": "Construction Partners (ROAD) - total",
+        "revenue": 2812.356,
+        "basis": "ROAD FY2025 (year to 2025-09-30) total revenue, single segment; 'publicly funded projects make up the majority'; includes materials sales and private commercial paving; FY2025 included five acquisitions",
+        "share_low_pct": 1.3819931203931206,
+        "share_high_pct": 1.9329571462936872,
+        "share_mid_pct": 1.6116884196048655
+      }
+    ],
+    "flags": [
+      "FRAGMENTED / SEGMENTED \u2014 listed participants cover under half of the industry; private and local firms dominate (LM9 beer example)."
+    ]
+  }
+}

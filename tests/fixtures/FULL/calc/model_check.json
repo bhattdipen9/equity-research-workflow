@@ -1,0 +1,63 @@
+{
+ "calc": "Model check",
+ "result": {
+  "model": {
+   "sha256": "ce4f26b7e0cdc859c667cde6a1eb59cebb69c7c3c6756a360b8ff79fe96b500a"
+  },
+  "eps_basis": "adjusted",
+  "gates": [
+   {
+    "gate": "G1 integrity",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G2 base case",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G3 history ties",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G4 anchor test",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G5 market inputs",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G6 critical drivers",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G7 input freshness",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G8 scenario alignment",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G9 deliverables",
+    "status": "PASS",
+    "detail": "fixture"
+   },
+   {
+    "gate": "G10 shared inputs",
+    "status": "PASS",
+    "detail": "fixture"
+   }
+  ],
+  "verdict": "PASS",
+  "scenarios_sha256": "b4f4d67e970cdb68eec3fcd57ab88a103879a1db3b4d0a214f43513dadbccfc4"
+ }
+}

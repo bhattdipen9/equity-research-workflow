@@ -1,0 +1,8 @@
+{
+ "provider": "Yahoo Finance via yfinance",
+ "retrieved_utc": "2026-11-28T06:26:49.095400Z",
+ "adv_3m_shares_m": 0.7900063492063493,
+ "n_days": 63,
+ "last_close": 272.25,
+ "last_date": "2026-11-27"
+}

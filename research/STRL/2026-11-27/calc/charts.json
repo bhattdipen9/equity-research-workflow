@@ -1,0 +1,145 @@
+{
+  "calc": "Charts",
+  "result": {
+    "charts": [
+      {
+        "id": "price_vs_benchmark",
+        "file": "charts/price_vs_benchmark.png",
+        "title": "STRL relative to SPY",
+        "required": true,
+        "sha256": "32ffc4e7cbf0f255675f87e0c9e69527ed6dde448b673e862ac76131f2cb3c82",
+        "sources": [
+          {
+            "path": "01_data/relperf_STRL.csv",
+            "sha256": "180f971811e6551248516135e80a72ffbc9c8b2e308bac0c5fdd568ebc3adf36"
+          },
+          {
+            "path": "01_data/relperf_STRL.json",
+            "sha256": "e6bec6aaf8252cb11098b5d47af7bee818efcbf62adafd59f4660b60ab7b40dc"
+          }
+        ]
+      },
+      {
+        "id": "revenue_margin",
+        "file": "charts/revenue_margin.png",
+        "title": "STRL: revenue and margin",
+        "required": true,
+        "sha256": "702be8b6af2b1183e9e8d1ad8779dbab89c88ba68ebd449f71a190ffe092236b",
+        "sources": [
+          {
+            "path": "calc/model_export.json",
+            "sha256": "799709a19703e56ec57bf7fbb3407ec46c847c599310bd5d7388d4ac7f976302"
+          }
+        ]
+      },
+      {
+        "id": "estimates",
+        "file": "charts/estimates.png",
+        "title": "STRL: our EPS vs consensus",
+        "required": true,
+        "sha256": "d1f7bf33c5e8b9f6b2c503be152b25e2918889d0f17221d201a2b17b74de45d3",
+        "sources": [
+          {
+            "path": "calc/estimates.json",
+            "sha256": "2c5aae28f7761c4b631da14711abde654dc827ab3c5c2ab75890b27cf630d67b"
+          }
+        ]
+      },
+      {
+        "id": "scenarios",
+        "file": "charts/scenarios.png",
+        "title": "STRL: scenario values vs price",
+        "required": true,
+        "sha256": "15ddb919f3351561b1e90784d6168fc7b71dff5acd4da3c054d96d4db35f7562",
+        "sources": [
+          {
+            "path": "calc/scenarios.json",
+            "sha256": "d4e23a07d78003fa60064ce316116365879b5cc3d9bd5ba2906203492af025d2"
+          },
+          {
+            "path": "calc/model_export.json",
+            "sha256": "799709a19703e56ec57bf7fbb3407ec46c847c599310bd5d7388d4ac7f976302"
+          }
+        ]
+      },
+      {
+        "id": "segment_mix",
+        "file": "charts/segment_mix.png",
+        "title": "STRL: Segment revenue FY2025",
+        "required": true,
+        "sha256": "43dcf613d39282d863314ebab2f679f659bffe14101ba81acced207f841731c1",
+        "sources": [
+          {
+            "path": "calc/mix_check.json",
+            "sha256": "fdf7eeaeab83870f71e1ae96a2b72ffc32eac4bc28a8ee4820d7d94d7184bbe9"
+          }
+        ]
+      },
+      {
+        "id": "valuation_history",
+        "file": "charts/valuation_history.png",
+        "title": "STRL: valuation history",
+        "required": false,
+        "sha256": "b95a2603614e2825820481ea402c0dcfc0ffd85f666502b4bfc972eba9cfaffb",
+        "sources": [
+          {
+            "path": "01_data/pe_history.csv",
+            "sha256": "ca2428958be2af8fd95328a3b5b8cc1c38847b45da4fd930608f8e73cab59ab3"
+          }
+        ]
+      },
+      {
+        "id": "guidance_track",
+        "file": "charts/guidance_track.png",
+        "title": "STRL: guidance track record",
+        "required": false,
+        "sha256": "76a5e8e13a786abc513d9210d0a0624a084227f13b34828e532379e2fbecf4f4",
+        "sources": [
+          {
+            "path": "calc/guidance_track.json",
+            "sha256": "bb07087bd5f05ede94701292c1f24d780d6a82d89077f4cb2881a34fa1f55c70"
+          }
+        ]
+      },
+      {
+        "id": "market_share",
+        "file": "charts/market_share.png",
+        "title": "STRL: market share",
+        "required": false,
+        "sha256": "5f8f70788470d253ce36f461f6fcc478067035c1cf2f9c4b9bef5c827297b202",
+        "sources": [
+          {
+            "path": "calc/market_share.json",
+            "sha256": "22f6218292dc3eff84ecaf8f7eac8010f20df3f81857806b785fc18ac3dc3a0a"
+          }
+        ]
+      },
+      {
+        "id": "factor_einfra",
+        "file": "charts/factor_einfra.png",
+        "title": "STRL: consensus needs a flat E-Infrastructure margin; mix pulls ours slightly lower",
+        "required": false,
+        "sha256": "ab4382b1215e9c0bd297a34a9434ad0a4803b8e86a7241763a9f77d04ede73b2",
+        "sources": [
+          {
+            "path": "calc/factor_charts.json",
+            "sha256": "5772f7ebbc57bf233cf9c0adb32e92ddd581953633313d03eb5d80493dc370ba"
+          },
+          {
+            "path": "calc/critical_factor_build.json",
+            "sha256": "4173177a1744ffc0c812caab43cbaeb098e0fab9b261f2bb8be9e027d6cdeab7"
+          }
+        ]
+      }
+    ],
+    "skipped": [
+      {
+        "id": "sotp",
+        "required": false,
+        "reason": "no calc/sotp.json"
+      }
+    ],
+    "palette": "dataviz reference palette, light mode, slots 1-3 (documented as validated all-pairs); validate_palette.js not run on this machine (Node.js unavailable)",
+    "generated_utc": "2026-11-29T23:48:15+00:00"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "calc": "Capital allocation",
+  "result": {
+    "years": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "9M2026"
+    ],
+    "cumulative": {
+      "cfo": 24810.0,
+      "capex": 4752.0,
+      "acquisitions": 4112.0,
+      "divestitures": 1113.0,
+      "buybacks": 8848.0,
+      "dividends": 0.0
+    },
+    "cumulative_fcf": 20058.0,
+    "uses_pct_of_cfo": {
+      "capex": 0.19153567110036276,
+      "acquisitions": 0.16573962112051593,
+      "buybacks": 0.3566303909713825,
+      "dividends": 0.0
+    },
+    "net_acquisitions": 2999.0,
+    "shareholder_payout_pct_of_fcf": 0.44112074982550603,
+    "flags": [],
+    "avg_buyback_price": 107.77101096224118,
+    "buyback_return_to_date": 2.939278254972875,
+    "deals": [
+      {
+        "name": "Xilinx (all-stock)",
+        "year": "2022",
+        "price": 48793.0
+      },
+      {
+        "name": "Pensando",
+        "year": "2022",
+        "price": 1655.0
+      },
+      {
+        "name": "Silo AI",
+        "year": "2024",
+        "price": 665.0
+      },
+      {
+        "name": "ZT Systems (gross, before Sanmina sale)",
+        "year": "2025",
+        "price": 4409.0
+      },
+      {
+        "name": "World Labs (pending, all-stock)",
+        "year": "2026",
+        "price": 8200.0
+      },
+      {
+        "name": "Taalas (pending, cash and stock incl. up to ~$1.4bn contingent)",
+        "year": "2026",
+        "price": 2900.0
+      }
+    ]
+  }
+}

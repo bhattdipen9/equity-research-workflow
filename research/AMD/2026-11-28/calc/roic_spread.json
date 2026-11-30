@@ -1,0 +1,101 @@
+{
+  "calc": "ROIC vs WACC (value creation)",
+  "result": {
+    "firm_years": [
+      {
+        "name": "NVIDIA",
+        "year": "CY2024",
+        "nopat": 70652.33219999999,
+        "avg_invested_capital": 35641.5,
+        "roic": 1.9823052396784644,
+        "wacc": 0.1055,
+        "spread": 1.8768052396784645,
+        "roic_to_wacc": 18.789623124914353
+      },
+      {
+        "name": "NVIDIA",
+        "year": "CY2025",
+        "nopat": 110672.4856,
+        "avg_invested_capital": 73892.5,
+        "roic": 1.4977499150793383,
+        "wacc": 0.1055,
+        "spread": 1.3922499150793384,
+        "roic_to_wacc": 14.196681659519795
+      },
+      {
+        "name": "AMD",
+        "year": "CY2024",
+        "nopat": 1542.04,
+        "avg_invested_capital": 53372.0,
+        "roic": 0.028892303080266805,
+        "wacc": 0.1055,
+        "spread": -0.0766076969197332,
+        "roic_to_wacc": 0.27386069270395075
+      },
+      {
+        "name": "AMD",
+        "year": "CY2025",
+        "nopat": 2918.26,
+        "avg_invested_capital": 54913.0,
+        "roic": 0.05314333582211863,
+        "wacc": 0.1055,
+        "spread": -0.05235666417788137,
+        "roic_to_wacc": 0.5037283016314562
+      },
+      {
+        "name": "Broadcom",
+        "year": "CY2025",
+        "nopat": 20132.36,
+        "avg_invested_capital": 128073.0,
+        "roic": 0.15719441256158598,
+        "wacc": 0.1055,
+        "spread": 0.05169441256158598,
+        "roic_to_wacc": 1.4899944318633742
+      },
+      {
+        "name": "Marvell",
+        "year": "CY2025",
+        "nopat": 1159.38956,
+        "avg_invested_capital": 16341.35,
+        "roic": 0.07094821174505167,
+        "wacc": 0.1055,
+        "spread": -0.034551788254948326,
+        "roic_to_wacc": 0.6724948980573618
+      },
+      {
+        "name": "Intel",
+        "year": "CY2025",
+        "nopat": -1749.0600000000002,
+        "avg_invested_capital": 134255.0,
+        "roic": -0.013027894678038063,
+        "wacc": 0.1055,
+        "spread": -0.11852789467803806,
+        "roic_to_wacc": -0.12348715334633235
+      }
+    ],
+    "industry_by_year": {
+      "CY2024": {
+        "industry_roic": 0.8110496969560795,
+        "ic_weighted_wacc": 0.1055,
+        "spread": 0.7055496969560795,
+        "roic_to_wacc": 7.687674852664261,
+        "n_firms": 2,
+        "roic_min": 0.028892303080266805,
+        "roic_max": 1.9823052396784644
+      },
+      "CY2025": {
+        "industry_roic": 0.3267279812729547,
+        "ic_weighted_wacc": 0.10550000000000001,
+        "spread": 0.2212279812729547,
+        "roic_to_wacc": 3.0969476897910395,
+        "n_firms": 5,
+        "roic_min": -0.013027894678038063,
+        "roic_max": 1.4977499150793383
+      }
+    },
+    "years_value_creating": 2,
+    "years": 2,
+    "mean_spread": 0.4633888391145171,
+    "read": "Industry earned above its cost of capital in 2/2 years. Compare with the Five Forces ratings: intense forces + sustained positive spread needs a firm-level moat explanation."
+  }
+}

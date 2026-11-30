@@ -1,0 +1,66 @@
+{
+ "drivers": {
+  "rg_dc": {
+   "critical_factor": "F1 FY2027 Data Center AI GPU revenue (GW recognised x revenue per GW)",
+   "values": {
+    "2027": 1.1404,
+    "2028": 0.3813,
+    "2029": 0.1312,
+    "2030": 0.1909
+   },
+   "best": {
+    "2027": 1.8851,
+    "2028": 0.4606,
+    "2029": 0.3482,
+    "2030": 0.3384
+   },
+   "worst": {
+    "2027": 0.4182,
+    "2028": 0.5476,
+    "2029": 0.1555,
+    "2030": 0.2077
+   },
+   "evidence": "E601-E626,E651-E671,E703,E707,E801,E802,E605,E809; FY2028-30: E1001-E1030,E1101-E1135,E1201-E1223; 05_insight_plan.md H1,H2; 09_red_team.md",
+   "build": "calc/critical_factor_build.json F1; calc/fy28_30_dc_build.json"
+  },
+  "m_dc": {
+   "critical_factor": "Secondary (F2, watch): FY2027 Data Center operating margin incl. contra-revenue; 0.65x Magic Number alone (after red team)",
+   "values": {
+    "2027": 0.3595,
+    "2028": 0.365,
+    "2029": 0.37,
+    "2030": 0.37
+   },
+   "best": {
+    "2027": 0.3824,
+    "2028": 0.39,
+    "2029": 0.4,
+    "2030": 0.4
+   },
+   "worst": {
+    "2027": 0.3276,
+    "2028": 0.3,
+    "2029": 0.31,
+    "2030": 0.31
+   },
+   "evidence": "E701-E716,E751-E771; 05_insight_plan.md H3,H4",
+   "build": "calc/critical_factor_build.json F2"
+  }
+ },
+ "scenarios": {
+  "metric": "eps",
+  "basis": "adjusted",
+  "year": 2028,
+  "cases": {
+   "Downside": "worst",
+   "Base": "base",
+   "Upside": "best"
+  }
+ },
+ "consensus_implied": {
+  "dc_rev_2027_m": 79160.20683000001,
+  "dc_margin_2027": 0.3822393120445059,
+  "source": "calc/consensus_implied_dc.json; 01_data/agents/ph4_a22_calc_out.json"
+ },
+ "fy26_dc_base_m": 33858.0
+}

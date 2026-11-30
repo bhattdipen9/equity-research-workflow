@@ -1,0 +1,76 @@
+{
+  "calc": "Capital allocation",
+  "result": {
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      "9M2026"
+    ],
+    "cumulative": {
+      "cfo": 2220819000.0,
+      "capex": 445663000.0,
+      "acquisitions": 908643000.0,
+      "divestitures": 211000.0,
+      "buybacks": 252058000.0,
+      "dividends": 0.0
+    },
+    "cumulative_fcf": 1775156000.0,
+    "uses_pct_of_cfo": {
+      "capex": 0.20067506627059656,
+      "acquisitions": 0.40914770631915526,
+      "buybacks": 0.11349776816570824,
+      "dividends": 0.0
+    },
+    "net_acquisitions": 908432000.0,
+    "shareholder_payout_pct_of_fcf": 0.14199202774291386,
+    "flags": [],
+    "avg_buyback_price": 206.7744052502051,
+    "buyback_return_to_date": 0.3166523181172587,
+    "deals": [
+      {
+        "name": "Plateau Excavation",
+        "year": 2019,
+        "price": 427500000.0
+      },
+      {
+        "name": "Petillo",
+        "year": 2021,
+        "price": 204600000.0
+      },
+      {
+        "name": "Kimes & Stone",
+        "year": 2021,
+        "price": 7600000.0
+      },
+      {
+        "name": "Concrete Construction Services (CCS)",
+        "year": 2022,
+        "price": 21000000.0
+      },
+      {
+        "name": "Professional Plumbers Group (PPG)",
+        "year": 2023,
+        "price": 56731000.0
+      },
+      {
+        "name": "Drake Concrete",
+        "year": 2025,
+        "price": 25000000.0
+      },
+      {
+        "name": "CEC Facilities Group",
+        "year": 2025,
+        "price": 561589000.0,
+        "entry_ev_ebitda": 10.696933333333334
+      },
+      {
+        "name": "Stone Ridge Contracting",
+        "year": 2026,
+        "price": 178132000.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "calc": "Consensus quality",
+  "result": {
+    "n": 49,
+    "mean": 17.60696,
+    "low": 14.51,
+    "high": 23.66,
+    "range_pct_of_mean": 0.5196808534806691,
+    "our_vs_consensus": -0.1187051531093607,
+    "differentiated_forecast": true,
+    "flags": [
+      "WIDE DISPERSION: high-low = 52.0% of mean \u2014 critical factor likely debated; learn the high and low bull/bear cases",
+      "Our estimate differs materially: ASSUME WE ARE WRONG until independent evidence substantiates it"
+    ]
+  }
+}

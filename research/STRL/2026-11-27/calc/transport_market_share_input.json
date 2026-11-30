@@ -1,0 +1,12 @@
+{
+  "unit": "USD millions, calendar 2025 (ROAD fiscal year Oct 2024-Sep 2025)",
+  "size_estimates": [
+    {"source": "US Census C30 Annual Value of Public Construction Put in Place 2025, Highway and street (Total Public), public.xlsx, accessed 2026-11-27 [FACT; national, public highway only]", "value": 145495},
+    {"source": "ARTBA market outlook 2025 total value of US transportation construction activity $203.5bn, artba.org news 2025-12-12 [THIRD_PARTY; scope not defined, broader than highway]", "value": 203500}
+  ],
+  "participants": [
+    {"name": "Sterling Transportation Solutions", "revenue": 640.674, "basis": "STRL 10-K FY2025 Note revenue disaggregation: Transportation Solutions revenue (heavy highway 425.6, aviation 62.7, other 152.4); excludes RHB (deconsolidated 2024-12-31)"},
+    {"name": "Granite Construction - Construction segment", "revenue": 3654.88, "basis": "GVA 8-K Ex.99.1 FY2025 (2026-02-11): Construction segment revenue; includes non-transportation civil/water/site work, so overstates transportation share"},
+    {"name": "Construction Partners (ROAD) - total", "revenue": 2812.356, "basis": "ROAD FY2025 (year to 2025-09-30) total revenue, single segment; 'publicly funded projects make up the majority'; includes materials sales and private commercial paving; FY2025 included five acquisitions"}
+  ]
+}

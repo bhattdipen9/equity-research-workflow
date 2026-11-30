@@ -1,0 +1,207 @@
+{
+  "calc": "Factor charts",
+  "result": {
+    "charts": [
+      {
+        "id": "factor_gw",
+        "type": "ranges",
+        "title": "AMD: consensus needs somewhat more GW than we forecast, inside the range customers have scheduled",
+        "subtitle": "Calendar-2027 AI GPU deployments by customer (GW, low-high), against our FY2027 base and the consensus-implied level",
+        "items": [
+          {
+            "label": "OpenAI (incl. partners)",
+            "low": 0.5,
+            "high": 1.0
+          },
+          {
+            "label": "Meta",
+            "low": 0.5,
+            "high": 1.0
+          },
+          {
+            "label": "Anthropic",
+            "low": 0.3,
+            "high": 1.0
+          },
+          {
+            "label": "HUMAIN",
+            "low": 0.0,
+            "high": 0.1
+          },
+          {
+            "label": "Vultr",
+            "low": 0.06,
+            "high": 0.08
+          },
+          {
+            "label": "Oracle, Microsoft, others",
+            "low": 0.0,
+            "high": 0.3
+          },
+          {
+            "label": "Total, public schedules",
+            "low": 1.36,
+            "high": 3.48,
+            "emphasis": true
+          }
+        ],
+        "unit": "Gigawatts (GW)",
+        "markers": [
+          {
+            "label": "Ours",
+            "value": 2.42
+          },
+          {
+            "label": "Consensus-implied",
+            "value": 2.9
+          }
+        ],
+        "source_note": "Company and customer disclosures; supplier commentary; Independent Equity Research estimates",
+        "sources": [
+          "01_data/agents/ph4_a11_gw_calc.json",
+          "calc/critical_factor_build.json"
+        ]
+      },
+      {
+        "id": "factor_dc",
+        "type": "cases",
+        "title": "AMD: our Data Center revenue and margin both sit below consensus",
+        "subtitle": "FY2027 Data Center revenue ($bn) and operating margin (%) by scenario; dashed line = consensus-implied",
+        "panels": [
+          {
+            "title": "Data Center revenue, FY2027 ($bn)",
+            "fmt": "{:.1f}",
+            "bars": [
+              {
+                "label": "Downside",
+                "value": 48.018
+              },
+              {
+                "label": "Base",
+                "value": 72.46860000000001,
+                "emphasis": true
+              },
+              {
+                "label": "Upside",
+                "value": 97.684
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 79.16020683
+            }
+          },
+          {
+            "title": "Data Center operating margin, FY2027 (%)",
+            "fmt": "{:.1f}",
+            "bars": [
+              {
+                "label": "Downside",
+                "value": 32.76
+              },
+              {
+                "label": "Base",
+                "value": 35.949999999999996,
+                "emphasis": true
+              },
+              {
+                "label": "Upside",
+                "value": 38.24
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 38.22393120445059
+            }
+          }
+        ],
+        "source_note": "Independent Equity Research estimates; consensus implied from S&P Capital IQ totals",
+        "sources": [
+          "calc/critical_factor_build.json"
+        ]
+      },
+      {
+        "id": "factor_lean",
+        "type": "cases",
+        "title": "AMD: our below-consensus EPS depends on judgement, so it is not an edge",
+        "subtitle": "Adjusted EPS ($), every judgement at one end of its range; orange = our base; dashed = consensus",
+        "panels": [
+          {
+            "title": "FY2028 adjusted EPS ($)",
+            "fmt": "{:.2f}",
+            "bars": [
+              {
+                "label": "Cautious",
+                "value": 21.0
+              },
+              {
+                "label": "Neutral",
+                "value": 22.73,
+                "emphasis": true
+              },
+              {
+                "label": "Generous",
+                "value": 24.75
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 25.4
+            }
+          },
+          {
+            "title": "FY2029 adjusted EPS ($)",
+            "fmt": "{:.2f}",
+            "bars": [
+              {
+                "label": "Cautious",
+                "value": 23.85
+              },
+              {
+                "label": "Neutral",
+                "value": 27.36,
+                "emphasis": true
+              },
+              {
+                "label": "Generous",
+                "value": 31.7
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 33.68
+            }
+          },
+          {
+            "title": "FY2030 adjusted EPS ($)",
+            "fmt": "{:.2f}",
+            "bars": [
+              {
+                "label": "Cautious",
+                "value": 28.07
+              },
+              {
+                "label": "Neutral",
+                "value": 34.1,
+                "emphasis": true
+              },
+              {
+                "label": "Generous",
+                "value": 41.96
+              }
+            ],
+            "reference": {
+              "label": "Consensus",
+              "value": 43.96
+            }
+          }
+        ],
+        "source_note": "Independent Equity Research estimates; S&P Capital IQ consensus",
+        "sources": [
+          "calc/differentiation_check.json",
+          "calc/fy28_30_dc_build.json"
+        ]
+      }
+    ]
+  }
+}

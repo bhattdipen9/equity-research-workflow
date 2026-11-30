@@ -1,0 +1,51 @@
+{
+  "price": 272.25,
+  "ev": 8454.948750000001,
+  "years": [
+    {
+      "label": "FY2026E",
+      "ours": {
+        "revenue": 4679.977050800001,
+        "ebitda": 945.8617704115201,
+        "eps": 21.83728768153017
+      },
+      "consensus": {
+        "revenue": 4691.96444,
+        "ebitda": null,
+        "eps": 21.83394
+      }
+    },
+    {
+      "label": "FY2027E",
+      "ours": {
+        "revenue": 5644.587234799121,
+        "ebitda": 1168.4655809050294,
+        "eps": 26.382010991522993
+      },
+      "consensus": {
+        "revenue": 5768.73773,
+        "ebitda": null,
+        "eps": 27.90257
+      }
+    },
+    {
+      "label": "FY2028E",
+      "ours": {
+        "revenue": 6233.124168692815,
+        "ebitda": 1318.5719589974576,
+        "eps": 29.698074272742275
+      },
+      "consensus": {
+        "revenue": null,
+        "ebitda": null,
+        "eps": null
+      }
+    }
+  ],
+  "eps_basis": "adjusted",
+  "consensus_period_mapping": {
+    "0y": 2026,
+    "+1y": 2027
+  },
+  "note": "ours = model of record (calc/model_export.json); consensus from the snapshot, unrounded; provider gives no consensus EBITDA and only two fiscal years"
+}

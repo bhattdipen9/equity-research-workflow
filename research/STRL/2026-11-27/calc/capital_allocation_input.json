@@ -1,0 +1,175 @@
+{
+ "current_price": 272.25,
+ "current_price_source": "01_data/snapshot_STRL.json last_close 2026-11-27 (Yahoo via yfinance, retrieved 2026-11-28T05:54Z)",
+ "units": "USD; outflows positive; divestitures = cash proceeds (negative = net cash given up)",
+ "years": [
+  {
+   "year": 2021,
+   "cfo": 158932000,
+   "capex": 46651000,
+   "acquisitions": 180911000,
+   "divestitures": 0,
+   "buybacks": 0,
+   "buyback_shares": 0,
+   "dividends": 0,
+   "source": "10-K FY2023 (filed 2024-02-27) cash flow statement, 2021 column (recast for Myers discontinued ops); originally reported CFO 151,594k in 10-K FY2021",
+   "note": "Acquisitions = Petillo ($175m cash) + Kimes & Stone ($7.6m); plus $20.4m Petillo stock (non-cash)."
+  },
+  {
+   "year": 2022,
+   "cfo": 219116000,
+   "capex": 60909000,
+   "acquisitions": 18004000,
+   "divestitures": -15789000,
+   "buybacks": 0,
+   "buyback_shares": 0,
+   "dividends": 0,
+   "source": "10-K FY2023 cash flow statement, 2022 column",
+   "note": "Divestiture line 'Disposition, net of cash disposed' = -15,789k (Myers sold for $18m deferred payments; cash disposed exceeded cash received). CCS acquired Dec-2022 (~$21m incl. $4.9m stock)."
+  },
+  {
+   "year": 2023,
+   "cfo": 478584000,
+   "capex": 64379000,
+   "acquisitions": 51177000,
+   "divestitures": 14000000,
+   "buybacks": 0,
+   "buyback_shares": 0,
+   "dividends": 0,
+   "source": "10-K FY2025 (filed 2026-02-26) cash flow statement, 2023 column",
+   "note": "PPG acquired Nov-2023 (~$56.7m net of cash). Divestiture = Myers deferred proceeds."
+  },
+  {
+   "year": 2024,
+   "cfo": 497104000,
+   "capex": 80954000,
+   "acquisitions": 11223000,
+   "divestitures": 0,
+   "buybacks": 70596000,
+   "buyback_shares": 604000,
+   "dividends": 0,
+   "source": "10-K FY2025 cash flow statement and Note (Stock Repurchase Program): 604k shares for $70,596k",
+   "note": "Excludes 'Deconsolidation, net of cash' -103,829k (RHB cash removed on deconsolidation; not a sale)."
+  },
+  {
+   "year": 2025,
+   "cfo": 439988000,
+   "capex": 77312000,
+   "acquisitions": 482333000,
+   "divestitures": 2000000,
+   "buybacks": 74200000,
+   "buyback_shares": 440000,
+   "dividends": 0,
+   "source": "10-K FY2025 cash flow statement; Note (Stock Repurchase Program): 440k shares for $74,200k",
+   "note": "Acquisitions = CEC $442.9m cash + Drake $25m + other; plus $79.5m CEC stock (non-cash)."
+  },
+  {
+   "year": "9M2026",
+   "cfo": 427095000,
+   "capex": 115458000,
+   "acquisitions": 164995000,
+   "divestitures": 0,
+   "buybacks": 107262000,
+   "buyback_shares": 175000,
+   "dividends": 0,
+   "source": "10-Q Q3 2026 (filed 2026-10-29) condensed cash flow statement; Note 13 Treasury Stock: 175k shares for $107.3m in 9M 2026",
+   "note": "Stone Ridge $140.0m cash + $27.4m stock (non-cash); earn-out payments $7.8m in financing."
+  }
+ ],
+ "deals": [
+  {
+   "name": "Plateau Excavation",
+   "year": 2019,
+   "price": 427500000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "10-K FY2021 Item 7 'Plateau Acquisition' (aggregate consideration $427.5m); 8-K EX-99.1 2019-08-14 ($400m headline)",
+   "note": "Closed 2019-10-02 (not 2021). Target EBITDA not found in 8-K EX-99.1 2019-08-14 (deck exhibit not text-extractable). Standalone profit no longer disclosed."
+  },
+  {
+   "name": "Petillo",
+   "year": 2021,
+   "price": 204600000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "8-K EX-99.1 2022-01-05; 10-K FY2021 Note 3",
+   "note": "Closed 2021-12-30 (not 2022). Release gives 2021E revenue ~$212m and income from operations ~$29m (EBIT, not EBITDA); up to $20m earn-out; $15m retention to M. Petillo. Current contribution not disclosed."
+  },
+  {
+   "name": "Kimes & Stone",
+   "year": 2021,
+   "price": 7600000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "8-K EX-99.1 2021-12-28",
+   "note": "Company stated 3-4x EBITDA; EBITDA $ not disclosed."
+  },
+  {
+   "name": "Concrete Construction Services (CCS)",
+   "year": 2022,
+   "price": 21000000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "10-K FY2022 'CCS Acquisition' (~$21m); 8-K EX-99.1 2022-12-20 ($22m, 2.5x EBITDA, ~$70m revenue)",
+   "note": "Company-stated 2.5x EBITDA multiple; EBITDA $ not disclosed."
+  },
+  {
+   "name": "Professional Plumbers Group (PPG)",
+   "year": 2023,
+   "price": 56731000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "10-K FY2023 Note 3; 8-K EX-99.1 2023-11-16 ($50m cash + earn-out; revenue $50-55m)",
+   "note": "EBITDA not disclosed."
+  },
+  {
+   "name": "Drake Concrete",
+   "year": 2025,
+   "price": 25000000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "10-K FY2025 Item 7 'Drake Acquisition'",
+   "note": "$25m cash plus four-year earn-out."
+  },
+  {
+   "name": "CEC Facilities Group",
+   "year": 2025,
+   "price": 561589000.0,
+   "ebitda_at_deal": 52500000.0,
+   "ebit_latest": null,
+   "source": "10-Q Q3 2026 Note 3 (total fair value of consideration $561,589k incl. $39.2m earn-out FV); 8-K EX-99.1/99.2 2025-06-16 (2025E EBITDA $51-54m; 9.6x midpoint on $505m upfront)",
+   "note": "ebitda_at_deal = midpoint of company 2025E EBITDA $51-54m (MGMT estimate, non-GAAP). Earn-out up to $80m. Sep-Dec 2025 contribution: revenue ~$170.4m, pre-tax income ~$19.4m (10-K FY2025 Note 3) - 4 months only, so not entered as ebit_latest. Q3 2026 revenue $425.6m (8-K EX-99.1 2026-10-28); 2026 segment profit for CEC not disclosed."
+  },
+  {
+   "name": "Stone Ridge Contracting",
+   "year": 2026,
+   "price": 178132000.0,
+   "ebitda_at_deal": null,
+   "ebit_latest": null,
+   "source": "10-Q Q3 2026 Note 3; 8-K EX-99.1 2026-06-09",
+   "note": "Closed 2026-06-01. 2026E revenue $180-200m, 'mid-teens' EBITDA margin (MGMT); EBITDA $ not given. Earn-out up to $15m."
+  }
+ ],
+ "divestitures_and_structure": [
+  {
+   "name": "Myers & Sons 50% JV interest",
+   "year": 2022,
+   "proceeds": 18000000.0,
+   "source": "8-K EX-99.1 2022-12-01; 10-K FY2022 Note 4",
+   "note": "$12m by early 2023 + three $2m payments (2023, 2025, 2027); pretax gain $16.7m; presented as discontinued ops."
+  },
+  {
+   "name": "RHB (50% JV) deconsolidation",
+   "year": 2024,
+   "proceeds": 0,
+   "source": "8-K EX-99.1 2025-01-07; 10-K FY2025 cash flow",
+   "note": "Operating agreement amendment 2024-12-31; $91.3m net non-cash gain; cash removed $103.8m; now equity method."
+  }
+ ],
+ "buyback_authorization": {
+  "program": "$400m, effective 2025-11-12, expires 2027-11-12",
+  "remaining_usd": 267084000,
+  "as_of": "2026-09-30",
+  "source": "10-Q Q3 2026 Part II Item 2 table"
+ }
+}

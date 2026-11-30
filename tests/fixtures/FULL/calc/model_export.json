@@ -1,0 +1,76 @@
+{
+ "calc": "Model export",
+ "result": {
+  "source": {
+   "xlsx": "GBM Model.xlsx",
+   "sha256": "ce4f26b7e0cdc859c667cde6a1eb59cebb69c7c3c6756a360b8ff79fe96b500a",
+   "company": "General Bavarian Motors (fixture)"
+  },
+  "last_fy": 2025,
+  "years": [
+   2023,
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "historical_years": [
+   2023,
+   2024,
+   2025
+  ],
+  "forecast_years": [
+   2026,
+   2027
+  ],
+  "statements": {
+   "income_statement": {
+    "rev_tot": {
+     "label": "Revenue",
+     "values": {
+      "2023": 35000,
+      "2024": 36500,
+      "2025": 38000,
+      "2026": 40000,
+      "2027": 42000
+     }
+    },
+    "is_aeps": {
+     "label": "Adjusted EPS",
+     "values": {
+      "2023": 5.1,
+      "2024": 5.5,
+      "2025": 6.0,
+      "2026": 6.8,
+      "2027": 7.3
+     }
+    },
+    "is_ebit": {
+     "label": "Operating income",
+     "values": {
+      "2023": 3150,
+      "2024": 3300,
+      "2025": 3420,
+      "2026": 3800,
+      "2027": 4100
+     }
+    }
+   },
+   "balance_sheet": {},
+   "cash_flow": {}
+  },
+  "valuation": {
+   "t_px": {
+    "label": "DCF value per share",
+    "value": 70.1
+   }
+  },
+  "master_check": "ALL CHECKS OK",
+  "archive": {
+   "xlsx": {
+    "path": "06_model/GBM Model.xlsx",
+    "sha256": "ce4f26b7e0cdc859c667cde6a1eb59cebb69c7c3c6756a360b8ff79fe96b500a"
+   }
+  }
+ }
+}

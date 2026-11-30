@@ -1,0 +1,11 @@
+{
+  "industry": [91351, 92969, 89400, 91419, 98938, 101958, 102916, 114779, 138722, 147155, 145495],
+  "gdp": [18295.019, 18804.913, 19612.102, 20656.516, 21539.982, 21375.281, 23745.848, 26059.709, 27825.886, 29380.991, 30861.292],
+  "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+  "units": {"industry": "USD millions, nominal, calendar year", "gdp": "USD billions, nominal, calendar year"},
+  "sources": [
+    "industry: US Census Bureau, Value of Construction Put in Place (C30), Annual Value of Public Construction Put in Place, row 'Highway and street' (Total Public), files publicha2.xlsx (2012-2021) and public.xlsx (2022-2025), https://www.census.gov/construction/c30/historical_data.html; C30 data page 'Last Revised: November 2, 2026'; accessed 2026-11-27",
+    "gdp: BEA Gross Domestic Product, annual, current dollars, via FRED series GDPA (Last Updated 2026-09-30), https://fred.stlouisfed.org/data/GDPA.txt; accessed 2026-11-27"
+  ],
+  "notes": "Scope is national public highway and street (state/local + federal). STRL Transportation is concentrated in UT, AZ, CO, NV (+TX run-off, Pacific Islands); no Census state-level VIP series exists. Public aviation is inside Census 'Transportation' (not broken out in the annual file) and is excluded here."
+}

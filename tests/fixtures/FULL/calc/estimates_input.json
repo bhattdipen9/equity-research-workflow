@@ -1,0 +1,3 @@
+{"price":63.50,"ev":6650.0,"years":[
+ {"label":"FY2026E","ours":{"revenue":40000,"ebitda":3000,"eps":6.80},"consensus":{"revenue":39000,"ebitda":2900,"eps":5.90}},
+ {"label":"FY2027E","ours":{"revenue":42000,"ebitda":3300,"eps":7.30},"consensus":{"revenue":40500,"ebitda":null,"eps":6.40}}]}

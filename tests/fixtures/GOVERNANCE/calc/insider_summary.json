@@ -1,0 +1,18 @@
+{
+  "calc": "Insider activity",
+  "result": {
+    "as_of": "2026-11-27",
+    "window_days": 365,
+    "open_market_buys": 1,
+    "buy_value": 116000.0,
+    "distinct_buyers": 1,
+    "sells": 1,
+    "sell_value": 330000.0,
+    "distinct_sellers": 1,
+    "sells_under_10b5_1": 1,
+    "net_value": -214000.0,
+    "flags": [
+      "CEO/CFO SELLING (CFO Y) \u2014 check plan status and the share of holdings sold."
+    ]
+  }
+}

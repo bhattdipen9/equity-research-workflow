@@ -1,0 +1,9 @@
+{
+ "ai_vs_consensus": -0.1666,
+ "dc_margin_gap_pts": -2.27,
+ "fy27_eps_minus_lowest": 1.007,
+ "fy27_eps_gap_total": -2.09,
+ "fy27_eps_gap_dc": -2.195,
+ "fy27_eps_gap_other_lines": 0.105,
+ "note": "v4 2026-11-29: consensus DC margin by the E753 method on the v4 proxy (calc/consensus_implied_margin.json); other lines = total EPS gap less the Data Center effect (non-DC margins, opex, interest, tax differ from the proxy)"
+}

@@ -1,0 +1,23 @@
+{
+ "size_2027_interp_m": 303331.2,
+ "interp_method": "Geometric interpolation 2025 (Omdia/Futurum mid, E303/E305) to 2029 (Dell'Oro Aug-2025, E306): OUR_ESTIMATE - superseded as too low",
+ "size_2026_filings_floor_m": 464200.0,
+ "floor_method": "NVIDIA FY27 Data Center ~$392.7bn + Broadcom FY26 AI $57.6bn + AMD FY26 AI ~$13.9bn (red-team calc, E806); 2027 market at least this large",
+ "share_2024_amd_lowbound": [
+  0.041,
+  0.045
+ ],
+ "ours_on_interp": {
+  "base": 0.1103,
+  "best": 0.1806,
+  "worst": 0.049
+ },
+ "consensus_on_interp": 0.1408,
+ "ours_max_on_floor": {
+  "base": 0.0721,
+  "best": 0.118,
+  "worst": 0.032
+ },
+ "consensus_max_on_floor": 0.092,
+ "read": "On the filings floor (2027 market >= $464bn) our base AI share is at most 7.2% and consensus's at most 9.2%: neither requires an implausible share gain; the share constraint does not bind."
+}

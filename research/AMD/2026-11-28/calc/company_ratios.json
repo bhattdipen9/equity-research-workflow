@@ -1,0 +1,36 @@
+{
+ "growth_9m_pct": {
+  "dc": 86.9,
+  "client": 17.9,
+  "gaming": -25.9,
+  "cg": 5.3,
+  "em": 18.2,
+  "tot": 44.3
+ },
+ "share_9m_pct": {
+  "dc": 59.8,
+  "client": 25.3,
+  "gaming": 6.5,
+  "em": 8.4
+ },
+ "share_fy25_pct": {
+  "dc": 48.0,
+  "cg": 42.0,
+  "em": 10.0
+ },
+ "margin_fy25_pct": {
+  "dc": 21.7,
+  "cg": 19.6,
+  "em": 36.0,
+  "tot": 10.7
+ },
+ "dc_share_of_segment_oi_9m_pct": 69.4,
+ "segment_oi_9m_total": 9491,
+ "geo_fy25_pct": {
+  "US": 32.8,
+  "China": 22.4,
+  "Taiwan": 15.0,
+  "Singapore": 12.4,
+  "Other": 17.5
+ }
+}

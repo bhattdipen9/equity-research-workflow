@@ -1,0 +1,19 @@
+{
+ "ltm_to": "2026-09-30",
+ "ltm": {
+  "cfo": 613.1460000000001,
+  "capex": 141.84699999999998,
+  "ni_incl_nci": 593.787,
+  "fcf": 471.2990000000001
+ },
+ "balance_2026_09_30": {
+  "debt": 95.27,
+  "leases": 70.536,
+  "cash": 216.937,
+  "cash_generally_available": 16.807,
+  "nci": 47.0,
+  "net_debt_incl_nci": -74.66700000000002,
+  "debt_incl_leases": 165.80599999999998,
+  "net_debt_jv_cash_excluded_incl_nci": 125.463
+ }
+}

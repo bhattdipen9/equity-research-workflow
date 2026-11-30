@@ -1,0 +1,44 @@
+{
+  "calc": "Industry size and market share",
+  "result": {
+    "size_low": 110000.0,
+    "size_high": 123000.0,
+    "size_median": 116500.0,
+    "size_spread_pct_of_median": 0.11158798283261803,
+    "size_sources": [
+      "Omdia via Business Wire 2025-08-28: GPU and AI accelerator market 2024 $123bn",
+      "Yole Group 'Computing & AI for Data Centers 2025' via edge-ai-vision 2025-07-21: DC GPU $101bn + AI ASIC $9bn (2024)"
+    ],
+    "bottom_up_sum": 119396.0,
+    "coverage_of_median": 1.0248583690987125,
+    "participants": [
+      {
+        "name": "NVIDIA",
+        "revenue": 102196.0,
+        "basis": "Data Center COMPUTE revenue FY2025 (to 2025-01-26), 10-K FY2026 Note 16; excludes networking 12,990",
+        "share_low_pct": 83.08617886178862,
+        "share_high_pct": 92.90545454545455,
+        "share_mid_pct": 87.72188841201717
+      },
+      {
+        "name": "Broadcom",
+        "revenue": 12200.0,
+        "basis": "AI revenue FY2024 (to 2024-11-03) $12.2bn per Q4 FY24 8-K; includes AI networking",
+        "share_low_pct": 9.91869918699187,
+        "share_high_pct": 11.090909090909092,
+        "share_mid_pct": 10.472103004291846
+      },
+      {
+        "name": "AMD",
+        "revenue": 5000.0,
+        "basis": "Instinct revenue 2024 'more than $5bn' (Lisa Su, Q4 2024 call) - LOWER BOUND",
+        "share_low_pct": 4.065040650406504,
+        "share_high_pct": 4.545454545454546,
+        "share_mid_pct": 4.291845493562231
+      }
+    ],
+    "flags": [
+      "BOTTOM-UP EXCEEDS A TOP-DOWN ESTIMATE \u2014 scope mismatch (total vs. segment revenue, geography or period). Fix the definitions before using shares."
+    ]
+  }
+}

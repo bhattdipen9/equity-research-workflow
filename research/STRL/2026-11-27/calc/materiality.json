@@ -1,0 +1,84 @@
+{
+  "calc": "Materiality (Magic Number)",
+  "result": {
+    "inputs": {
+      "eps": 27.90257,
+      "shares": 30.977,
+      "threshold": 0.1,
+      "tax_rate": 0.29,
+      "revenue": 5768.7,
+      "operating_margin": 0.1907,
+      "incremental_margin": 0.1995
+    },
+    "delta_eps": 2.7902570000000004,
+    "delta_net_income": 86.43379108900001,
+    "magic_number_pretax": 121.73773392816904,
+    "expense_test": 121.73773392816904,
+    "volume_test_revenue": 610.2142051537295,
+    "volume_margin_used": "incremental",
+    "price_test_pct_of_revenue": 0.021103148703896724,
+    "volume_test_pct_of_revenue": 0.10578019400449486,
+    "caveats": [
+      "Price test assumes no associated cost and no volume response.",
+      "Expense test assumes a one-off change; cost cuts are not a sustainable growth driver.",
+      "EPS sensitivity is not stock-return sensitivity."
+    ],
+    "classified": [
+      {
+        "name": "F1 E-Infra FY27 op margin -2pt vs consensus-implied",
+        "pretax": 93.6,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F1 E-Infra FY27 op margin -3pt vs consensus-implied",
+        "pretax": 140.4,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F1b estimate changes fall from the 9M-26 share of revenue to the FY2025 share, on FY27 consensus revenue",
+        "pretax": 7.3,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F1b estimate changes fall from the 9M-26 share of revenue to the FY2023 share, on FY27 consensus revenue",
+        "pretax": 225.3,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F2 E-Infra FY27 revenue -$500m (e.g. half of ~$1.0bn Texas CEC LOIs slip) at incremental margin",
+        "pretax": 99.8,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F2 E-Infra FY27 revenue -$750m at incremental margin",
+        "pretax": 149.6,
+        "verdict": "MATERIAL"
+      },
+      {
+        "name": "F3 cash conversion: interest on +$300m revolver at 6%",
+        "pretax": 18.0,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F4 Transportation op income -20% (FY2025 $77.8m)",
+        "pretax": 15.6,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F5 Building op income -50% (FY2025 $39.1m)",
+        "pretax": 19.5,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F6 NCI expense +$25m",
+        "pretax": 25.0,
+        "verdict": "NOT MATERIAL"
+      },
+      {
+        "name": "F7 corporate G&A +0.3pt of FY27 consensus revenue",
+        "pretax": 17.3,
+        "verdict": "NOT MATERIAL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "source": "Excel recalculation of a no-scenario build (_build_sterling.xlsx) of configs/sterling_config.py",
+ "year": 2027,
+ "flex": [
+  {
+   "name": "E-Infra margin -1pt",
+   "key": "m_ei",
+   "value": 0.20249999999999999,
+   "aeps": 25.3094,
+   "d_aeps": -1.0726000000000013,
+   "d_ebt": -46.79884849825089,
+   "d_rev": 0.0
+  },
+  {
+   "name": "E-Infra margin +1pt",
+   "key": "m_ei",
+   "value": 0.2225,
+   "aeps": 27.4546,
+   "d_aeps": 1.0725999999999978,
+   "d_ebt": 46.79884849825112,
+   "d_rev": 0.0
+  },
+  {
+   "name": "E-Infra growth -10pt",
+   "key": "rg_ei",
+   "value": 0.16319999999999998,
+   "aeps": 24.6153,
+   "d_aeps": -1.7667000000000002,
+   "d_ebt": -73.91046766466991,
+   "d_rev": -370.47850000000017
+  },
+  {
+   "name": "E-Infra growth +10pt",
+   "key": "rg_ei",
+   "value": 0.36319999999999997,
+   "aeps": 28.1488,
+   "d_aeps": 1.7668,
+   "d_ebt": 73.91046766467002,
+   "d_rev": 370.47860000000037
+  }
+ ],
+ "base": {
+  "rev": 5644.5872,
+  "ei_rev": 4679.88484982512,
+  "ebit": 1034.811780905029,
+  "ebt": 1045.443829548387,
+  "ni": 742.2651,
+  "aeps": 26.382,
+  "eps": 23.9616,
+  "sh": 30.97732806,
+  "m_ebit": 0.183328158085
+ },
+ "base_drivers": {
+  "m_ei": 0.2125,
+  "rg_ei": 0.2632
+ },
+ "consensus_implied": {
+  "cons_eps": 27.90257,
+  "cons_rev": 5768.73773,
+  "rg_ei": 0.2967108524746891,
+  "m_ei": 0.2209324943716865,
+  "rev": 5768.7377,
+  "ei_rev": 4804.035365025423,
+  "ebit": 1100.08980986445,
+  "ebt": 1110.721858507807,
+  "ni": 788.6125,
+  "aeps": 27.9025,
+  "eps": 25.4577,
+  "sh": 30.97732806,
+  "m_ebit": 0.190698530171
+ },
+ "derived": {
+  "incremental_margin_ei_growth": 0.19950001866415967,
+  "aeps_per_1pt_ei_margin": 1.0725999999999978,
+  "pretax_per_1pt_ei_margin": 46.79884849825112,
+  "aeps_per_10pt_ei_growth": 1.7668,
+  "equivalent_tax_nci_rate_fy2027": 0.2900000181543515
+ }
+}

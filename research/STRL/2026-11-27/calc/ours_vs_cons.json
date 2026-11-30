@@ -1,0 +1,14 @@
+{
+ "eps_diff_pct": -0.054495303066241174,
+ "rev_diff_pct": -0.021521258377762864,
+ "ei_margin_diff_pts": -0.8448433720975035,
+ "group_margin_ours": 0.1833281580848588,
+ "group_margin_cons": 0.190698530171,
+ "group_margin_diff_pts": -0.7370372086141191,
+ "ei_growth_diff_pts": -3.3486339191432846,
+ "attrib_eps_margin": -0.9061790009117804,
+ "attrib_eps_growth": -0.5916366408342355,
+ "eps_gap": -1.520559008477008,
+ "cons_growth_fy27_vs_fy26_cons": 0.2779447960377286,
+ "attrib_residual": -0.022743366730992087
+}

@@ -1,0 +1,200 @@
+{
+  "calc": "ROIC vs WACC (value creation)",
+  "result": {
+    "firm_years": [
+      {
+        "name": "STRL",
+        "year": 2023,
+        "nopat": 154346250.0,
+        "avg_invested_capital": 606633000.0,
+        "roic": 0.25443101512776256,
+        "wacc": 0.0869,
+        "spread": 0.16753101512776256,
+        "roic_to_wacc": 2.9278597828281074
+      },
+      {
+        "name": "STRL",
+        "year": 2024,
+        "nopat": 198466500.0,
+        "avg_invested_capital": 474536500.0,
+        "roic": 0.41823231721901266,
+        "wacc": 0.0869,
+        "spread": 0.3313323172190127,
+        "roic_to_wacc": 4.812799967997844
+      },
+      {
+        "name": "STRL",
+        "year": 2025,
+        "nopat": 304437000.0,
+        "avg_invested_capital": 734526000.0,
+        "roic": 0.41446728910889474,
+        "wacc": 0.0869,
+        "spread": 0.32756728910889477,
+        "roic_to_wacc": 4.769473982841136
+      },
+      {
+        "name": "FIX",
+        "year": 2023,
+        "nopat": 313791000.0,
+        "avg_invested_capital": 1157922500.0,
+        "roic": 0.2709948204651002,
+        "wacc": 0.0869,
+        "spread": 0.1840948204651002,
+        "roic_to_wacc": 3.118467439184122
+      },
+      {
+        "name": "FIX",
+        "year": 2024,
+        "nopat": 562026750.0,
+        "avg_invested_capital": 1169981500.0,
+        "roic": 0.48037233922074835,
+        "wacc": 0.0869,
+        "spread": 0.3934723392207483,
+        "roic_to_wacc": 5.527875019801477
+      },
+      {
+        "name": "FIX",
+        "year": 2025,
+        "nopat": 985941750.0,
+        "avg_invested_capital": 1417587000.0,
+        "roic": 0.695507048244658,
+        "wacc": 0.0869,
+        "spread": 0.608607048244658,
+        "roic_to_wacc": 8.003533351492036
+      },
+      {
+        "name": "EME",
+        "year": 2024,
+        "nopat": 1008647250.0,
+        "avg_invested_capital": 1639067500.0,
+        "roic": 0.6153787138113592,
+        "wacc": 0.0869,
+        "spread": 0.5284787138113592,
+        "roic_to_wacc": 7.081458156632442
+      },
+      {
+        "name": "EME",
+        "year": 2025,
+        "nopat": 1285063500.0,
+        "avg_invested_capital": 2080041500.0,
+        "roic": 0.6178066639535797,
+        "wacc": 0.0869,
+        "spread": 0.5309066639535798,
+        "roic_to_wacc": 7.109397743999766
+      },
+      {
+        "name": "IESC",
+        "year": 2024,
+        "nopat": 225657000.0,
+        "avg_invested_capital": 442248000.0,
+        "roic": 0.5102499050306615,
+        "wacc": 0.0869,
+        "spread": 0.4233499050306615,
+        "roic_to_wacc": 5.87169050668195
+      },
+      {
+        "name": "IESC",
+        "year": 2025,
+        "nopat": 287646750.0,
+        "avg_invested_capital": 633532500.0,
+        "roic": 0.4540362964804489,
+        "wacc": 0.0869,
+        "spread": 0.3671362964804489,
+        "roic_to_wacc": 5.224813538325074
+      },
+      {
+        "name": "MYRG",
+        "year": 2023,
+        "nopat": 96819750.0,
+        "avg_invested_capital": 606128500.0,
+        "roic": 0.15973469322099193,
+        "wacc": 0.0869,
+        "spread": 0.07283469322099193,
+        "roic_to_wacc": 1.838143765488975
+      },
+      {
+        "name": "MYRG",
+        "year": 2024,
+        "nopat": 40561500.0,
+        "avg_invested_capital": 666910500.0,
+        "roic": 0.06082000508314084,
+        "wacc": 0.0869,
+        "spread": -0.026079994916859167,
+        "roic_to_wacc": 0.6998849836955217
+      },
+      {
+        "name": "MYRG",
+        "year": 2025,
+        "nopat": 125154000.0,
+        "avg_invested_capital": 620290500.0,
+        "roic": 0.2017667528359696,
+        "wacc": 0.0869,
+        "spread": 0.11486675283596959,
+        "roic_to_wacc": 2.321826845062941
+      },
+      {
+        "name": "PRIM",
+        "year": 2023,
+        "nopat": 189825000.0,
+        "avg_invested_capital": 1990112000.0,
+        "roic": 0.09538407888601244,
+        "wacc": 0.0869,
+        "spread": 0.008484078886012436,
+        "roic_to_wacc": 1.097630366927646
+      },
+      {
+        "name": "PRIM",
+        "year": 2024,
+        "nopat": 238050000.0,
+        "avg_invested_capital": 1832536000.0,
+        "roic": 0.1299019500844731,
+        "wacc": 0.0869,
+        "spread": 0.043001950084473106,
+        "roic_to_wacc": 1.4948440746199436
+      },
+      {
+        "name": "PRIM",
+        "year": 2025,
+        "nopat": 308625000.0,
+        "avg_invested_capital": 1651950000.0,
+        "roic": 0.18682466176337056,
+        "wacc": 0.0869,
+        "spread": 0.09992466176337056,
+        "roic_to_wacc": 2.149881032950179
+      }
+    ],
+    "industry_by_year": {
+      "2023": {
+        "industry_roic": 0.17308353795958353,
+        "ic_weighted_wacc": 0.08689999999999999,
+        "spread": 0.08618353795958354,
+        "roic_to_wacc": 1.9917553274980846,
+        "n_firms": 4,
+        "roic_min": 0.09538407888601244,
+        "roic_max": 0.2709948204651002
+      },
+      "2024": {
+        "industry_roic": 0.365189838850622,
+        "ic_weighted_wacc": 0.0869,
+        "spread": 0.278289838850622,
+        "roic_to_wacc": 4.2024147163477785,
+        "n_firms": 6,
+        "roic_min": 0.06082000508314084,
+        "roic_max": 0.6153787138113592
+      },
+      "2025": {
+        "industry_roic": 0.4618802866798521,
+        "ic_weighted_wacc": 0.0869,
+        "spread": 0.37498028667985206,
+        "roic_to_wacc": 5.3150780975817264,
+        "n_firms": 6,
+        "roic_min": 0.18682466176337056,
+        "roic_max": 0.695507048244658
+      }
+    },
+    "years_value_creating": 3,
+    "years": 3,
+    "mean_spread": 0.24648455449668585,
+    "read": "Industry earned above its cost of capital in 3/3 years. Compare with the Five Forces ratings: intense forces + sustained positive spread needs a firm-level moat explanation."
+  }
+}

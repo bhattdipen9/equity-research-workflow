@@ -1,0 +1,13 @@
+{
+  "calc": "FaVeS waterfall",
+  "result": {
+    "price": 272.25,
+    "current_multiple": 9.75716573777971,
+    "time_passage_effect": 0.0,
+    "forecast_effect": -14.835960392285042,
+    "valuation_effect": 0.0,
+    "target": 257.414039607715,
+    "upside": -0.05449388573842062,
+    "share_of_upside_from_time": -0.0
+  }
+}

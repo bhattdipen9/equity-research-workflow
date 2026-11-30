@@ -1,0 +1,40 @@
+{
+ "_scope": "US, calendar 2025 (IESC fiscal year ended 2025-09-30), nominal USD millions. Top-down = Census value of private construction put in place (ALL trades, owner spend), so contractor segment revenue is a share of total project value, not of a site-work/electrical-only market (no government series for that trade slice; see gap list). Participant revenue = data-center/technology-tied segment or end-market lines only, never company totals.",
+ "size_estimates": [
+  {
+   "source": "Census C30 2025: data center only",
+   "value": 49737
+  },
+  {
+   "source": "Census C30 2025: data center + manufacturing",
+   "value": 263557
+  }
+ ],
+ "participants": [
+  {
+   "name": "STRL E-Infra",
+   "revenue": 1466.777,
+   "basis": "Segment revenue FY2025, 10-K filed 2026-02-26, Note 20 / MD&A; includes data center, manufacturing, warehouse; includes $170.4m from CEC acquired 2025-09-01"
+  },
+  {
+   "name": "FIX Technology customers",
+   "revenue": 4098.854,
+   "basis": "Revenue by type of customer 'Technology' FY2025, 10-K filed 2026-02-19 revenue disaggregation note; mechanical+electrical; includes some non-data-center tech"
+  },
+  {
+   "name": "EME US elec. N&C",
+   "revenue": 2461.883,
+   "basis": "US electrical construction segment, Network and communications market sector FY2025, 10-K filed 2026-02-26 revenue disaggregation (sector includes data centers, fiber, cabling)"
+  },
+  {
+   "name": "EME US mech. N&C",
+   "revenue": 1670.355,
+   "basis": "US mechanical construction segment, Network and communications market sector FY2025, 10-K filed 2026-02-26"
+  },
+  {
+   "name": "IESC Communications",
+   "revenue": 1140.64,
+   "basis": "Communications segment revenue FY ended 2025-09-30 (10-K filed 2026-11-20 comparative); data-center-led but includes distribution centers and high-tech manufacturing"
+  }
+ ]
+}

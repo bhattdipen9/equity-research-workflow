@@ -1,0 +1,222 @@
+[
+ {
+  "period": "Q1'22",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 4900,
+  "high": 5100,
+  "actual": 5887,
+  "guide_source": "8-K EX-99.1 2022-02-01, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2022-05-03, quarterly summary table",
+  "note": "Actual includes $559m partial-quarter Xilinx revenue (closed 2022-02-14); ex-Xilinx revenue $5.3bn per 2022-05-03 release. Feb outlook text does not state whether Xilinx was included."
+ },
+ {
+  "period": "Q2'22",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 6300,
+  "high": 6700,
+  "actual": 6550,
+  "guide_source": "8-K EX-99.1 2022-05-03, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2022-08-02, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q3'22",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 6500,
+  "high": 6900,
+  "actual": 5565,
+  "guide_source": "8-K EX-99.1 2022-08-02, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2022-11-01, quarterly summary table",
+  "note": "Pre-announced miss 2022-10-06 (~$5.6bn, weaker Client/PC inventory correction)."
+ },
+ {
+  "period": "Q4'22",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5200,
+  "high": 5800,
+  "actual": 5599,
+  "guide_source": "8-K EX-99.1 2022-11-01, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2023-01-31, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q1'23",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5000,
+  "high": 5600,
+  "actual": 5353,
+  "guide_source": "8-K EX-99.1 2023-01-31, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2023-05-02, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q2'23",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5000,
+  "high": 5600,
+  "actual": 5359,
+  "guide_source": "8-K EX-99.1 2023-05-02, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2023-08-01, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q3'23",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5400,
+  "high": 6000,
+  "actual": 5800,
+  "guide_source": "8-K EX-99.1 2023-08-01, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2023-10-31, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q4'23",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5800,
+  "high": 6400,
+  "actual": 6168,
+  "guide_source": "8-K EX-99.1 2023-10-31, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2024-01-30, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q1'24",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5100,
+  "high": 5700,
+  "actual": 5473,
+  "guide_source": "8-K EX-99.1 2024-01-30, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2024-04-30, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q2'24",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 5400,
+  "high": 6000,
+  "actual": 5835,
+  "guide_source": "8-K EX-99.1 2024-04-30, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2024-07-30, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q3'24",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 6400,
+  "high": 7000,
+  "actual": 6819,
+  "guide_source": "8-K EX-99.1 2024-07-30, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2024-10-29, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q4'24",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 7200,
+  "high": 7800,
+  "actual": 7658,
+  "guide_source": "8-K EX-99.1 2024-10-29, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2025-02-04, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q1'25",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 6800,
+  "high": 7400,
+  "actual": 7438,
+  "guide_source": "8-K EX-99.1 2025-02-04, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2025-05-06, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q2'25",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 7100,
+  "high": 7700,
+  "actual": 7685,
+  "guide_source": "8-K EX-99.1 2025-05-06, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2025-08-05, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q3'25",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 8400,
+  "high": 9000,
+  "actual": 9246,
+  "guide_source": "8-K EX-99.1 2025-08-05, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2025-11-04, quarterly summary table",
+  "note": "Outlook excluded MI308 China revenue."
+ },
+ {
+  "period": "Q4'25",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 9300,
+  "high": 9900,
+  "actual": 10270,
+  "guide_source": "8-K EX-99.1 2025-11-04, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2026-02-03, quarterly summary table",
+  "note": "Outlook excluded MI308 China revenue; actual included ~$390m MI308 China revenue."
+ },
+ {
+  "period": "Q1'26",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 9500,
+  "high": 10100,
+  "actual": 10253,
+  "guide_source": "8-K EX-99.1 2026-02-03, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2026-05-05, quarterly summary table",
+  "note": "Outlook included ~$100m MI308 China sales."
+ },
+ {
+  "period": "Q2'26",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 10900,
+  "high": 11500,
+  "actual": 11536,
+  "guide_source": "8-K EX-99.1 2026-05-05, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2026-08-04, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q3'26",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 12700,
+  "high": 13300,
+  "actual": 13377,
+  "guide_source": "8-K EX-99.1 2026-08-04, 'Current Outlook'",
+  "actual_source": "8-K EX-99.1 2026-11-03, quarterly summary table",
+  "note": ""
+ },
+ {
+  "period": "Q4'26",
+  "metric": "Revenue ($M)",
+  "kind": "initial",
+  "low": 16490,
+  "high": 17510,
+  "actual": null,
+  "guide_source": "8-K EX-99.1 2026-11-03, 'Current Outlook'",
+  "actual_source": null,
+  "note": "Guide stated as ~$17bn plus or minus 3%; +/-510 computed (python) from 3%. Not yet reported (as of 2026-11-28)."
+ }
+]

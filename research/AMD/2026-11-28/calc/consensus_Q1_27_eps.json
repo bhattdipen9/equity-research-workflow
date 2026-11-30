@@ -1,0 +1,13 @@
+{
+  "calc": "Consensus quality",
+  "result": {
+    "n": 35,
+    "mean": 3.30209,
+    "low": 2.45,
+    "high": 3.67,
+    "range_pct_of_mean": 0.3694629764785332,
+    "flags": [
+      "WIDE DISPERSION: high-low = 36.9% of mean \u2014 critical factor likely debated; learn the high and low bull/bear cases"
+    ]
+  }
+}

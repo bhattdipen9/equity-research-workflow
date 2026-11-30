@@ -1,0 +1,42 @@
+{
+  "calc": "ROIC vs WACC (value creation)",
+  "result": {
+    "firm_years": [
+      {
+        "name": "AMD (consolidated)",
+        "year": 2025,
+        "nopat": 3213.78,
+        "avg_invested_capital": 54913.0,
+        "roic": 0.05852493944967494,
+        "wacc": 0.1055,
+        "spread": -0.046975060550325055,
+        "roic_to_wacc": 0.5547387625561606
+      },
+      {
+        "name": "Intel (consolidated)",
+        "year": 2025,
+        "nopat": -1749.0600000000002,
+        "avg_invested_capital": 134255.0,
+        "roic": -0.013027894678038063,
+        "wacc": 0.1055,
+        "spread": -0.11852789467803806,
+        "roic_to_wacc": -0.12348715334633235
+      }
+    ],
+    "industry_by_year": {
+      "2025": {
+        "industry_roic": 0.007742958639939102,
+        "ic_weighted_wacc": 0.10550000000000001,
+        "spread": -0.09775704136006091,
+        "roic_to_wacc": 0.07339297289041802,
+        "n_firms": 2,
+        "roic_min": -0.013027894678038063,
+        "roic_max": 0.05852493944967494
+      }
+    },
+    "years_value_creating": 0,
+    "years": 1,
+    "mean_spread": -0.09775704136006091,
+    "read": "Industry earned above its cost of capital in 0/1 years. Compare with the Five Forces ratings: intense forces + sustained positive spread needs a firm-level moat explanation."
+  }
+}

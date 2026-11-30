@@ -1,0 +1,8 @@
+{
+ "eps_per_1bn_dc_revenue": 0.2349,
+ "pct_of_ntm_eps": 1.46,
+ "fy27_cons_eps": 17.60696,
+ "fy27_implied_nongaap_ni_m": 29368.4,
+ "fy27_implied_net_margin": 0.3066,
+ "note": "EPS per $1bn DC revenue = $1bn x 45.03% incremental margin x (1-13%) / 1,668M shares. FY27 implied NI uses the Q4-26 share guide 1,668M (consensus share count not disclosed by provider)."
+}

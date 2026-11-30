@@ -1,0 +1,7 @@
+E20,2026-11-27,GBM 10-K FY2025,Item 1 and Note 3 segments,FILING,FACT,COMPANY,segments,Autos 32000 and Financial services 6000 = 38000,NEUTRAL,G-10K,H
+E21,2026-11-27,GBM 10-K FY2025,Note 3 revenue by region,FILING,FACT,COMPANY,geography,Europe 60% / EM 30% / NA 10%,NEUTRAL,G-10K,H
+E22,2026-11-27,Reuters (fixture),https://example.com/r1,MEDIA,FACT,COMPANY,deals,GBM sells parts unit,NEUTRAL,G-n1,M
+E23,2026-11-27,Trade weekly (fixture),https://example.com/t1,MEDIA,FACT,COMPANY,customers,Fleet contract with rental group,NEUTRAL,G-n2,M
+E24,2026-11-27,GBM 8-K (fixture),https://example.com/8k,FILING,FACT,COMPANY,management,New CFO appointed,NEUTRAL,G-n3,H
+E25,2026-11-27,AP (fixture),https://example.com/ap,MEDIA,FACT,COMPANY,operations,New EM plant opens,NEUTRAL,G-n4,M
+E26,2026-11-27,Regulator (fixture),https://example.com/reg,FILING,FACT,COMPANY,legal,Emissions inquiry closed,NEUTRAL,G-n5,H

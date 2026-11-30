@@ -1,0 +1,38 @@
+/* Broker-format company report (tools/company_report.py); the tool fills the footer placeholder. */
+@page { size: Letter; margin: 0.55in 0.6in 0.6in 0.6in;
+  @bottom-left { content: "@@FOOTER@@"; font: 6.5pt 'Helvetica Neue', Arial; color: #898781; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 6.5pt 'Helvetica Neue', Arial; color: #898781; } }
+body { font: 8.6pt/1.38 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1b1b1b; }
+.mast { display:flex; justify-content:space-between; align-items:flex-end; border-bottom: 3px solid #0d2a4a; padding-bottom: 4px; }
+.house { font-size: 15pt; font-weight: 700; color: #0d2a4a; letter-spacing: .2px; }
+.mright { text-align:right; font-size: 7.2pt; color:#52514e; }
+.titlebar { display:flex; justify-content:space-between; gap: 14px; margin: 8px 0 6px; }
+.co { font-size: 11pt; font-weight: 700; color:#0d2a4a; } .co span { font-weight: 400; color:#52514e; font-size: 9pt; }
+h1.hl { font-size: 14.5pt; line-height: 1.2; margin: 3px 0 0; color:#0b0b0b; }
+.rbox { min-width: 128px; background:#0d2a4a; color:#fff; padding: 6px 10px; text-align:center; }
+.rlab { font-size: 6.5pt; letter-spacing: 1px; opacity:.8 } .rval { font-size: 12pt; font-weight:700; } .rsub { font-size: 7pt; }
+.cols { display:flex; gap: 14px; } .main { flex: 1 1 64%; } .side { flex: 0 0 34%; border-left: 1px solid #d9d8d2; padding-left: 10px; }
+.lede { font-size: 9.2pt; font-weight: 600; color:#0d2a4a; margin: 2px 0 6px; }
+p.b { margin: 0 0 5px; } .sh { font-size: 7.4pt; font-weight:700; color:#0d2a4a; text-transform: uppercase; letter-spacing:.5px;
+  border-bottom: 1px solid #0d2a4a; margin: 7px 0 3px; padding-bottom: 1px; }
+table.kd { width:100%; border-collapse:collapse; font-size: 7.2pt; } table.kd td { padding: 1px 0; border-bottom: 1px solid #efeee9; }
+table.kd td:last-child { text-align:right; } table.perf td { text-align:right } table.perf td:first-child { text-align:left }
+img.pchart { width: 100%; margin: 2px 0; } .an { font-size: 7.4pt; }
+table.est { width:100%; border-collapse: collapse; font-size: 7.6pt; margin-top: 2px; }
+table.est th { background:#0d2a4a; color:#fff; font-weight:600; padding: 2px 4px; text-align:right } table.est th:first-child { text-align:left }
+table.est td { padding: 1.5px 4px; text-align:right; border-bottom: 1px solid #efeee9 } table.est td:first-child { text-align:left }
+table.est tr.sub td { color:#6b6a65; font-style: italic }
+.xcap { font-weight:700; color:#0d2a4a; font-size: 8pt; margin: 9px 0 3px; }
+.src { font-size: 6.8pt; color:#6b6a65; margin: 2px 0 8px; }
+.foot1 { font-size: 6.6pt; color:#6b6a65; border-top: 1px solid #d9d8d2; margin-top: 8px; padding-top: 3px; }
+.body h2 { font-size: 11.5pt; color:#0d2a4a; border-bottom: 1.5px solid #0d2a4a; padding-bottom: 2px; margin: 14px 0 5px; }
+.body h3 { font-size: 9.4pt; color:#0d2a4a; margin: 9px 0 3px; }
+.body table, table.refs { width:100%; border-collapse: collapse; font-size: 7.4pt; margin: 2px 0 4px; page-break-inside: auto; }
+.body th, table.refs th { background:#e8edf3; color:#0d2a4a; text-align:left; padding: 2px 4px; font-weight:600 }
+.body td, table.refs td { padding: 2px 4px; border-bottom: 1px solid #efeee9; vertical-align: top }
+.body img.fig, .body img { width: 88%; display:block; margin: 0 auto; }
+.body figure { margin: 0; } .body figcaption { display:none }
+sup.r { color:#898781; font-size: 5.6pt; } sup.e { color:#2a78d6; font-size: 5.6pt; }
+.small { font-size: 7pt; color:#52514e } .small2 { font-size: 7.8pt } h2.pb { page-break-before: always; font-size: 11.5pt; color:#0d2a4a; border-bottom: 1.5px solid #0d2a4a; }
+.body ul { margin: 2px 0 6px 0; padding-left: 16px } .body li { margin-bottom: 2px }
+tr { page-break-inside: avoid } .xcap { page-break-after: avoid }

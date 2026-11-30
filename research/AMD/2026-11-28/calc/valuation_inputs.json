@@ -1,0 +1,60 @@
+{
+ "price": 424.54,
+ "cons_fy27_adj_eps": 17.60696,
+ "current_multiple_fy27": 24.112055687069205,
+ "peer_fwd_pe": {
+  "NVDA": 9.06278,
+  "AVGO": 16.161211,
+  "MRVL": 19.006788,
+  "INTC": 32.0588,
+  "QCOM": 14.716337
+ },
+ "peer_fwd_pe_stats": {
+  "min": 9.06278,
+  "q1": 11.8895585,
+  "median": 16.161211,
+  "q3": 25.532794,
+  "max": 32.0588
+ },
+ "amd_fy27_pe_2026_09_01": 29.98,
+ "amd_fy27_pe_2026_10_06": 41.69,
+ "trailing_nongaap_pe_history": {
+  "n": 19,
+  "mean": 49.98,
+  "median": 50.52,
+  "min": 15.82,
+  "max": 90.03,
+  "current": 63.84,
+  "pctile": 0.737,
+  "z": 0.69
+ },
+ "eps": {
+  "worst": 10.5429,
+  "base": 15.5169,
+  "best": 20.9868
+ },
+ "multiples_chosen": {
+  "Downside": 16.161211,
+  "Base": 24.112055687069205,
+  "Upside": 29.98
+ },
+ "multiples_rationale": {
+  "Downside": "Peers-only median provider forward P/E (NVDA, AVGO, MRVL, INTC, QCOM): if the 2027 ramp disappoints, AMD's premium to peers (no ROIC-WACC spread, narrow moat) has no support",
+  "Base": "Today's FY2027 multiple held flat (ADViCE default, N = 0)",
+  "Upside": "AMD's own FY2027 P/E on 2026-09-01 (before the October peak and the sector de-rating): a recovery of sector risk appetite, not a re-rating above recent history"
+ },
+ "fy27_basis_values_not_targets": {
+  "Downside": 170.3860314519,
+  "Base": 374.14435689068415,
+  "Upside": 629.184264
+ },
+ "pe_fy27_on_our_eps": 27.35984636106439,
+ "invariance_check_target_at_consensus_eps": 424.54,
+ "sensitivities": {
+  "base_eps_at_peer_median": 250.77189496590003,
+  "base_eps_at_oct_peak_multiple": 646.899561,
+  "worst_eps_at_current_multiple": 254.21099190320191,
+  "best_eps_at_current_multiple": 506.03489029338397,
+  "time_passage_fy28_base_eps_at_current_multiple": 473.3196531371685
+ }
+}

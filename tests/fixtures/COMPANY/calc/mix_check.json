@@ -1,0 +1,39 @@
+{
+  "calc": "Mix check",
+  "result": {
+    "tables": [
+      {
+        "name": "Segments FY2025",
+        "period": "FY2025",
+        "unit": "value",
+        "total": 38000.0,
+        "sum": 38000.0,
+        "difference": 0.0,
+        "tolerance": 0.005,
+        "status": "PASS",
+        "shares_pct": {
+          "Autos": 84.21052631578948,
+          "Financial services": 15.789473684210526
+        },
+        "source": "E20"
+      },
+      {
+        "name": "Geography FY2025",
+        "period": "FY2025",
+        "unit": "pct",
+        "total": 100.0,
+        "sum": 100.0,
+        "difference": 0.0,
+        "tolerance": 0.5,
+        "status": "PASS",
+        "shares_pct": {
+          "Europe": 60.0,
+          "Emerging markets": 30.0,
+          "North America": 10.0
+        },
+        "source": "E21"
+      }
+    ],
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "calc": "Report export",
+  "result": {
+    "report_sha256": "b128aafe35a572f01b312cc956286b1395aa63de183a9a3262eb8cf6346bd4b8",
+    "images": [
+      {
+        "path": "charts/estimates.png",
+        "sha256": "c3b19eaebb3fc1f69bfa73ae0190ff10fd7bdbee5defbe1e9d5cc1deb1c9cb68"
+      },
+      {
+        "path": "charts/segment_mix.png",
+        "sha256": "f1da3d80da83496e323167504455ef75b7e3d6d13f2d35adcc598a08643a077e"
+      },
+      {
+        "path": "charts/factor_gw.png",
+        "sha256": "d1623f3f790de327bf2b56a8d39c90bab449571e0f4a45cc4602fb42cfcb871d"
+      },
+      {
+        "path": "charts/factor_dc.png",
+        "sha256": "e082ec90fffe93db8746b07fd8662f360a4e179379cbcdd4a575a7e0ee13c93f"
+      },
+      {
+        "path": "charts/factor_lean.png",
+        "sha256": "41d8268dd941f23ff241270b42e0f521a54c66f96fa26060152546582e1ea398"
+      },
+      {
+        "path": "charts/market_share.png",
+        "sha256": "3485ec50de990bbf837a84e3556dba62ce6ef95b63af3e212c96b6e18280de52"
+      },
+      {
+        "path": "charts/revenue_margin.png",
+        "sha256": "800c5f6b92eafc139d01ae90baf4ebd341f52ebba3f109bb317cdb4e4890ed51"
+      },
+      {
+        "path": "charts/price_vs_benchmark.png",
+        "sha256": "33515c380b770019c010a970c244f4909b9b77575fb1ec2ea2540736e11d7ce3"
+      },
+      {
+        "path": "charts/valuation_history.png",
+        "sha256": "8807e3f1fe31b583ecf11d3a53923bc6289677880f3e2b5ff0f9e7dd893b7fad"
+      },
+      {
+        "path": "charts/scenarios.png",
+        "sha256": "4844712cb1162be489cf4ce2d34a9a16cfeab9fc0325e1a27bbdaa6e99053270"
+      },
+      {
+        "path": "charts/guidance_track.png",
+        "sha256": "dd30a1b118e38abbc53c4973ae20c187f14e71b4cb98ff6962444571f3949b7d"
+      }
+    ],
+    "outputs": [
+      {
+        "format": "pdf",
+        "file": "Advanced Micro Devices (AMD) Equity Research Report 2026-11-28.pdf",
+        "sha256": "92c8a5b8567f334c281312a28e72df0b5bd92e6ce880808e045e80aaa9604b99",
+        "bytes": 2181099,
+        "pages": 32
+      },
+      {
+        "format": "docx",
+        "file": "Advanced Micro Devices (AMD) Equity Research Report 2026-11-28.docx",
+        "sha256": "84fe9d265b20d70de9c87be96e6da9e11334563004a173ea7b45c4de2ab2e526",
+        "bytes": 1010706,
+        "images": 11,
+        "roundtrip": {
+          "headings": 49,
+          "tables": 23,
+          "images": 11
+        }
+      }
+    ],
+    "exported_utc": "2026-11-30T03:32:07+00:00",
+    "tools": {
+      "pandoc": "pandoc 2.12"
+    }
+  }
+}

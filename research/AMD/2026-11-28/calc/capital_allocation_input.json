@@ -1,0 +1,39 @@
+{
+ "_units": "USD millions; buyback_shares in millions of shares; outflows positive. CFO = net cash from operating activities of CONTINUING operations (AMD FCF definition) for 2025 and 9M26; 2021-2024 had no discontinued ops.",
+ "_price_note": "current_price = Yahoo Finance last close 2026-11-27 from 01_data/snapshot_AMD.json (retrieved 2026-11-28T19:46Z); unofficial source.",
+ "_sources": {
+  "2021": "10-K filed 2023-02-27 (FY2022), Consolidated Statements of Cash Flows (FY2021 column); shares 16.7m from 10-K filed 2022-02-03",
+  "2022": "10-K filed 2023-02-27, Consolidated Statements of Cash Flows; Note 5 Business Combinations; shares 36.3m (Stock Repurchase Program note)",
+  "2023": "10-K filed 2024-01-31 / 2026-02-04 cash flow statement; shares 9.7m",
+  "2024": "10-K filed 2026-02-04 cash flow statement (FY2024 column); shares 5.9m (10-K filed 2025-02-05)",
+  "2025": "10-K filed 2026-02-04 cash flow statement; shares 12.4m (Item 5 / MD&A; Note says '12 million')",
+  "9M2026": "10-Q filed 2026-11-04 and 8-K EX-99.1 2026-11-03 cash flow statement (nine months ended 2026-09-26); shares 1.1m"
+ },
+ "current_price": 424.54,
+ "years": [
+  {"year": "2021", "cfo": 3521, "capex": 301, "acquisitions": 0, "divestitures": 0, "buybacks": 1762, "buyback_shares": 16.7, "dividends": 0,
+   "debt_issued": 0, "debt_repaid": 0, "tax_withholding_repurchases": 237},
+  {"year": "2022", "cfo": 3565, "capex": 450, "acquisitions": 1544, "divestitures": 0, "buybacks": 3702, "buyback_shares": 36.3, "dividends": 0,
+   "debt_issued": 991, "debt_repaid": 312, "tax_withholding_repurchases": 406,
+   "_note": "acquisitions = Pensando cash net of cash acquired; Xilinx was all-stock ($48,514m stock issued, non-cash) and AMD RECEIVED $2,366m cash acquired from Xilinx (investing inflow, not netted here)"},
+  {"year": "2023", "cfo": 1667, "capex": 546, "acquisitions": 131, "divestitures": 0, "buybacks": 985, "buyback_shares": 9.7, "dividends": 0,
+   "debt_issued": 0, "debt_repaid": 0, "tax_withholding_repurchases": 427},
+  {"year": "2024", "cfo": 3041, "capex": 636, "acquisitions": 548, "divestitures": 0, "buybacks": 862, "buyback_shares": 5.9, "dividends": 0,
+   "debt_issued": 0, "debt_repaid": 750, "tax_withholding_repurchases": 728,
+   "_note": "acquisitions mainly Silo AI ($665m announced cash price; $553m recorded consideration); separate $117m related-party loan and equity method investment line excluded"},
+  {"year": "2025", "cfo": 6493, "capex": 974, "acquisitions": 1760, "divestitures": 1356, "buybacks": 1316, "buyback_shares": 12.4, "dividends": 0,
+   "debt_issued": 2441, "debt_repaid": 950, "tax_withholding_repurchases": 607,
+   "_note": "CFO continuing ops; discontinued ops CFO +1,216 and capex 38 excluded. acquisitions = continuing-ops line (ZT Systems + others); 10-K MD&A says $2.0bn cash net of cash acquired paid for ZT in total. divestitures = ZT Manufacturing to Sanmina, cash net of cash divested (discontinued ops investing). Also $284m settlement of contingent consideration in financing (not included)."},
+  {"year": "9M2026", "cfo": 6523, "capex": 1845, "acquisitions": 129, "divestitures": -243, "buybacks": 221, "buyback_shares": 1.1, "dividends": 0,
+   "debt_issued": 4726, "debt_repaid": 875, "tax_withholding_repurchases": 1836,
+   "_note": "divestitures = -243 payment for working capital adjustment on ZT divestiture (outflow). Purchases of long-term investments 1,082 not included. 9M only - not a full year."}
+ ],
+ "deals": [
+  {"name": "Xilinx (all-stock)", "year": "2022", "price": 48793, "_src": "10-K filed 2023-02-27, Note 5: total purchase consideration $48.8bn ($46.4bn net of $2.4bn cash acquired)"},
+  {"name": "Pensando", "year": "2022", "price": 1655, "_src": "10-K filed 2023-02-27, Note 5: total purchase consideration $1,655m; cash flow line $1,544m net of cash acquired"},
+  {"name": "Silo AI", "year": "2024", "price": 665, "_src": "10-K filed 2026-02-04, Note (Business Combinations): $665m cash; recorded consideration $553m"},
+  {"name": "ZT Systems (gross, before Sanmina sale)", "year": "2025", "price": 4409, "_src": "10-K filed 2026-02-04, ZT Systems note: $3,188m cash + $860m stock (8.34m sh) + $361m contingent"},
+  {"name": "World Labs (pending, all-stock)", "year": "2026", "price": 8200, "_src": "8-K filed 2026-09-28 Item 3.02; 10-Q filed 2026-11-04"},
+  {"name": "Taalas (pending, cash and stock incl. up to ~$1.4bn contingent)", "year": "2026", "price": 2900, "_src": "10-Q filed 2026-11-04"}
+ ]
+}

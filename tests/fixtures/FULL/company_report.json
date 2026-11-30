@@ -1,0 +1,39 @@
+{
+ "_note": "TEST FIXTURE: fictional course company.",
+ "rating": "Buy",
+ "headline": "Labor and EM pricing better than consensus",
+ "lede": "We initiate on General Bavarian Motors (GBM) at Buy with a {price_target} target. Our EPS is {eps_diff} above consensus.",
+ "bullets": [
+  {
+   "title": "Labor.",
+   "text": "Two independent labor consultants expect a settlement near 4%, versus 6\u20137% in sell-side models."
+  },
+  {
+   "title": "EM pricing.",
+   "text": "Flat EM pricing lifts EPS 15% above consensus."
+  },
+  {
+   "title": "Valuation.",
+   "text": "Base {base_value} ({base_return}); downside {down_value}; upside {up_value}."
+  }
+ ],
+ "key_risks": "Labor settlement above 6%; EM price cuts.",
+ "scenario_note": "Fixture scenarios.",
+ "sector_line": "",
+ "research_basis": "Includes live sources (two labor consultants, two EM auto consultants).",
+ "rating_history": [
+  {
+   "date": "2026-11-27",
+   "rating": "Buy",
+   "price_target": "{price_target}",
+   "price": "{price}",
+   "note": "Initiation"
+  }
+ ],
+ "valuation_methodology": "P/E on NTM EPS.",
+ "risks_to_value": "Labor and EM pricing.",
+ "information_basis": "Fixture data.",
+ "conflicts_extra": "",
+ "chart_sources": {},
+ "replacements": []
+}

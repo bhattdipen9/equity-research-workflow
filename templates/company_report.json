@@ -1,0 +1,25 @@
+{
+  "_instructions": "Front page and disclosures of the broker-format company report (tools/company_report.py). Copy into the run folder, fill every field, delete nothing. Write for a client: no workflow jargon (FaVeS, EPIC, gate, red team, calc paths). Use {tokens} for figures the tool reads from calc files: {price} {price_date} {eps_ours} {eps_cons} {n_cons} {eps_diff} {target_year} {target_multiple} {current_multiple} {price_target} {threshold} {pct_below_high} {high_52w} {low_52w} {base_value} {base_return} {down_value} {down_return} {down_return0} {up_value} {up_return} {up_return0} {updown_ratio} {peer_median_pe} {dcf_value} {cost_of_equity} {terminal_growth}. Any other number must already appear in REPORT.md or thesis_log.md, or the build stops.",
+  "rating": "NR",
+  "headline": "TODO: the view in one line (a claim, not a label)",
+  "lede": "TODO: two sentences, bold on the page: the call, the ticker, and what changes it and when",
+  "bullets": [
+    {"title": "TODO: rating basis.", "text": "TODO: our {target_year} EPS {eps_ours} vs {eps_cons} consensus (n={n_cons}), {eps_diff}; base value {base_value} ({base_return})"},
+    {"title": "TODO: critical factor 1.", "text": "TODO"},
+    {"title": "TODO: critical factor 2 or what is priced in.", "text": "TODO"},
+    {"title": "Catalysts.", "text": "TODO: dated events from section 11"}
+  ],
+  "key_risks": "TODO: one sentence listing the specific risks (section 12)",
+  "scenario_note": "TODO: what drives Downside / Base / Upside and which multiple each uses",
+  "sector_line": "",
+  "research_basis": "Public sources only. No management or expert interviews.",
+  "rating_history": [
+    {"date": "YYYY-MM-DD", "rating": "Not Rated (NR)", "price_target": "None", "price": "{price}", "note": "This report"}
+  ],
+  "valuation_methodology": "TODO: method and multiples for each case; DCF cross-check (cost of equity, terminal growth)",
+  "risks_to_value": "TODO: downside and upside risks to the values or target",
+  "information_basis": "Based solely on public information: SEC filings (TODO: list), company releases and earnings-call transcripts from free public pages, government statistics and press and third-party research.",
+  "conflicts_extra": "",
+  "chart_sources": {},
+  "replacements": []
+}

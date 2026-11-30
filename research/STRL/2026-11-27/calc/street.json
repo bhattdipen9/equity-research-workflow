@@ -1,0 +1,35 @@
+{
+  "calc": "Street positioning",
+  "result": {
+    "provider": "Yahoo Finance via yfinance (unofficial; verify decisive figures against filings)",
+    "retrieved_utc": "2026-11-28T05:54:01Z",
+    "ratings": {
+      "buy": 9,
+      "hold": 0,
+      "sell": 0,
+      "total": 9,
+      "buy_share": 1.0
+    },
+    "targets": {
+      "mean": 679.875,
+      "median": 665.0,
+      "low": 565.0,
+      "high": 834.0,
+      "price": 272.25,
+      "mean_vs_price": 1.497245179063361,
+      "low_vs_price": 1.0752984389348024
+    },
+    "fy2_eps_revision": {
+      "now": 27.90257,
+      "30d": 25.40625,
+      "90d": 25.27857,
+      "change_90d": 0.10380334014147174,
+      "change_30d": 0.09825613776137754
+    },
+    "ownership": {
+      "institutions": 0.86194,
+      "insiders": 0.023039998,
+      "institutions_count": 1073.0
+    }
+  }
+}

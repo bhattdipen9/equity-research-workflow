@@ -1,0 +1,72 @@
+{
+  "calc": "Quarterly estimates input",
+  "result": {
+    "periods": [
+      {
+        "label": "Q4-26E"
+      },
+      {
+        "label": "Q1-27E"
+      }
+    ],
+    "lines": [
+      {
+        "label": "Revenue, ours ($m)",
+        "values": [
+          1122.196050800001,
+          1073.4385379306887
+        ]
+      },
+      {
+        "label": "Revenue, consensus ($m)",
+        "values": [
+          1134.12162,
+          1097.0484
+        ]
+      },
+      {
+        "label": "Consensus range ($m)",
+        "text": [
+          "1,100\u20131,170",
+          "932\u20131,309"
+        ]
+      },
+      {
+        "label": "Adjusted EPS, ours",
+        "unit": "$",
+        "values": [
+          4.87728768153017,
+          4.476964739981349
+        ]
+      },
+      {
+        "label": "Adjusted EPS, consensus",
+        "unit": "$",
+        "values": [
+          4.85342,
+          4.735
+        ]
+      },
+      {
+        "label": "Analysts (EPS)",
+        "values": [
+          8,
+          6
+        ]
+      }
+    ],
+    "method": "Q4-26 = FY2026 model less 9M-26 actuals; Q1-27 = our FY2027 x consensus Q1 share of FY2027",
+    "inputs": {
+      "eps_9m": 16.96,
+      "rev_9m": 3557.781,
+      "q1_share_rev": 0.19017130806534344,
+      "q1_share_eps": 0.16969763000325777
+    },
+    "consensus_source": "Yahoo Finance via yfinance (unofficial; verify decisive figures against filings) retrieved 2026-11-28T05:54:01Z",
+    "sources": [
+      "01_data/STRL_8-K_EX99.1_2026-10-28.txt",
+      "calc/model_export.json",
+      "01_data/snapshot_STRL.json"
+    ]
+  }
+}
